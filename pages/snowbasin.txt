@@ -68,17 +68,17 @@ Base
 
 34°F
 
-Mostly Cloudy
-Wind 17 mph NW
+Partly Cloudy
+Wind 14 mph NW
 Mid Mountain
 
 27°F
 
-Mostly Cloudy
-Wind 2 mph SE
+Partly Cloudy
+Wind 5 mph S
 Lens Recommendation
 
-AMP LS Bronze Chrome (Shield)
+AMP LS Red Chrome (Ambit)
 
 Forecast 
 Previous Day
@@ -93,11 +93,11 @@ Low
 
 25°F
 
-Mostly Cloudy
+Partly Cloudy
 
 Wind
 
-17 mph NW
+14 mph NW
 
 Sunday 29th
 High
@@ -128,29 +128,29 @@ High
 
 Low
 
-32°F
+34°F
 
 Cloudy with Moderate/Heavy Snowfall
 
 Wednesday 2nd
 High
 
-34°F
+36°F
 
 Low
 
-27°F
+28°F
 
-Mostly Cloudy
+Cloudy with Moderate/Heavy Snowfall
 
 Thursday 3rd
 High
 
-30°F
+32°F
 
 Low
 
-27°F
+28°F
 
 Mostly Cloudy
 

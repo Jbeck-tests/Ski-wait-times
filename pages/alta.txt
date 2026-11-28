@@ -70,7 +70,7 @@ Scheduled for A.M.
 Scheduled for A.M.
 Status	Area	Comments
 
-Closed
+Open
 	
 HIGH TRAVERSE
 via Collins

@@ -18,13 +18,13 @@ SUMMIT
 °F
 °C
 
-PARTLY CLOUDY
+SUNNY
 
 H: 32°F / L: 21°F
 
-Wind Chill: 27°F
+Wind Chill: 30°F
 
-Wind: 3mph N
+Wind: 1mph N
 
 18
 IN
@@ -1622,3 +1622,5 @@ Park City, UT 84060
 Alterra Mountain Company
 Privacy Policy	Terms of Service	Photo Upload Terms of Use	Accessibility	
 Your Privacy Choices
+By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts. Cookie Policy
+Your Privacy Choices Reject All Except Strictly Necessary Accept All Cookies
