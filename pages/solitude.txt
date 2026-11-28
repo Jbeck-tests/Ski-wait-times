@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,15 +16,15 @@ WEATHER
 Wind holds are possible on ridgeline lifts this morning as a storm passes through.
 
 MID-MOUNTAIN
-22
+21
 °F
 °C
 
-MOSTLY CLOUDY
+PARTLY CLOUDY
 
 H: 32°F / L: 18°F
 
-Wind Chill: 22°F
+Wind Chill: 21°F
 
 Wind: 0mph N
 
@@ -55,7 +55,7 @@ MON, NOV 30
 
 H: 33°F / L: 29°F
 
-Wind: 10mph
+Wind: 11mph
 
 Skies: Cloudy. Cloudy
 
