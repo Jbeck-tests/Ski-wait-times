@@ -41,19 +41,19 @@ Open
 Trail & Grooming Status
 COLLINS
 
+Closes daily
+@ 04:30 pm
+
+Open
+Open
+Trail & Grooming Status
+WILDCAT
+
 Opens daily
 @ 09:15 am
 
 Closed
 Closed
-Trail & Grooming Status
-WILDCAT
-
-Closes daily
-@ 04:00 pm
-
-Open
-Open
 Trail & Grooming Status
 TERRAIN
 STATUS
@@ -165,7 +165,7 @@ WHITE CLIFFS
 via Wildcat
 
 
-Open
+Closed
 	
 BLACKJACK TRAVERSE
 via Wildcat

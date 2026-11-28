@@ -56,16 +56,16 @@ Base Depth
 30"
 LIFT STATUS
 
-Last updated: Saturday 09:40 AM
+Last updated: Saturday 10:07 AM
 
 Lifts Open
-3
+4
 
 of 8
 
 Lifts Closed
 
-5 of 8
+4 of 8
 
 Show legend
 
@@ -95,7 +95,7 @@ Snake Creek
 
 TRAIL STATUS
 
-Last updated: Saturday 09:40 AM
+Last updated: Saturday 10:07 AM
 
 Trails Open
 20
@@ -295,7 +295,7 @@ Parking Lot
 
 PARKING & LOT STATUS
 
-Last updated: Saturday 09:40 AM
+Last updated: Saturday 10:07 AM
 
 Main Lot
 No Reservations Required Today
@@ -318,7 +318,7 @@ Bottom of Milly Lift
 ROAD CONDITIONS
 SR-190 Big Cottonwood Canyon Mouth to Spruces
 
-Last updated: Saturday 02:48 AM
+Last updated: Saturday 03:17 AM
 
 Conditions
 Wet
@@ -332,7 +332,7 @@ Ride the Ski Bus
 Route 972 Map & Bus Schedule
 UPHILL TRAVEL
 
-Last updated: Saturday 09:40 AM
+Last updated: Saturday 10:07 AM
 
 Uphill Travel Status
 

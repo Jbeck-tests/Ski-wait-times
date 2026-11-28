@@ -20,7 +20,7 @@ MID-MOUNTAIN
 °F
 °C
 
-MOSTLY CLOUDY
+PARTLY CLOUDY
 
 H: 32°F / L: 18°F
 
@@ -63,7 +63,7 @@ TUE, DEC 1
 
 H: 33°F / L: 30°F
 
-Wind: 9mph
+Wind: 8mph
 
 Skies: Snow. Snow
 

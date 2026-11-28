@@ -14,17 +14,17 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-32
+31
 °F
 °C
 
-PARTLY CLOUDY
+CLEAR
 
 H: 32°F / L: 21°F
 
-Wind Chill: 29°F
+Wind Chill: 27°F
 
-Wind: 3mph N
+Wind: 4mph N
 
 18
 IN
@@ -43,7 +43,7 @@ Last 48 Hour: 0"
 Base Forecast
 SUN, NOV 29
 
-H: 37°F / L: 30°F
+H: 38°F / L: 31°F
 
 Wind: 11mph
 
