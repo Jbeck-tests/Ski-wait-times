@@ -66,19 +66,19 @@ Season
 Conditions
 Base
 
-36°F
+34°F
 
-Cloudy with Moderate/Heavy Snowfall
-Wind 24 mph W
+Mostly Cloudy
+Wind 17 mph NW
 Mid Mountain
 
 27°F
 
-Cloudy with Moderate/Heavy Snowfall
-Wind 0 mph
+Mostly Cloudy
+Wind 2 mph SE
 Lens Recommendation
 
-AMP Aurora Green Chrome (Ambit)
+AMP LS Bronze Chrome (Shield)
 
 Forecast 
 Previous Day
@@ -93,11 +93,11 @@ Low
 
 25°F
 
-Cloudy with Moderate/Heavy Snowfall
+Mostly Cloudy
 
 Wind
 
-24 mph W
+17 mph NW
 
 Sunday 29th
 High
