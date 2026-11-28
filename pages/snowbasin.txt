@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-28°F
+29°F
 0
 Search Site
 Book Now
@@ -66,19 +66,19 @@ Season
 Conditions
 Base
 
-37°F
+34°F
 
-Partly Cloudy
-Wind 14 mph NW
+Mostly Sunny
+Wind 9 mph NW
 Mid Mountain
 
-28°F
+29°F
 
-Partly Cloudy
-Wind 5 mph NW
+Mostly Sunny
+Wind 1 mph SE
 Lens Recommendation
 
-AMP LS Red Chrome (Ambit)
+AMP Black Chrome (Ambit)
 
 Forecast 
 Previous Day
@@ -97,7 +97,7 @@ Partly Cloudy
 
 Wind
 
-14 mph NW
+9 mph NW
 
 Sunday 29th
 High
