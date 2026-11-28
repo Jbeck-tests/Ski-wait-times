@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 1 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -18,13 +18,13 @@ SUMMIT
 °F
 °C
 
-MOSTLY CLOUDY
+CLOUDY
 
 H: 32°F / L: 21°F
 
-Wind Chill: 27°F
+Wind Chill: 26°F
 
-Wind: 3mph WNW
+Wind: 4mph NW
 
 18
 IN
@@ -45,7 +45,7 @@ SUN, NOV 29
 
 H: 38°F / L: 31°F
 
-Wind: 11mph
+Wind: 12mph
 
 Skies: Partly Cloudy. Windy
 
@@ -53,7 +53,7 @@ MON, NOV 30
 
 H: 33°F / L: 29°F
 
-Wind: 12mph
+Wind: 13mph
 
 Skies: Mostly Cloudy. Cloudy
 
