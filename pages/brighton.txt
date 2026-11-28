@@ -56,16 +56,16 @@ Base Depth
 30"
 LIFT STATUS
 
-Last updated: Saturday 10:07 AM
+Last updated: Saturday 04:00 PM
 
 Lifts Open
-4
+0
 
 of 8
 
 Lifts Closed
 
-4 of 8
+8 of 8
 
 Show legend
 
@@ -73,7 +73,7 @@ Caterpillar
 
 Crest 6
 
-9:00 AM - 4:00 PM
+Closes 12:00 PM
 
 Explorer
 
@@ -88,8 +88,6 @@ Majestic
 Milly Express
 
 Porcupine
-
-Closes 4:00 PM
 
 Snake Creek
 
@@ -295,7 +293,7 @@ Parking Lot
 
 PARKING & LOT STATUS
 
-Last updated: Saturday 10:07 AM
+Last updated: Saturday 04:00 PM
 
 Main Lot
 No Reservations Required Today
