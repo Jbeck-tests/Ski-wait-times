@@ -126,34 +126,34 @@ Forecast
 18°/35°
 Saturday
 
-Snow
+Slight Chance Light Snow
 
-29°/42°
+30°/41°
 Sunday
 
-Partly Sunny
+Mostly Sunny
 
 28°/39°
 Monday
 
 Chance Light Snow
 
-27°/37°
+29°/39°
 Tuesday
 
 Light Snow Likely
 
-22°/39°
+24°/38°
 Wednesday
 
 Chance Light Snow
 
-23°/37°
+24°/37°
 Thursday
 
 Partly Sunny then Slight Chance Light Snow
 
-22°/37°
+23°/37°
 Friday
 
 Chance Light Snow
