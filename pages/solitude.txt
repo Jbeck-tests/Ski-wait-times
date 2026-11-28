@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 1 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -20,7 +20,7 @@ MID-MOUNTAIN
 °F
 °C
 
-PARTLY CLOUDY
+CLEAR
 
 H: 32°F / L: 18°F
 
@@ -53,7 +53,7 @@ Skies: Partly Cloudy. Mostly Clear
 
 MON, NOV 30
 
-H: 33°F / L: 29°F
+H: 33°F / L: 30°F
 
 Wind: 11mph
 
@@ -63,7 +63,7 @@ TUE, DEC 1
 
 H: 33°F / L: 30°F
 
-Wind: 9mph
+Wind: 8mph
 
 Skies: Snow. Snow
 

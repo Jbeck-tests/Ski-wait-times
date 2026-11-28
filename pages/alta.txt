@@ -1,15 +1,6 @@
-SKI
-STAY
-SHOP
 Road: Open|Parking: Available
-MOUNTAIN OPERATIONS
-LIFT AND
-TERRAIN STATUS
 
 Terrain offerings change daily. We anticipate opening Supreme lift this weekend. Snowpine lift opening is TBD.
-
-LIFT, GROOMING AND
-TRAIL STATUS
 
 Alta's Mountain Operations keeps this page up to date so you can find the freshest corduroy or the latest rope drop.
 
@@ -55,8 +46,6 @@ Opens daily
 Closed
 Closed
 Trail & Grooming Status
-TERRAIN
-STATUS
 
 Alta's terrain status dashboard allows you to plan a day of off-piste skiing.
 
@@ -140,8 +129,6 @@ Closed
 SUMMER ROAD
 via Sunnyside
 	
-GATES TO
-SNOWBIRD
 
 These four gates allows you to access Snowbird's 2,500 skiable acres.
 
@@ -169,7 +156,6 @@ Closed
 	
 BLACKJACK TRAVERSE
 via Wildcat
-JOIN OUR POWDER FAMILY
 
 Subscribe to our email newsletters.
 
