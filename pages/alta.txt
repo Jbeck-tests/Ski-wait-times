@@ -25,11 +25,11 @@ Closed
 Trail & Grooming Status
 SUPREME
 
-Opens daily
-@ 09:15 am
+Closes daily
+@ 03:30 pm
 
-Closed
-Closed
+Open
+Open
 Trail & Grooming Status
 SUGARLOAF
 
@@ -41,11 +41,11 @@ Closed
 Trail & Grooming Status
 COLLINS
 
-Opens daily
-@ 09:15 am
+Closes daily
+@ 04:30 pm
 
-Closed
-Closed
+Open
+Open
 Trail & Grooming Status
 WILDCAT
 
@@ -70,7 +70,7 @@ Scheduled for A.M.
 Scheduled for A.M.
 Status	Area	Comments
 
-Closed
+Open
 	
 HIGH TRAVERSE
 via Collins
@@ -81,7 +81,7 @@ Closed
 MAIN STREET
 	
 
-Closed
+Route in Progress
 	
 BALLROOM
 via Collins
@@ -93,7 +93,7 @@ BACKSIDE
 via Collins
 	
 
-Closed
+Open
 	
 EBT/EAST BALDY TRAVERSE
 via Sugarloaf
@@ -111,7 +111,7 @@ MOUNT BALDY
 via Sugarloaf
 	
 
-Closed
+Open
 	
 ROCK N' ROLL
 via Supreme
