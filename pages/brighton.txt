@@ -56,7 +56,7 @@ Base Depth
 30"
 LIFT STATUS
 
-Last updated: Sunday 09:21 AM
+Last updated: Sunday 09:31 AM
 
 Lifts Open
 5
@@ -89,7 +89,11 @@ Milly Express
 
 Porcupine
 
+9:00 AM - 4:00 PM
+
 Snake Creek
+
+9:00 AM - 4:00 PM
 
 TRAIL STATUS
 
@@ -293,7 +297,7 @@ Parking Lot
 
 PARKING & LOT STATUS
 
-Last updated: Sunday 09:21 AM
+Last updated: Sunday 09:31 AM
 
 Main Lot
 No Reservations Required Today
