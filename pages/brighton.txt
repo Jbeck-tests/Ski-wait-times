@@ -56,16 +56,16 @@ Base Depth
 30"
 LIFT STATUS
 
-Last updated: Sunday 03:48 AM
+Last updated: Sunday 09:00 AM
 
 Lifts Open
-0
+3
 
 of 8
 
 Lifts Closed
 
-8 of 8
+5 of 8
 
 Show legend
 
@@ -293,7 +293,7 @@ Parking Lot
 
 PARKING & LOT STATUS
 
-Last updated: Sunday 03:48 AM
+Last updated: Sunday 09:00 AM
 
 Main Lot
 No Reservations Required Today
@@ -316,7 +316,7 @@ Bottom of Milly Lift
 ROAD CONDITIONS
 SR-190 Big Cottonwood Canyon Mouth to Spruces
 
-Last updated: Saturday 09:45 PM
+Last updated: Sunday 01:19 AM
 
 Conditions
 Wet
