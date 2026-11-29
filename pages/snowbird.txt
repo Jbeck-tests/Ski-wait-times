@@ -1,5 +1,5 @@
 Skip To Footer Navigation
-4"
+0"
 34°
 Menu
 Resort Status Update:
@@ -77,7 +77,7 @@ Overnight (4 pm - 9 am)
 
 24 Hour
 
-4"
+0"
 
 Base Depth
 
@@ -113,7 +113,7 @@ for a plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-3
+2
 /14
 Open Lifts
 23
@@ -175,7 +175,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-3
+2
 /14
 Open Trails
 23
@@ -202,7 +202,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-3 of 14
+2 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
