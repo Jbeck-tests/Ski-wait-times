@@ -56,10 +56,10 @@ Base Depth
 30"
 LIFT STATUS
 
-Last updated: Sunday 10:18 AM
+Last updated: Sunday 10:21 AM
 
 Lifts Open
-4
+5
 
 of 8
 
@@ -297,7 +297,7 @@ Parking Lot
 
 PARKING & LOT STATUS
 
-Last updated: Sunday 10:18 AM
+Last updated: Sunday 10:21 AM
 
 Main Lot
 No Reservations Required Today
