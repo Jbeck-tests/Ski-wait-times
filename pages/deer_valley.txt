@@ -14,7 +14,7 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-28
+30
 °F
 °C
 
@@ -22,9 +22,9 @@ SUNNY
 
 H: 38°F / L: 31°F
 
-Wind Chill: 21°F
+Wind Chill: 26°F
 
-Wind: 7mph SSW
+Wind: 4mph S
 
 18
 IN
@@ -63,7 +63,7 @@ H: 33°F / L: 28°F
 
 Wind: 4mph
 
-Skies: Mostly Cloudy. Cloudy
+Skies: Mostly Cloudy. Mostly Cloudy
 
 2" - 2"
 NEW SNOW
@@ -1473,7 +1473,7 @@ DEER VALLEY EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-SCHEDULED
+OPEN
 
 10:00 AM—6:00 PM
 
@@ -1521,7 +1521,7 @@ CLOSED FOR SEASON
 
 SIGNATURES ON MAIN STREET
 
-SCHEDULED
+OPEN
 
 10:00 AM—6:00 PM
 
