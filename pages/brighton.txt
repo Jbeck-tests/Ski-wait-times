@@ -15,7 +15,7 @@ Things To Do
 Plan & Discover
 Host An Event
 Open conditions trails menu
-3"
+6"
 Snow
 Home
 Conditions
@@ -31,32 +31,32 @@ LIVE CAMS
 UPHILL TRAVEL
 SNOW CONDITIONS
 Brighton
-3"
+6"
 
 Snow 24 Hrs.
 
 Snow Overnight
 
-3"
+0"
 
 Snow 48 Hrs.
 
-3"
+6"
 
 Snow 7 Days
 
-3"
+6"
 
 Snow Season Total
 
-80"
+83"
 
 Base Depth
 
 30"
 LIFT STATUS
 
-Last updated: Saturday 04:00 PM
+Last updated: Sunday 03:48 AM
 
 Lifts Open
 0
@@ -73,7 +73,7 @@ Caterpillar
 
 Crest 6
 
-Closes 12:00 PM
+9:00 AM - 4:00 PM
 
 Explorer
 
@@ -93,7 +93,7 @@ Snake Creek
 
 TRAIL STATUS
 
-Last updated: Saturday 10:07 AM
+Last updated: Sunday 03:48 AM
 
 Trails Open
 20
@@ -293,7 +293,7 @@ Parking Lot
 
 PARKING & LOT STATUS
 
-Last updated: Saturday 04:00 PM
+Last updated: Sunday 03:48 AM
 
 Main Lot
 No Reservations Required Today
@@ -316,7 +316,7 @@ Bottom of Milly Lift
 ROAD CONDITIONS
 SR-190 Big Cottonwood Canyon Mouth to Spruces
 
-Last updated: Saturday 09:00 AM
+Last updated: Saturday 09:45 PM
 
 Conditions
 Wet
@@ -330,7 +330,7 @@ Ride the Ski Bus
 Route 972 Map & Bus Schedule
 UPHILL TRAVEL
 
-Last updated: Saturday 10:07 AM
+Last updated: Sunday 03:48 AM
 
 Uphill Travel Status
 

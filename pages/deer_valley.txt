@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -14,17 +14,17 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-27
+26
 °F
 °C
 
-SUNNY
+CLEAR
 
-H: 32°F / L: 21°F
+H: 38°F / L: 31°F
 
-Wind Chill: 27°F
+Wind Chill: 19°F
 
-Wind: 1mph WNW
+Wind: 6mph SSE
 
 18
 IN
@@ -41,19 +41,11 @@ Last 24 Hour: 2"
 Last 48 Hour: 0"
 
 Base Forecast
-SUN, NOV 29
-
-H: 38°F / L: 31°F
-
-Wind: 12mph
-
-Skies: Partly Cloudy. Windy
-
 MON, NOV 30
 
 H: 33°F / L: 29°F
 
-Wind: 13mph
+Wind: 14mph
 
 Skies: Mostly Cloudy. Cloudy
 
@@ -61,9 +53,17 @@ TUE, DEC 1
 
 H: 32°F / L: 30°F
 
-Wind: 10mph
+Wind: 11mph
 
 Skies: Snow. Snow
+
+WED, DEC 2
+
+H: 33°F / L: 28°F
+
+Wind: 4mph
+
+Skies: Mostly Cloudy. Cloudy
 
 2" - 2"
 NEW SNOW
@@ -1347,7 +1347,7 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1473,7 +1473,7 @@ DEER VALLEY EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 10:00 AM—6:00 PM
 
@@ -1521,7 +1521,7 @@ CLOSED FOR SEASON
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—6:00 PM
 

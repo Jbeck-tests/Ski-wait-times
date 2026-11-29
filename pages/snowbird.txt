@@ -1,5 +1,5 @@
 Skip To Footer Navigation
-0"
+4"
 22°
 Menu
 Resort Status Update:
@@ -77,31 +77,29 @@ Overnight (4 pm - 9 am)
 
 24 Hour
 
-0"
+4"
 
 Base Depth
 
-37"
+39"
 
 Season Total
 
-80"
+84"
 
-November 28, 2026 - 08:12 am
+November 29, 2026 - 06:01 am
 
 Resort Update:
 
-The Gadzoom, Wilbere and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting. The Aerial Tram and Little Cloud are expected to have a delayed opening due to high winds at upper elevations. 
+The Aerial Tram, Little Cloud, Gadzoom, Wilbere and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting. 
 
-All uphill travel is closed and early-season conditions exist. Please be aware of objects at or below the snow surface. 
+All uphill travel is closed, and early-season conditions exist. Please be aware of objects at or below the snow surface. 
 
 Mountain Report:
 
-Happy Saturday! The storm that was forecasted for overnight got caught up in those classic Thanksgiving travel delays and is just now arriving at the mountain. We're now looking at 2-4 inches of fresh snow falling from 6-9a and light flurries continuing through 11a. Strong winds are accompanying the storm, so bundle up and keep an eye out for shifts to lift and terrain status throughout the day. 
+Happy Sunday! We got a fresh 4" of new snow during the day yesterday and there is more forecasted for this week. Today should be mostly sunny with the highs in the mid 30s.
 
-But what about the skiing? How's the skiing?!? It's superb. The bumps are skiing soft and the groomers are holding an edge admirably. I'll be lapping Gadzoom today but you really can't go wrong wherever you choose to make your turns. 
-
-No events on the calendar today, but might I suggest stopping by The Nest for their incredible Butter Chicken? It's so good that I, personally, consider it a glorious event every time I dig it. 
+The Bird is skiing great after the recent snowfall and the mountain has softened up. It was windy yesterday so keep an eye out for sheltered slopes to find the best snow. The upper mountain was on wind hold yesterday so there should still be plenty of fresh tracks to be had up there.
 
 It’s early season, so take it easy out there. Ski and ride in control, respect closures and rope lines, and remember that lift and terrain availability can change throughout the day.
 
@@ -115,7 +113,7 @@ for a plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-2
+0
 /14
 Open Lifts
 18
@@ -123,40 +121,40 @@ Open Lifts
 Open Trails
 Forecast
 > View full weather forecast
-18°/35°
-Saturday
-
-Slight Chance Light Snow
-
-30°/41°
+30°/42°
 Sunday
 
 Mostly Sunny
 
-28°/39°
+29°/40°
 Monday
 
 Chance Light Snow
 
-29°/39°
+29°/38°
 Tuesday
 
-Light Snow Likely
+Light Snow
 
 24°/38°
 Wednesday
 
 Chance Light Snow
 
-24°/37°
+25°/38°
 Thursday
 
 Partly Sunny then Slight Chance Light Snow
 
-23°/37°
+24°/38°
 Friday
 
 Chance Light Snow
+
+23°/36°
+Saturday
+
+Light Snow Likely
 
 Webcams
 > View all webcams
@@ -177,7 +175,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-2
+0
 /14
 Open Trails
 18
@@ -204,7 +202,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-2 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	

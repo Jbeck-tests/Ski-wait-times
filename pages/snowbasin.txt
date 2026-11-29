@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-25°F
+27°F
 0
 Search Site
 Book Now
@@ -40,7 +40,7 @@ Due to snowmaking operations and our teams gearing up for Opening Day, all uphil
 
 Last Updated Nov 28, 7:20 AM MT
 
-Last Updated: Nov 28, 5:43 AM MT
+Last Updated: Nov 29, 5:47 AM MT
 
 Snow Report
 Overnight
@@ -53,11 +53,11 @@ Base
 
 24 hours
 
-0”
+1”
 
 Season
 
-33”
+34”
 
 7 days
 
@@ -66,40 +66,25 @@ Season
 Conditions
 Base
 
-34°F
+21°F
 
-Mostly Sunny
-Wind 9 mph NW
+Mostly Cloudy
+Wind 6 mph S
 Mid Mountain
 
-25°F
+27°F
 
-Mostly Sunny
-Wind 0 mph
+Mostly Cloudy
+Wind 2 mph S
 Lens Recommendation
 
-AMP Black Chrome (Ambit)
+AMP LS Bronze Chrome (Shield)
 
 Forecast 
 Previous Day
 Next Day
 Extended Forecast (NOAA)
 Today
-High
-
-41°F
-
-Low
-
-25°F
-
-Partly Cloudy
-
-Wind
-
-9 mph NW
-
-Sunday 29th
 High
 
 37°F
@@ -109,6 +94,10 @@ Low
 21°F
 
 Mostly Cloudy
+
+Wind
+
+6 mph S
 
 Monday 30th
 High
@@ -135,7 +124,7 @@ Cloudy with Moderate/Heavy Snowfall
 Wednesday 2nd
 High
 
-36°F
+37°F
 
 Low
 
@@ -157,7 +146,7 @@ Mostly Cloudy
 Friday 4th
 High
 
-32°F
+34°F
 
 Low
 
@@ -173,6 +162,8 @@ High
 Low
 
 28°F
+
+Cloudy with Moderate/Heavy Snowfall
 
 Lifts
 
