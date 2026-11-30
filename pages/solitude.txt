@@ -13,7 +13,7 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-28
+29
 °F
 °C
 
@@ -21,7 +21,7 @@ PARTLY CLOUDY
 
 H: 33°F / L: 30°F
 
-Wind Chill: 28°F
+Wind Chill: 29°F
 
 Wind: 0mph N
 
@@ -44,7 +44,7 @@ TUE, DEC 1
 
 H: 34°F / L: 31°F
 
-Wind: 10mph
+Wind: 11mph
 
 Skies: Snow. Snow
 
