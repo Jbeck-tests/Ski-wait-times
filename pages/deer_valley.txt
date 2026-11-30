@@ -14,17 +14,17 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-33
+34
 °F
 °C
 
-MOSTLY CLOUDY
+CLOUDY
 
 H: 33°F / L: 29°F
 
-Wind Chill: 23°F
+Wind Chill: 25°F
 
-Wind: 16mph SSE
+Wind: 13mph WSW
 
 18
 IN
