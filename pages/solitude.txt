@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,19 +13,19 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-35
+28
 °F
 °C
 
-CLEAR
+PARTLY CLOUDY
 
-H: 39°F / L: 31°F
+H: 33°F / L: 30°F
 
-Wind Chill: 35°F
+Wind Chill: 28°F
 
 Wind: 0mph N
 
-26
+27
 IN
 CM
 
@@ -35,19 +35,11 @@ Conditions: Variable Conditions
 
 Season Total: 63"
 
-Last 24 Hour: 1"
+Last 24 Hour: 0"
 
-Last 48 Hour: 3"
+Last 48 Hour: 1"
 
 Mid-Mountain Forecast
-MON, NOV 30
-
-H: 33°F / L: 29°F
-
-Wind: 12mph
-
-Skies: Cloudy. Cloudy
-
 TUE, DEC 1
 
 H: 34°F / L: 31°F
@@ -58,20 +50,28 @@ Skies: Snow. Snow
 
 WED, DEC 2
 
-H: 35°F / L: 27°F
+H: 35°F / L: 28°F
 
 Wind: 4mph
 
-Skies: Cloudy. Partly Cloudy
+Skies: Cloudy. Mostly Cloudy
+
+THU, DEC 3
+
+H: 34°F / L: 29°F
+
+Wind: 3mph
+
+Skies: Mostly Cloudy. Cloudy
 
 --" - --"
 NEW SNOW
 
 Mid-Mountain
 
-1"
+0"
 TODAY
-3"
+1"
 2-DAY
 3"
 3-DAY
@@ -86,7 +86,7 @@ OPEN LIFTS
 GROOMED RUNS
 DAILY MESSAGE
 
-November 29, 2026 at 5:10 a.m. — Close out the Thanksgiving weekend skiing and riding Solitude. The quick-hit storm has moved along, leaving us with partly cloudy skies and three inches of new snow. The storm provided a nice little refresh that should make for fun cruising today. Eagle Express is now open, providing access to Sunshine Bowl and Lower Sundancer. Eagle joins Apex Express, Moonbeam Express, Link, and the Magic Carpet, serving nine trails and the Upper Tude Dude’s Terrain Park. Early season conditions exist. Please check your speed and keep your eyes open for other skiers and riders, especially at trail junctions. Apex and Eagle terrain should be considered “experts only.” Solitude’s Black Friday sale continues with great deals on lift tickets and lodging. Grab a Solitude S-Card and ski for 80 dollars a day!
+November 30, 2026 at 5:20 a.m. — Mondays are better in the mountains! Keep the weekend stoke alive with some Monday laps. Today, we are expecting mild temperatures in the mid-30s with a chance of a few flurries flying by, though little to no accumulation is expected. This weekend’s snowfall gave the mountain a nice refresh, making for some fun early-season turns. Take advantage of the recently opened Eagle Express terrain and cruise down Sunshine Bowl or Lower Sundancer. Apex Express and Eagle Express terrain should be considered “experts only.” Our mountain teams continue to work hard to bring you more terrain, so please respect all closures and stay within rope lines. Early-season conditions exist, so check your speed and keep your eyes open for other skiers and riders. Today is the last day to take advantage of our Black Friday and Cyber Monday savings — secure up to 30% off lodging and grab a Solitude S-Card for as low as $80!
 
 MORE RESOURCES
 Buy Lift Tickets

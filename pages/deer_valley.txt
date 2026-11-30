@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -14,17 +14,17 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-40
+33
 °F
 °C
 
-SUNNY
+CLOUDY
 
-H: 38°F / L: 31°F
+H: 33°F / L: 29°F
 
-Wind Chill: 36°F
+Wind Chill: 24°F
 
-Wind: 6mph SW
+Wind: 13mph SSE
 
 18
 IN
@@ -34,51 +34,51 @@ MID-MOUNTAIN BASE
 
 Conditions: --
 
-Season Total: 27"
+Season Total: 30"
 
-Last 24 Hour: 2"
+Last 24 Hour: 0"
 
 Last 48 Hour: 0"
 
 Base Forecast
-MON, NOV 30
-
-H: 33°F / L: 29°F
-
-Wind: 14mph
-
-Skies: Windy. Cloudy
-
 TUE, DEC 1
 
-H: 33°F / L: 30°F
+H: 32°F / L: 31°F
 
-Wind: 12mph
+Wind: 13mph
 
 Skies: Snow. Snow
 
 WED, DEC 2
 
-H: 34°F / L: 28°F
+H: 34°F / L: 29°F
 
-Wind: 4mph
+Wind: 5mph
 
-Skies: Mostly Cloudy. Mostly Cloudy
+Skies: Cloudy. Mostly Cloudy
 
-2" - 2"
+THU, DEC 3
+
+H: 33°F / L: 28°F
+
+Wind: 5mph
+
+Skies: Mostly Cloudy. Cloudy
+
+0" - 0"
 NEW SNOW
 
 Mid-Mountain
 
-2"
+0"
 TODAY
 0"
 2-DAY
-0"
+3"
 3-DAY
-27"
+30"
 SEASON TOTAL
-27"
+30"
 0 / 209
 OPEN TRAILS
 0 / 209
@@ -172,7 +172,7 @@ FLAGSTAFF MOUNTAIN
 
 JUDGE
 
-9:00 AM—4:00 PM
+Closed—Closed
 
 CLOSED FOR SEASON
 
@@ -1335,7 +1335,7 @@ ROSSIGNOL HIGH PERFORMANCE TEST CENTER
 
 CLOSED FOR SEASON
 
-9:00 AM—3:30 PM
+Closed—Closed
 
 SKI RACING
 
@@ -1347,7 +1347,7 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1378,7 +1378,7 @@ CHUTE ELEVEN
 
 CLOSED FOR SEASON
 
-11:00 AM—6:00 PM
+Closed—Closed
 
 CUSHING'S CABIN
 
@@ -1396,7 +1396,7 @@ FIRESIDE DINING
 
 CLOSED FOR SEASON
 
-5:30 PM—10:00 PM
+Closed—Closed
 
 SILVER LAKE
 
@@ -1422,7 +1422,7 @@ SNOWSHOE TOMMY'S
 
 CLOSED FOR SEASON
 
-9:00 AM—3:30 PM
+Closed—Closed
 
 THE STICKY WICKET
 
@@ -1466,14 +1466,14 @@ THE BRASS TAG
 
 CLOSED FOR SEASON
 
-5:00 PM—9:00 PM
+Closed—Closed
 
 SHOPPING
 DEER VALLEY EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 10:00 AM—6:00 PM
 
@@ -1521,7 +1521,7 @@ CLOSED FOR SEASON
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—6:00 PM
 
@@ -1568,7 +1568,7 @@ SNOW PARK TICKET OFFICE
 
 CLOSED FOR SEASON
 
-Closed—Closed
+9:30 AM—3:30 PM
 
 TRAIL MAPS
 WINTER INTERACTIVE MAP

@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 0"
-34°
+28°
 Menu
 Resort Status Update:
 
@@ -81,29 +81,31 @@ Overnight (4 pm - 9 am)
 
 Base Depth
 
-39"
+38"
 
 Season Total
 
 84"
 
-November 29, 2026 - 06:00 am
+November 30, 2026 - 05:30 am
 
-Resort Update:
+Resort Update: 
 
-The Aerial Tram, Little Cloud, Gadzoom, Wilbere and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting. 
+The Aerial Tram, Little Cloud, Gadzoom, Wilbere and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting.  
 
-All uphill travel is closed, and early-season conditions exist. Please be aware of objects at or below the snow surface. 
+All uphill travel is closed, and early-season conditions exist. Please be aware of objects at or below the snow surface.  
 
-Mountain Report:
+ 
 
-Happy Sunday! We got a fresh 4" of new snow during the day yesterday and there is more forecasted for this week. Today should be mostly sunny with the highs in the mid 30s.
+Mountain Report: 
 
-The Bird is skiing great after the recent snowfall and the mountain has softened up. It was windy yesterday so keep an eye out for sheltered slopes to find the best snow. The upper mountain was on wind hold yesterday so there should still be plenty of fresh tracks to be had up there.
+This week is shaping up to be great, with more snow on the horizon. Skies will stay mostly cloudy with continued SW winds. Today's high will be near 40 degrees. 
 
-It’s early season, so take it easy out there. Ski and ride in control, respect closures and rope lines, and remember that lift and terrain availability can change throughout the day.
+The Bird is skiing great and holding the existing snow well. Our recent snowfall has left us with a great start to our base on the mountain. There was some wind yesterday, so the best bet for the softest snow will be on our sheltered slopes. The groomers are skiing great and should be primed to lay some trenches on. 
 
-Give me The Bird.
+It’s early season, so take it easy out there. Ski and ride in control, respect closures and rope lines, and remember that lift and terrain availability can change throughout the day. 
+
+Give me The Bird. 
 
 > View full mountain report
 
@@ -113,7 +115,7 @@ for a plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-1
+0
 /14
 Open Lifts
 23
@@ -121,40 +123,40 @@ Open Lifts
 Open Trails
 Forecast
 > View full weather forecast
-30°/42°
-Sunday
-
-Mostly Sunny
-
 29°/39°
 Monday
 
-Slight Chance Light Snow
+Chance Light Snow then Mostly Cloudy
 
 30°/39°
 Tuesday
 
 Light Snow
 
-25°/39°
+26°/41°
 Wednesday
 
 Chance Light Snow
 
-26°/39°
+28°/39°
 Thursday
 
 Partly Sunny
 
-26°/39°
+27°/39°
 Friday
 
-Chance Light Snow
+Light Snow Likely
 
-24°/35°
+23°/36°
 Saturday
 
 Light Snow
+
+21°/35°
+Sunday
+
+Chance Light Snow
 
 Webcams
 > View all webcams
@@ -175,7 +177,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-1
+0
 /14
 Open Trails
 23
@@ -202,7 +204,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-1 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	

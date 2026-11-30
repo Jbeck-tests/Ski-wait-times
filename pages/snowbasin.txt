@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-38°F
+34°F
 0
 Search Site
 Book Now
@@ -40,12 +40,16 @@ Due to snowmaking operations and our teams gearing up for Opening Day, all uphil
 
 Last Updated Nov 28, 7:20 AM MT
 
-Last Updated: Nov 29, 5:47 AM MT
+Last Updated: Nov 30, 6:32 AM MT
 
 Snow Report
+Since 5am
+
+1”
+
 Overnight
 
-0”
+1”
 
 Base
 
@@ -57,49 +61,34 @@ Base
 
 Season
 
-34”
+35”
 
 7 days
 
-1”
+2”
 
 Conditions
 Base
 
-37°F
+34°F
 
-Partly Cloudy
-Wind 2 mph S
+Cloudy with Moderate/Heavy Snowfall
+Wind 6 mph S
 Mid Mountain
 
-38°F
+34°F
 
-Partly Cloudy
-Wind 3 mph SE
+Cloudy with Moderate/Heavy Snowfall
+Wind 7 mph E
 Lens Recommendation
 
-AMP LS Red Chrome (Ambit)
+AMP Aurora Green Chrome (Ambit)
 
 Forecast 
 Previous Day
 Next Day
 Extended Forecast (NOAA)
 Today
-High
-
-37°F
-
-Low
-
-21°F
-
-Mostly Cloudy
-
-Wind
-
-2 mph S
-
-Monday 30th
 High
 
 36°F
@@ -109,6 +98,10 @@ Low
 34°F
 
 Cloudy with Moderate/Heavy Snowfall
+
+Wind
+
+6 mph S
 
 Tuesday 1st
 High
@@ -128,36 +121,36 @@ High
 
 Low
 
-30°F
+34°F
 
-Cloudy with Moderate/Heavy Snowfall
+Mostly Cloudy
 
 Thursday 3rd
 High
 
-34°F
+36°F
 
 Low
 
-28°F
+30°F
 
 Mostly Cloudy
 
 Friday 4th
 High
 
-34°F
+36°F
 
 Low
 
-30°F
+34°F
 
 Cloudy with Moderate/Heavy Snowfall
 
 Saturday 5th
 High
 
-34°F
+36°F
 
 Low
 
@@ -172,11 +165,13 @@ High
 
 Low
 
-32°F
+28°F
+
+Cloudy with Moderate/Heavy Snowfall
 
 Lifts
 
-4 / 13 Lifts Open
+3 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -234,7 +229,7 @@ Becker
  
 Chair
 	
-Lift Open
+Lift Closed
 	9:00 AM – 4:00 PM
 Porcupine	
  
