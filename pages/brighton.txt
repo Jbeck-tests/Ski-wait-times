@@ -56,7 +56,7 @@ Base Depth
 30"
 LIFT STATUS
 
-Last updated: Monday 10:09 AM
+Last updated: Monday 11:29 AM
 
 Lifts Open
 4
@@ -93,7 +93,7 @@ Snake Creek
 
 TRAIL STATUS
 
-Last updated: Monday 10:09 AM
+Last updated: Monday 11:29 AM
 
 Trails Open
 33
@@ -293,7 +293,7 @@ Parking Lot
 
 PARKING & LOT STATUS
 
-Last updated: Monday 10:09 AM
+Last updated: Monday 11:29 AM
 
 Main Lot
 No Reservations Required Today
@@ -330,7 +330,7 @@ Ride the Ski Bus
 Route 972 Map & Bus Schedule
 UPHILL TRAVEL
 
-Last updated: Monday 10:09 AM
+Last updated: Monday 11:29 AM
 
 Uphill Travel Status
 

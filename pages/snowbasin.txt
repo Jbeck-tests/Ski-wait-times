@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-35°F
+34°F
 0
 Search Site
 Book Now
@@ -70,16 +70,16 @@ Season
 Conditions
 Base
 
-36°F
+37°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind 4 mph SW
 Mid Mountain
 
-35°F
+34°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 5 mph SE
+Wind 15 mph E
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -91,7 +91,7 @@ Extended Forecast (NOAA)
 Today
 High
 
-36°F
+37°F
 
 Low
 
@@ -106,22 +106,22 @@ Wind
 Tuesday 1st
 High
 
-37°F
+39°F
 
 Low
 
-32°F
+34°F
 
 Cloudy with Moderate/Heavy Snowfall
 
 Wednesday 2nd
 High
 
-37°F
+39°F
 
 Low
 
-34°F
+36°F
 
 Mostly Cloudy
 
@@ -132,7 +132,7 @@ High
 
 Low
 
-30°F
+34°F
 
 Mostly Cloudy
 
@@ -165,7 +165,7 @@ High
 
 Low
 
-28°F
+30°F
 
 Cloudy with Moderate/Heavy Snowfall
 
