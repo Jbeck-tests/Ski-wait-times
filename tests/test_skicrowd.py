@@ -598,3 +598,12 @@ def test_snowbird_open_lifts_and_hidden_run_tables():
     assert one == [{"name": "Big Emma", "status": "open", "group": "Gad Valley", "kind": "run", "difficulty": "Easiest", "groomed": True}]
     live = row.replace('icon open"', 'icon opening"').replace("7ED321", "8BC53F")      # the live page's open icon
     assert runs.parse_snowbird(lifts.snowbird_items(live))[0]["status"] == "open"
+
+
+def test_alta_open_lifts():
+    from pathlib import Path
+    from skicrowd import lifts
+    txt = (Path(__file__).parent / "fixtures" / "lifts_alta_open.txt").read_text()
+    got = {x.lift: x.status for x in lifts.parse("alta", txt)}
+    # once open, rows read "<LIFT> / Closes daily / @ 04:30 pm / Open"
+    assert got == {"Sunnyside": "open", "Supreme": "open", "Sugarloaf": "open", "Collins": "open", "Wildcat": "open"}

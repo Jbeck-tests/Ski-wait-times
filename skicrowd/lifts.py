@@ -45,7 +45,7 @@ STATUS = {
 TYPE_PREFIX = re.compile(r"(?i)^(tram|gondola|double|triple|quad|six|carpet|conveyor|chair|surface|t-bar)\s+")
 LIFT_TYPES = re.compile(r"(?i)^(tram|gondola|(detachable|fixed[- ]grip)?\s*chair\s*lift|chairlift|chair|surface( lift)?|"
                         r"conveyor( lift)?|high[- ]speed (quad|six)|quad|triple|double|t-bar|rope tow)$")
-NOT_A_NAME = re.compile(r"(?i)(\d{1,2}:\d{2}|[—–]|^@|opens daily|grooming status|^show (closed|open)|lift name|"
+NOT_A_NAME = re.compile(r"(?i)(\d{1,2}:\d{2}|[—–]|^@|(opens|closes) daily|grooming status|^show (closed|open)|lift name|"
                         r"^\d+\s*/\s*\d+|^lifts?$|^lift key$|^toggle|^status$|^hours$)")
 
 
