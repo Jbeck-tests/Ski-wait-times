@@ -2,9 +2,9 @@ Skip To Footer Navigation
 0"
 33°
 Menu
-Resort Status Update:
+Scheduled Road Closure
 
-All Uphill travel is CLOSED for snowmaking and winter 2026/27 on-mountain preparation. Snowbird is scheduled to open for lift-serviced operations on November 25.
+A road closure is scheduled for SR-210 for UDOT avalanche mitigation testing starting Tuesday, December 1st at 12:30am. The estimated time of reopening is 8:00am Tuesday, December 1st.​
 
 Book Lodging
 Passes & Tickets
@@ -91,11 +91,11 @@ November 30, 2026 - 05:30 am
 
 Resort Update: 
 
+A road closure is scheduled for SR-210 for UDOT avalanche mitigation testing starting Tuesday, December 1st at 12:30am. The estimated time of reopening is 8:00am Tuesday, December 1st.​
+
 The Aerial Tram, Little Cloud, Gadzoom, Wilbere and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting.  
 
 All uphill travel is closed, and early-season conditions exist. Please be aware of objects at or below the snow surface.  
-
- 
 
 Mountain Report: 
 
@@ -115,7 +115,7 @@ for a plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-5
+2
 /14
 Open Lifts
 23
@@ -177,7 +177,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-5
+2
 /14
 Open Trails
 23
@@ -204,7 +204,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-5 of 14
+2 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
