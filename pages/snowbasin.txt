@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-34°F
+36°F
 0
 Search Site
 Book Now
@@ -76,10 +76,10 @@ Cloudy with Moderate/Heavy Snowfall
 Wind 4 mph SW
 Mid Mountain
 
-34°F
+36°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 1 mph NW
+Wind 4 mph N
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -168,6 +168,15 @@ Low
 30°F
 
 Cloudy with Moderate/Heavy Snowfall
+
+Monday 7th
+High
+
+30°F
+
+Low
+
+30°F
 
 Lifts
 
