@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -14,7 +14,7 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-32
+36
 °F
 °C
 
@@ -22,9 +22,9 @@ PARTLY CLOUDY
 
 H: 34°F / L: 29°F
 
-Wind Chill: 27°F
+Wind Chill: 29°F
 
-Wind: 5mph SSW
+Wind: 9mph SSW
 
 18
 IN
