@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 1 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,15 +13,15 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-26
+27
 °F
 °C
 
 PARTLY CLOUDY
 
-H: 33°F / L: 30°F
+H: 34°F / L: 31°F
 
-Wind Chill: 26°F
+Wind Chill: 27°F
 
 Wind: 0mph N
 
@@ -50,11 +50,11 @@ Skies: Snow. Snow
 
 WED, DEC 2
 
-H: 35°F / L: 28°F
+H: 36°F / L: 28°F
 
 Wind: 4mph
 
-Skies: Cloudy. Mostly Cloudy
+Skies: Cloudy. Cloudy
 
 THU, DEC 3
 
