@@ -123,17 +123,17 @@ Open Lifts
 Open Trails
 Forecast
 > View full weather forecast
-29°/39°
+30°/39°
 Monday
 
-Chance Light Snow then Mostly Cloudy
+Chance Light Snow
 
-30°/39°
+30°/40°
 Tuesday
 
 Light Snow
 
-26°/41°
+28°/41°
 Wednesday
 
 Chance Light Snow
@@ -143,17 +143,17 @@ Thursday
 
 Partly Sunny
 
-27°/39°
+27°/38°
 Friday
 
 Light Snow Likely
 
-23°/36°
+24°/35°
 Saturday
 
 Light Snow
 
-21°/35°
+21°/33°
 Sunday
 
 Chance Light Snow
