@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 1"
-28°
+30°
 Menu
 Resort Status Update:
 
@@ -124,7 +124,7 @@ Forecast
 31°/40°
 Tuesday
 
-Chance Light Snow
+Mostly Cloudy
 
 28°/42°
 Wednesday
@@ -141,20 +141,20 @@ Friday
 
 Snow
 
-20°/31°
+18°/31°
 Saturday
 
-Snow
+Light Snow
 
-17°/31°
+16°/30°
 Sunday
 
-Chance Light Snow
+Slight Chance Light Snow then Partly Sunny
 
-16°/31°
+15°/31°
 Monday
 
-Chance Light Snow
+Slight Chance Light Snow
 
 Webcams
 > View all webcams
