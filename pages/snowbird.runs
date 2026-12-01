@@ -62,7 +62,7 @@ run	Red Lens Line	closed	black
 run	Regulator Gully	open	blue	
 run	Regulator Johnson	open	black	1
 run	Restaurant Roll	closed	black-2	
-run	Road to Provo	open	black	
+run	Road to Provo	closed	black	
 run	Roger's Run	open	blue	1
 run	S.T.H.	closed	black	
 run	Shireen	open	black	
