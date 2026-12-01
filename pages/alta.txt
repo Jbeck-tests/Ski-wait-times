@@ -28,11 +28,11 @@ Open
 Trail & Grooming Status
 SUPREME
 
-Opens daily
-@ 09:15 am
+Closes daily
+@ 03:30 pm
 
-Closed
-Closed
+Open
+Open
 Trail & Grooming Status
 SUGARLOAF
 
@@ -122,7 +122,7 @@ via Supreme
 EXPERTS ONLY NOT GROOMED
 
 
-Scheduled for A.M.
+Open
 	
 CATHERINE'S AREA
 via Supreme
