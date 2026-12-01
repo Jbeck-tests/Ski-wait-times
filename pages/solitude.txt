@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 7 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,15 +13,15 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-30
+31
 °F
 °C
 
-MOSTLY CLOUDY
+PARTLY CLOUDY
 
 H: 34°F / L: 32°F
 
-Wind Chill: 30°F
+Wind Chill: 31°F
 
 Wind: 0mph N
 
