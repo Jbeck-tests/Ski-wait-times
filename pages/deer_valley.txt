@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 8 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -22,9 +22,9 @@ MOSTLY CLOUDY
 
 H: 33°F / L: 31°F
 
-Wind Chill: 30°F
+Wind Chill: 32°F
 
-Wind: 7mph SSE
+Wind: 5mph SE
 
 18
 IN
@@ -132,7 +132,7 @@ WASATCH EXPRESS
 
 9:00 AM—3:45 PM
 
-OPEN
+SCHEDULED
 
 KEETLEY POINT
 
