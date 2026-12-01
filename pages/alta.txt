@@ -1,7 +1,9 @@
+Highway 210 is closed for avalanche mitigation. Estimated opening at 8am. Follow UDOT Cottonwoods for the latest.
+
 SKI
 STAY
 SHOP
-Road: Open|Parking: Available
+Road: Closed|Parking: Available
 MOUNTAIN OPERATIONS
 LIFT AND
 TERRAIN STATUS
@@ -73,7 +75,7 @@ Scheduled for A.M.
 Scheduled for A.M.
 Status	Area	Comments
 
-Closed
+Scheduled for A.M.
 	
 HIGH TRAVERSE
 via Collins
@@ -96,7 +98,7 @@ BACKSIDE
 via Collins
 	
 
-Closed
+Scheduled for A.M.
 	
 EBT/EAST BALDY TRAVERSE
 via Sugarloaf
@@ -114,7 +116,7 @@ MOUNT BALDY
 via Sugarloaf
 	
 
-Closed
+Scheduled for A.M.
 	
 ROCK N' ROLL
 via Supreme
