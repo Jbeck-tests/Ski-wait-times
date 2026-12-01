@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 4 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -18,13 +18,13 @@ SUMMIT
 °F
 °C
 
-MOSTLY CLOUDY
+PARTLY CLOUDY
 
 H: 33°F / L: 31°F
 
-Wind Chill: 32°F
+Wind Chill: 35°F
 
-Wind: 5mph SE
+Wind: 2mph W
 
 18
 IN
@@ -292,7 +292,7 @@ CARPENTER EXPRESS
 
 9:00 AM—4:15 PM
 
-OPEN
+SCHEDULED
 
 CROWN POINT
 
@@ -304,7 +304,7 @@ HOMESTAKE EXPRESS
 
 9:00 AM—4:15 PM
 
-OPEN
+SCHEDULED
 
 SILVER LAKE EXPRESS
 
