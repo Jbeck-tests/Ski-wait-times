@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 7 minutes ago
+Updated 5 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -18,13 +18,13 @@ SUMMIT
 °F
 °C
 
-PARTLY CLOUDY
+CLOUDY
 
-H: 33°F / L: 32°F
+H: 33°F / L: 31°F
 
-Wind Chill: 29°F
+Wind Chill: 27°F
 
-Wind: 9mph SSE
+Wind: 14mph SSE
 
 18
 IN
@@ -43,11 +43,11 @@ Last 48 Hour: 0"
 Base Forecast
 WED, DEC 2
 
-H: 34°F / L: 29°F
+H: 33°F / L: 29°F
 
-Wind: 7mph
+Wind: 6mph
 
-Skies: Snow Showers. Mostly Cloudy
+Skies: Cloudy. Mostly Cloudy
 
 THU, DEC 3
 
