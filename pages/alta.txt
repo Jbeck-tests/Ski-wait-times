@@ -28,11 +28,11 @@ Open
 Trail & Grooming Status
 SUPREME
 
-Closes daily
-@ 03:30 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 SUGARLOAF
 
@@ -114,7 +114,7 @@ MOUNT BALDY
 via Sugarloaf
 	
 
-Open
+Closed
 	
 ROCK N' ROLL
 via Supreme
@@ -122,13 +122,13 @@ via Supreme
 EXPERTS ONLY NOT GROOMED
 
 
-Open
+Closed
 	
 CATHERINE'S AREA
 via Supreme
 	
 
-Open
+Closed
 	
 SUPREME BOWL
 via Supreme

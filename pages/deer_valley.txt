@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 8 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -24,7 +24,7 @@ H: 33°F / L: 31°F
 
 Wind Chill: 30°F
 
-Wind: 8mph ESE
+Wind: 7mph SSE
 
 18
 IN
@@ -47,7 +47,7 @@ H: 33°F / L: 29°F
 
 Wind: 6mph
 
-Skies: Cloudy. Mostly Cloudy
+Skies: Snow. Mostly Cloudy
 
 THU, DEC 3
 
@@ -61,7 +61,7 @@ FRI, DEC 4
 
 H: 28°F / L: 21°F
 
-Wind: 11mph
+Wind: 10mph
 
 Skies: Snow. Snow
 
@@ -1446,7 +1446,7 @@ Closed—Closed
 
 DEER VALLEY CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—3:30 PM
 
