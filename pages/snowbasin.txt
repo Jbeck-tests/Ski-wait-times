@@ -67,17 +67,17 @@ Base
 
 36°F
 
-Cloudy with Moderate/Heavy Snowfall
-Wind 4 mph SE
+Mostly Cloudy
+Wind 4 mph S
 Mid Mountain
 
 36°F
 
-Cloudy with Moderate/Heavy Snowfall
-Wind 4 mph E
+Mostly Cloudy
+Wind 3 mph E
 Lens Recommendation
 
-AMP Aurora Green Chrome (Ambit)
+AMP LS Bronze Chrome (Shield)
 
 Forecast 
 Previous Day
@@ -92,11 +92,11 @@ Low
 
 34°F
 
-Cloudy with Moderate/Heavy Snowfall
+Mostly Cloudy
 
 Wind
 
-4 mph SE
+4 mph S
 
 Wednesday 2nd
 High
@@ -134,7 +134,7 @@ Cloudy with Moderate/Heavy Snowfall
 Saturday 5th
 High
 
-36°F
+34°F
 
 Low
 
@@ -145,22 +145,22 @@ Cloudy with Moderate/Heavy Snowfall
 Sunday 6th
 High
 
-30°F
+28°F
 
 Low
 
-25°F
+21°F
 
-Cloudy with Moderate/Heavy Snowfall
+Mostly Cloudy
 
 Monday 7th
 High
 
-27°F
+28°F
 
 Low
 
-23°F
+21°F
 
 Mostly Cloudy
 
