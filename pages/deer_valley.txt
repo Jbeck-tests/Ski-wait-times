@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 9 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -18,13 +18,13 @@ SUMMIT
 °F
 °C
 
-CLEAR
+PARTLY CLOUDY
 
 H: 33°F / L: 31°F
 
-Wind Chill: 27°F
+Wind Chill: 25°F
 
-Wind: 5mph SE
+Wind: 7mph S
 
 18
 IN
@@ -1347,7 +1347,7 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-SCHEDULED
+OPEN
 
 8:00 AM—6:00 PM
 
@@ -1440,7 +1440,7 @@ Closed—Closed
 
 DEER VALLEY CAFÉ
 
-SCHEDULED
+OPEN
 
 8:00 AM—3:30 PM
 

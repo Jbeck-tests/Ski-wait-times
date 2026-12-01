@@ -13,7 +13,7 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-28
+29
 °F
 °C
 
@@ -21,7 +21,7 @@ MOSTLY CLOUDY
 
 H: 34°F / L: 32°F
 
-Wind Chill: 28°F
+Wind Chill: 29°F
 
 Wind: 0mph N
 
@@ -688,7 +688,7 @@ CLOSED
 
 MOONBEAM AREA
 
-SCHEDULED
+OPEN
 
 8:00 AM—4:00 PM
 
