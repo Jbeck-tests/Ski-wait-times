@@ -117,7 +117,7 @@ for a plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-2
+1
 /14
 Open Lifts
 52
@@ -179,7 +179,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-2
+1
 /14
 Open Trails
 52
