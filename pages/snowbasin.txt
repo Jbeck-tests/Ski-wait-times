@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-40°F
+39°F
 0
 Search Site
 Book Now
@@ -53,13 +53,13 @@ Base
 39°F
 
 Partly Cloudy
-Wind 2 mph S
+Wind 4 mph NW
 Mid Mountain
 
-40°F
+39°F
 
 Partly Cloudy
-Wind 1 mph S
+Wind 0 mph
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -81,7 +81,7 @@ Partly Cloudy
 
 Wind
 
-2 mph S
+4 mph NW
 
 Thursday 3rd
 High
