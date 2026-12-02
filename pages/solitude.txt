@@ -13,7 +13,7 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-32
+34
 °F
 °C
 
@@ -21,7 +21,7 @@ SNOW
 
 H: 35°F / L: 28°F
 
-Wind Chill: 32°F
+Wind Chill: 34°F
 
 Wind: 0mph N
 
@@ -741,4 +741,4 @@ Solitude, Utah 84121
 ©2026 Solitude Mountain Resort
 Alterra Mountain Company
 Privacy Policy	Terms of Service	Photo Upload Terms of Use	Accessibility	
-Your Privacy Choices
+Cookie Preferences

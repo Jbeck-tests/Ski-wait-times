@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 0"
-31°
+32°
 Menu
 Resort Status Update:
 
@@ -135,7 +135,7 @@ Thursday
 
 Partly Sunny
 
-23°/36°
+21°/34°
 Friday
 
 Snow
@@ -143,7 +143,7 @@ Snow
 18°/28°
 Saturday
 
-Light Snow
+Snow
 
 15°/29°
 Sunday
