@@ -13,15 +13,15 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-29
+31
 °F
 °C
 
-MOSTLY CLOUDY
+PARTLY CLOUDY
 
-H: 34°F / L: 32°F
+H: 35°F / L: 28°F
 
-Wind Chill: 29°F
+Wind Chill: 31°F
 
 Wind: 0mph N
 
@@ -33,21 +33,13 @@ BASE
 
 Conditions: Variable Conditions
 
-Season Total: 65"
+Season Total: 66"
 
-Last 24 Hour: 2"
+Last 24 Hour: 1"
 
-Last 48 Hour: 2"
+Last 48 Hour: 3"
 
 Mid-Mountain Forecast
-WED, DEC 2
-
-H: 35°F / L: 29°F
-
-Wind: 6mph
-
-Skies: Snow. Cloudy
-
 THU, DEC 3
 
 H: 33°F / L: 28°F
@@ -58,26 +50,34 @@ Skies: Cloudy. Snow
 
 FRI, DEC 4
 
-H: 29°F / L: 21°F
+H: 29°F / L: 20°F
 
 Wind: 8mph
 
 Skies: Snow. Snow
+
+SAT, DEC 5
+
+H: 21°F / L: 17°F
+
+Wind: 5mph
+
+Skies: Snow. Cloudy
 
 --" - --"
 NEW SNOW
 
 Mid-Mountain
 
-2"
+1"
 TODAY
-2"
+3"
 2-DAY
 3"
 3-DAY
-65"
+66"
 SEASON TOTAL
-65"
+66"
 9 / 82
 OPEN TRAILS
 4 / 9
@@ -85,9 +85,8 @@ OPEN LIFTS
 6 / 82
 GROOMED RUNS
 DAILY MESSAGE
-
-December 01, 2026 at 5:10 a.m. — A smaller system made its way into the canyon yesterday and dropped off two inches of new snow. We are expecting some more snow today, which could add up to a few inches of freshies. A bigger storm is on tap for this weekend, so stay tuned. Temperatures today will be in the mid 30s with mostly cloudy skies. We are spinning four chairlifts and the Magic Carpet, providing access to nine trails. Download the Ikon Pass app or check the Solitude website for the latest updates on grooming and terrain status. Apex Express and Eagle Express terrain should be considered “experts only.” Please respect all closures and stay within rope lines. Early-season conditions exist, so check your speed and keep your eyes open for other skiers and riders. Have a terrific Tuesday on the mountain!
-
+December 02, 2026 at 5:06 a.m. — Head up to Solitude for some sweet midweek laps! We picked up 3 inches of new snow from the passing storm, adding a fresh coat of paint to the mountain. Mother Nature is gearing up to bring even more goods this weekend, with double-digit snowfall in the forecast. Friday and Saturday will be the main event, with 20-plus-inch storm totals projected. Dust off your powder skis and boards and get ready to surf the white wave. We are spinning four chairlifts and the Magic Carpet, providing access to nine trails. We are just as stoked as you are about the fresh fluff, but please respect all closures and stay within rope lines. Kids Ski Free Week begins this Saturday, December 5! Enjoy unbeatable offers like the $169 Ski-In/Ski-Out lodging package available at The Inn at Solitude, plus countless deep discounts on lessons, rentals, food and beverage, and retail. Reserve your free lift tickets and find out more by visiting the events page.
+read more
 MORE RESOURCES
 Buy Lift Tickets
 First Time Visitor Guide

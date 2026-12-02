@@ -20,11 +20,11 @@ SUMMIT
 
 PARTLY CLOUDY
 
-H: 33°F / L: 31°F
+H: 34°F / L: 29°F
 
-Wind Chill: 26°F
+Wind Chill: 32°F
 
-Wind: 13mph SSE
+Wind: 4mph S
 
 18
 IN
@@ -36,45 +36,45 @@ Conditions: --
 
 Season Total: 30"
 
-Last 24 Hour: 1"
+Last 24 Hour: 0"
 
-Last 48 Hour: 0"
+Last 48 Hour: 1"
 
 Base Forecast
-WED, DEC 2
-
-H: 33°F / L: 29°F
-
-Wind: 6mph
-
-Skies: Snow. Mostly Cloudy
-
 THU, DEC 3
 
-H: 32°F / L: 28°F
+H: 32°F / L: 27°F
 
-Wind: 5mph
+Wind: 6mph
 
 Skies: Mostly Cloudy. Snow
 
 FRI, DEC 4
 
-H: 28°F / L: 21°F
+H: 28°F / L: 19°F
 
-Wind: 10mph
+Wind: 11mph
 
 Skies: Snow. Snow
 
-1" - 1"
+SAT, DEC 5
+
+H: 21°F / L: 17°F
+
+Wind: 7mph
+
+Skies: Snow. Cloudy
+
+0" - 0"
 NEW SNOW
 
 Mid-Mountain
 
-1"
-TODAY
 0"
+TODAY
+1"
 2-DAY
-3"
+0"
 3-DAY
 30"
 SEASON TOTAL
@@ -130,7 +130,7 @@ CLOSED
 
 WASATCH EXPRESS
 
-9:00 AM—3:45 PM
+11:00 AM—4:00 PM
 
 SCHEDULED
 
@@ -290,7 +290,7 @@ CLOSED
 
 CARPENTER EXPRESS
 
-9:00 AM—4:15 PM
+11:00 AM—4:15 PM
 
 SCHEDULED
 
@@ -302,7 +302,7 @@ CLOSED
 
 HOMESTAKE EXPRESS
 
-9:00 AM—4:15 PM
+11:00 AM—4:15 PM
 
 SCHEDULED
 
@@ -1347,13 +1347,13 @@ SKI RACING
 
 CLOSED FOR SEASON
 
-12:00 PM—3:00 PM
+11:00 AM—3:00 PM
 
 SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1384,7 +1384,7 @@ CHUTE ELEVEN
 
 CLOSED FOR SEASON
 
-Closed—Closed
+11:00 AM—6:00 PM
 
 CUSHING'S CABIN
 
@@ -1402,7 +1402,7 @@ FIRESIDE DINING
 
 CLOSED FOR SEASON
 
-Closed—Closed
+5:30 PM—10:00 PM
 
 SILVER LAKE
 
@@ -1479,7 +1479,7 @@ DEER VALLEY EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 10:00 AM—6:00 PM
 
@@ -1527,7 +1527,7 @@ CLOSED FOR SEASON
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—6:00 PM
 

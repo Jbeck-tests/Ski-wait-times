@@ -1,5 +1,5 @@
 Skip To Footer Navigation
-1"
+0"
 30°
 Menu
 Resort Status Update:
@@ -73,11 +73,11 @@ Mountain Report
 > View full mountain report
 Overnight (4 pm - 9 am)
 
-1"
+0"
 
 24 Hour
 
-1"
+0"
 
 Base Depth
 
@@ -87,7 +87,7 @@ Season Total
 
 85"
 
-December 1, 2026 - 05:45 am
+December 2, 2026 - 05:30 am
 
 Resort Update: 
 
@@ -97,13 +97,17 @@ All uphill travel is closed, and early-season conditions exist. Please be aware 
 
 Mountain Report: 
 
-The first week of December is really shaping up! We woke up to an overnight dusting of about an inch, but more snow is projected for later this week. Skies will stay mostly cloudy today with intermittent flurries and wind. Today's high temperature at mid-mountain will be 38 degrees. 
+Good morning boarders and skiers! No new snow accumulation since Monday night, so I guess yesterday's wind gusts and flurries were just for wintry theatric effect. Our base depth has rounded the corner at three feet and we are optimistic for more snowpack this weekend. Bumps and groomers have been skiing well, so take a lap down any of the five open lifts for your first taste of winter turns.  
 
-The first few days of skiing this season have been great. Our recent snowfall has left us with a strong start to our base on the mountain. The start of December is shaping up to be cold with new snow later in the week. Temperatures will sit in the mid 20s to low/mid 30s, meaning that the snow coming in will have a medium density to it. I'd ski that! 
+Today will be mostly cloudy with possibility of clouds clearing in the afternoon, so expect variable visibility on those morning and afternoon laps. It looks like we are sitting in a cold lull in snowfall in anticipation of this weekend's forecasted storm, with flurries possible throughout the day. The high temperature today tops out at 37 degrees with light wind.  
 
-It’s early season, so take it easy out there. Ski and ride in control, respect closures and rope lines, and remember that lift and terrain availability can change throughout the day. 
+This week's Play Forever Wednesday's non-profit is the Utah Avalanche Center, so $5 of every ticket sold today will be donated to support the UAC's mission. Remember to take care with early season conditions. Ski in control and, as always, respect closures and rope lines. Terrain and lift availability are always subject to change.
 
-Give me The Bird.
+Give me The Bird. 
+
+ 
+
+ 
 
 > View full mountain report
 
@@ -113,7 +117,7 @@ for a plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-1
+0
 /14
 Open Lifts
 22
@@ -121,40 +125,40 @@ Open Lifts
 Open Trails
 Forecast
 > View full weather forecast
-31°/40°
-Tuesday
-
-Mostly Cloudy
-
-28°/42°
+29°/40°
 Wednesday
 
 Chance Light Snow
 
-30°/39°
+30°/38°
 Thursday
 
 Partly Sunny
 
-25°/37°
+23°/36°
 Friday
 
 Snow
 
-18°/31°
+18°/28°
 Saturday
 
 Light Snow
 
-16°/30°
+15°/29°
 Sunday
 
-Slight Chance Light Snow then Partly Sunny
+Partly Sunny
 
-15°/31°
+14°/29°
 Monday
 
-Slight Chance Light Snow
+Mostly Sunny
+
+13°/27°
+Tuesday
+
+Mostly Sunny
 
 Webcams
 > View all webcams
@@ -175,7 +179,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-1
+0
 /14
 Open Trails
 22
@@ -202,7 +206,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-1 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	

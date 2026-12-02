@@ -15,7 +15,7 @@ Things To Do
 Plan & Discover
 Host An Event
 Open conditions trails menu
-3"
+0"
 Snow
 Home
 Conditions
@@ -31,13 +31,13 @@ LIVE CAMS
 UPHILL TRAVEL
 SNOW CONDITIONS
 Brighton
-3"
+0"
 
 Snow 24 Hrs.
 
 Snow Overnight
 
-2"
+0"
 
 Snow 48 Hrs.
 
@@ -49,14 +49,14 @@ Snow 7 Days
 
 Snow Season Total
 
-85"
+86"
 
 Base Depth
 
 30"
 LIFT STATUS
 
-Last updated: Tuesday 04:00 PM
+Last updated: Wednesday 01:00 AM
 
 Lifts Open
 0
@@ -73,7 +73,7 @@ Caterpillar
 
 Crest 6
 
-Closes 12:00 PM
+9:00 AM - 4:00 PM
 
 Explorer
 
@@ -293,7 +293,7 @@ Parking Lot
 
 PARKING & LOT STATUS
 
-Last updated: Tuesday 04:00 PM
+Last updated: Wednesday 05:42 AM
 
 Main Lot
 No Reservations Required Today
@@ -316,10 +316,10 @@ Bottom of Milly Lift
 ROAD CONDITIONS
 SR-190 Big Cottonwood Canyon Mouth to Spruces
 
-Last updated: Tuesday 08:59 AM
+Last updated: Tuesday 04:57 PM
 
 Conditions
-Wet
+Dry
 Weather
 Fair
 Restriction
