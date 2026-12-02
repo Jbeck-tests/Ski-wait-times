@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 5 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -14,7 +14,7 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-43
+37
 °F
 °C
 
@@ -22,9 +22,9 @@ RAIN
 
 H: 34°F / L: 29°F
 
-Wind Chill: 41°F
+Wind Chill: 37°F
 
-Wind: 4mph ESE
+Wind: 0mph NW
 
 18
 IN
@@ -59,9 +59,9 @@ Skies: Snow. Snow
 
 SAT, DEC 5
 
-H: 21°F / L: 17°F
+H: 21°F / L: 16°F
 
-Wind: 7mph
+Wind: 8mph
 
 Skies: Snow. Cloudy
 
@@ -132,7 +132,7 @@ WASATCH EXPRESS
 
 11:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 KEETLEY POINT
 
