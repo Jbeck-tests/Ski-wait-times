@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 6 minutes ago
+Updated 4 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -14,7 +14,7 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-37
+36
 °F
 °C
 
@@ -22,9 +22,9 @@ CLOUDY
 
 H: 34°F / L: 29°F
 
-Wind Chill: 30°F
+Wind Chill: 27°F
 
-Wind: 10mph SSE
+Wind: 15mph SSE
 
 18
 IN
@@ -1627,4 +1627,4 @@ Park City, UT 84060
 ©2026 Deer Valley Resort
 Alterra Mountain Company
 Privacy Policy	Terms of Service	Photo Upload Terms of Use	Accessibility	
-Cookie Settings
+Your Privacy Choices

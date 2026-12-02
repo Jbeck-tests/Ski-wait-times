@@ -59,7 +59,7 @@ Mid Mountain
 39°F
 
 Partly Cloudy
-Wind 3 mph SE
+Wind 8 mph SE
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -86,13 +86,13 @@ Wind
 Thursday 3rd
 High
 
-37°F
+39°F
 
 Low
 
 34°F
 
-Cloudy with Moderate/Heavy Snowfall
+Partly Cloudy
 
 Friday 4th
 High
@@ -108,11 +108,11 @@ Cloudy with Moderate/Heavy Snowfall
 Saturday 5th
 High
 
-34°F
+32°F
 
 Low
 
-27°F
+25°F
 
 Cloudy with Moderate/Heavy Snowfall
 
@@ -123,29 +123,29 @@ High
 
 Low
 
-21°F
+18°F
 
-Partly Cloudy
+Mostly Cloudy
 
 Monday 7th
-High
-
-27°F
-
-Low
-
-19°F
-
-Partly Cloudy
-
-Tuesday 8th
 High
 
 25°F
 
 Low
 
-19°F
+18°F
+
+Partly Cloudy
+
+Tuesday 8th
+High
+
+21°F
+
+Low
+
+18°F
 
 Partly Cloudy
 
