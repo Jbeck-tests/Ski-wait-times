@@ -56,7 +56,7 @@ Base Depth
 30"
 LIFT STATUS
 
-Last updated: Wednesday 01:00 AM
+Last updated: Wednesday 08:31 AM
 
 Lifts Open
 0
@@ -89,11 +89,15 @@ Milly Express
 
 Porcupine
 
+9:00 AM - 4:00 PM
+
 Snake Creek
+
+9:00 AM - 4:00 PM
 
 TRAIL STATUS
 
-Last updated: Tuesday 05:45 AM
+Last updated: Wednesday 08:31 AM
 
 Trails Open
 33
@@ -293,7 +297,7 @@ Parking Lot
 
 PARKING & LOT STATUS
 
-Last updated: Wednesday 05:42 AM
+Last updated: Wednesday 08:31 AM
 
 Main Lot
 No Reservations Required Today
@@ -330,7 +334,7 @@ Ride the Ski Bus
 Route 972 Map & Bus Schedule
 UPHILL TRAVEL
 
-Last updated: Tuesday 05:45 AM
+Last updated: Wednesday 08:31 AM
 
 Uphill Travel Status
 
