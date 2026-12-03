@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-37°F
+33°F
 0
 Search Site
 Book Now
@@ -24,7 +24,7 @@ Check the lift and trail key below for what's open and closed.
 
 Last Updated Dec 01, 3:27 PM MT
 
-Last Updated: Dec 02, 5:37 AM MT
+Last Updated: Dec 03, 5:39 AM MT
 
 Snow Report
 Overnight
@@ -52,17 +52,17 @@ Base
 
 37°F
 
-Partly Cloudy
-Wind 4 mph NW
+Mostly Cloudy
+Wind 1 mph W
 Mid Mountain
 
-37°F
+33°F
 
-Partly Cloudy
+Mostly Cloudy
 Wind 0 mph
 Lens Recommendation
 
-AMP LS Red Chrome (Ambit)
+AMP LS Bronze Chrome (Shield)
 
 Forecast 
 Previous Day
@@ -75,24 +75,13 @@ High
 
 Low
 
-36°F
+34°F
 
-Partly Cloudy
+Mostly Cloudy
 
 Wind
 
-4 mph NW
-
-Thursday 3rd
-High
-
-39°F
-
-Low
-
-34°F
-
-Partly Cloudy
+1 mph W
 
 Friday 4th
 High
@@ -101,18 +90,18 @@ High
 
 Low
 
-30°F
+28°F
 
 Cloudy with Moderate/Heavy Snowfall
 
 Saturday 5th
 High
 
-32°F
+30°F
 
 Low
 
-25°F
+23°F
 
 Cloudy with Moderate/Heavy Snowfall
 
@@ -134,9 +123,9 @@ High
 
 Low
 
-18°F
+16°F
 
-Partly Cloudy
+Mostly Cloudy
 
 Tuesday 8th
 High
@@ -145,18 +134,20 @@ High
 
 Low
 
-18°F
+16°F
 
-Partly Cloudy
+Mostly Cloudy
 
 Wednesday 9th
 High
 
-19°F
+25°F
 
 Low
 
-19°F
+18°F
+
+Mostly Cloudy
 
 Lifts
 
