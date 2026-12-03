@@ -1,10 +1,10 @@
 Skip To Footer Navigation
 1"
-25°
+26°
 Menu
-Resort Status Update:
+test
 
-All Uphill travel is CLOSED for snowmaking and winter 2026/27 on-mountain preparation. Snowbird is scheduled to open for lift-serviced operations on November 25.
+test
 
 Book Lodging
 Passes & Tickets
@@ -132,7 +132,7 @@ Forecast
 29°/39°
 Thursday
 
-Mostly Cloudy
+Partly Sunny
 
 19°/34°
 Friday
