@@ -4,11 +4,6 @@ Accept All Cookies
 Reject All But Strictly Necessary Cookies
 Manage Cookie Settings
 Skip to main content
-Parking Reservations Start Dec. 04
-
-Parking reservations are not required through Dec. 03. From Dec. 04 through April 18, reservations are required for arrivals before noon on Fridays, Saturdays, Sundays and during designated holiday periods.
-
-GETTING HERE & PARKING
 Brighton Resort
 Ski & Ride
 Things To Do
@@ -56,16 +51,16 @@ Base Depth
 30"
 LIFT STATUS
 
-Last updated: Thursday 10:49 AM
+Last updated: Thursday 04:00 PM
 
 Lifts Open
-5
+0
 
 of 8
 
 Lifts Closed
 
-3 of 8
+8 of 8
 
 Show legend
 
@@ -73,7 +68,7 @@ Caterpillar
 
 Crest 6
 
-9:00 AM - 4:00 PM
+Closes 12:00 PM
 
 Explorer
 
@@ -89,11 +84,7 @@ Milly Express
 
 Porcupine
 
-9:00 AM - 4:00 PM
-
 Snake Creek
-
-9:00 AM - 4:00 PM
 
 TRAIL STATUS
 
@@ -297,7 +288,7 @@ Parking Lot
 
 PARKING & LOT STATUS
 
-Last updated: Thursday 10:49 AM
+Last updated: Thursday 04:00 PM
 
 Main Lot
 No Reservations Required Today

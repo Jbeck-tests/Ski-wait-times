@@ -22,9 +22,9 @@ CLOUDY
 
 H: 33°F / L: 28°F
 
-Wind Chill: 32°F
+Wind Chill: 30°F
 
-Wind: 4mph SSW
+Wind: 6mph SSW
 
 18
 IN
@@ -132,7 +132,7 @@ WASATCH EXPRESS
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 KEETLEY POINT
 
@@ -1440,7 +1440,7 @@ SNOW PARK
 
 CARPENTER CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—4:00 PM
 
