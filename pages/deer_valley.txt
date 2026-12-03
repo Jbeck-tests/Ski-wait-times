@@ -22,9 +22,9 @@ CLOUDY
 
 H: 33°F / L: 28°F
 
-Wind Chill: 36°F
+Wind Chill: 31°F
 
-Wind: 1mph S
+Wind: 6mph S
 
 18
 IN
@@ -1481,7 +1481,7 @@ DEER VALLEY | HELLY HANSEN
 
 OPEN
 
-10:00 AM—6:00 PM
+8:00 AM—6:00 PM
 
 EMPIRE CANYON
 
