@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 1"
-30°
+34°
 Menu
 Resort Status Update:
 
@@ -129,40 +129,40 @@ Open Lifts
 Open Trails
 Forecast
 > View full weather forecast
-29°/39°
+30°/39°
 Thursday
 
 Partly Sunny
 
-19°/34°
+20°/34°
 Friday
 
 Snow
 
-14°/26°
+15°/26°
 Saturday
 
 Light Snow
 
-10°/27°
+12°/27°
 Sunday
 
 Partly Sunny
 
-10°/28°
+10°/27°
 Monday
 
 Mostly Sunny
 
-9°/26°
+10°/25°
 Tuesday
 
 Mostly Sunny
 
-12°/28°
+13°/28°
 Wednesday
 
-Partly Sunny then Slight Chance Light Snow
+Slight Chance Light Snow
 
 Webcams
 > View all webcams
