@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -62,7 +62,7 @@ H: 23°F / L: 16°F
 
 Wind: 3mph
 
-Skies: Mostly Cloudy. Mostly Clear
+Skies: Cloudy. Mostly Clear
 
 --" - --"
 NEW SNOW
