@@ -59,7 +59,7 @@ Mid Mountain
 32°F
 
 Mostly Cloudy
-Wind 5 mph N
+Wind 2 mph N
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -90,42 +90,42 @@ High
 
 Low
 
-28°F
+30°F
 
 Cloudy with Moderate/Heavy Snowfall
 
 Saturday 5th
 High
 
-30°F
+34°F
 
 Low
 
-23°F
+25°F
 
 Cloudy with Moderate/Heavy Snowfall
 
 Sunday 6th
 High
 
-27°F
+28°F
 
 Low
 
-18°F
+19°F
 
 Mostly Cloudy
 
 Monday 7th
 High
 
-25°F
+23°F
 
 Low
 
-16°F
+18°F
 
-Mostly Cloudy
+Partly Cloudy
 
 Tuesday 8th
 High
@@ -136,7 +136,7 @@ Low
 
 16°F
 
-Mostly Cloudy
+Partly Cloudy
 
 Wednesday 9th
 High
