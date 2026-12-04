@@ -129,7 +129,7 @@ run	Center of Gravity	closed	black-2
 run	Chickadee	open	green	1
 run	Chickadee Chutes	open	green	1
 run	Chip's Access	closed	blue	
-run	Chip's Bypass	closed	blue	
+run	Chip's Bypass	open	blue	
 run	Chip's Face	open	black	
 run	Chip's Run/Phone 3 Road	open	blue	
 run	Cirque Traverse	closed	black	
@@ -149,15 +149,15 @@ run	Keyhole Chute	closed	black-2
 run	Lightning Tree Gully	closed	black	
 run	Lower Chip's	open	blue	
 run	Lower Cirque	closed	black	
-run	Lower Mach Schnell	closed	black	
+run	Lower Mach Schnell	open	black	
 run	Lower Primrose Path	open	black	
 run	Lower Silver Fox	open	black	
 run	Lower Willows	closed	black	
 run	Mid-Baldy Traverse	closed	black-2	
 run	Middle Chip's Run	open	blue	
 run	Middle Cirque	closed	black	
-run	Middle Men's	closed	black	
-run	Oh My God	closed	black	
+run	Middle Men's	open	black	
+run	Oh My God	open	black	
 run	Phone 3 Shot	open	black	
 run	Primrose Split	open	black	
 run	Rothman Way	open	blue	
