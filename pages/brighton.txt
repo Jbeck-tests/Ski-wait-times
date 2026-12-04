@@ -62,16 +62,16 @@ Base Depth
 30"
 LIFT STATUS
 
-Last updated: Friday 07:44 AM
+Last updated: Friday 09:00 AM
 
 Lifts Open
-0
+5
 
 of 8
 
 Lifts Closed
 
-8 of 8
+3 of 8
 
 Show legend
 
@@ -95,7 +95,11 @@ Milly Express
 
 Porcupine
 
+9:00 AM - 4:00 PM
+
 Snake Creek
+
+9:00 AM - 4:00 PM
 
 TRAIL STATUS
 

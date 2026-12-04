@@ -154,7 +154,7 @@ Mostly Cloudy
 
 Lifts
 
-4 / 13 Lifts Open
+5 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -224,7 +224,7 @@ Grizzly Carpet
  
 Conveyor Lift
 	
-Lift Closed
+Lift Open
 	9:00 AM – 3:00 PM
 Wildflower Carpet	
  
