@@ -240,7 +240,7 @@ Lift Closed
 	9:00 AM – 4:00 PM
 Trails
 
-19 / 115 Trails Open
+20 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -370,6 +370,8 @@ Trail Open
 Needles Way
 Trail Open
 Groomed
+Pineview
+Trail Open
 Porcupine Traverse
 Trail Open
 Groomed
@@ -433,8 +435,6 @@ Trail Closed
 Pfeiffalina
 Trail Closed
 Philpot Ridge
-Trail Closed
-Pineview
 Trail Closed
 Powder Puff
 Trail Closed
