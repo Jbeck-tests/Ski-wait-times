@@ -1,5 +1,5 @@
 Skip To Footer Navigation
-2"
+3"
 27°
 Menu
 SR-210 Traction Law
@@ -73,11 +73,11 @@ Mountain Report
 > View full mountain report
 Overnight (4 pm - 9 am)
 
-2"
+3"
 
 24 Hour
 
-2"
+3"
 
 Base Depth
 
@@ -85,7 +85,7 @@ Base Depth
 
 Season Total
 
-88"
+89"
 
 December 4, 2026 - 06:30 am
 

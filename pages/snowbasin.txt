@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-30°F
+31°F
 0
 Search Site
 Book Now
@@ -51,16 +51,16 @@ Season
 Conditions
 Base
 
-34°F
+30°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind 6 mph S
 Mid Mountain
 
-30°F
+31°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 4 mph S
+Wind 2 mph E
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -152,7 +152,7 @@ Mostly Cloudy
 
 Lifts
 
-3 / 13 Lifts Open
+4 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -210,7 +210,7 @@ Becker
  
 Chair
 	
-Lift Closed
+Lift Open
 	9:00 AM – 4:00 PM
 Porcupine	
  
