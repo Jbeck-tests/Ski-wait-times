@@ -62,7 +62,7 @@ Mid Mountain
 31°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 7 mph E
+Wind 3 mph SE
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -104,9 +104,9 @@ High
 
 Low
 
-18°F
+19°F
 
-Mostly Cloudy
+Partly Cloudy
 
 Monday 7th
 High
@@ -122,13 +122,13 @@ Partly Cloudy
 Tuesday 8th
 High
 
-25°F
+21°F
 
 Low
 
 18°F
 
-Partly Cloudy
+Mostly Cloudy
 
 Wednesday 9th
 High
@@ -144,13 +144,13 @@ Mostly Cloudy
 Thursday 10th
 High
 
-30°F
+28°F
 
 Low
 
 21°F
 
-Mostly Cloudy
+Partly Cloudy
 
 Lifts
 

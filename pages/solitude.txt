@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 1 minutes ago
+Updated 5 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,7 +16,7 @@ WEATHER
 2 inches of new snow overnight
 
 MID-MOUNTAIN
-26
+25
 °F
 °C
 
@@ -24,7 +24,7 @@ MOSTLY CLOUDY
 
 H: 29°F / L: 18°F
 
-Wind Chill: 26°F
+Wind Chill: 25°F
 
 Wind: 0mph N
 
