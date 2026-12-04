@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-30°F
+29°F
 0
 Search Site
 Book Now
@@ -59,10 +59,10 @@ Cloudy with Moderate/Heavy Snowfall
 Wind 4 mph S
 Mid Mountain
 
-30°F
+29°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 2 mph S
+Wind 0 mph E
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -240,7 +240,7 @@ Lift Closed
 	9:00 AM – 4:00 PM
 Trails
 
-21 / 115 Trails Open
+22 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -369,6 +369,8 @@ Trail Open
 Groomed
 Lo Fro Zone
 Trail Open
+Moose Mound
+Trail Open
 Needles Way
 Trail Open
 Groomed
@@ -425,8 +427,6 @@ Trail Closed
 Harold's
 Trail Closed
 Lower Moose Mound
-Trail Closed
-Moose Mound
 Trail Closed
 Needles
 Trail Closed
