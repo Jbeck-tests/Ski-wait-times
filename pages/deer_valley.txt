@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -14,19 +14,19 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-34
+30
 °F
 °C
 
-MOSTLY CLOUDY
+CLOUDY
 
-H: 33°F / L: 28°F
+H: 28°F / L: 19°F
 
-Wind Chill: 34°F
+Wind Chill: 19°F
 
-Wind: 0mph NW
+Wind: 16mph S
 
-18
+19
 IN
 CM
 
@@ -34,24 +34,16 @@ MID-MOUNTAIN BASE
 
 Conditions: --
 
-Season Total: 30"
+Season Total: 34"
 
-Last 24 Hour: 0"
+Last 24 Hour: 3"
 
-Last 48 Hour: 1"
+Last 48 Hour: 3"
 
 Base Forecast
-FRI, DEC 4
-
-H: 28°F / L: 18°F
-
-Wind: 12mph
-
-Skies: Snow. Snow
-
 SAT, DEC 5
 
-H: 21°F / L: 16°F
+H: 21°F / L: 17°F
 
 Wind: 6mph
 
@@ -59,26 +51,34 @@ Skies: Snow. Cloudy
 
 SUN, DEC 6
 
-H: 21°F / L: 17°F
+H: 23°F / L: 17°F
 
 Wind: 4mph
 
-Skies: Mostly Cloudy. Clear
+Skies: Partly Cloudy. Clear
 
-0" - 0"
+MON, DEC 7
+
+H: 22°F / L: 15°F
+
+Wind: 4mph
+
+Skies: Mostly Sunny. Cloudy
+
+3" - 3"
 NEW SNOW
 
 Mid-Mountain
 
-0"
+3"
 TODAY
-1"
+3"
 2-DAY
-1"
+4"
 3-DAY
-30"
+34"
 SEASON TOTAL
-30"
+34"
 4 / 209
 OPEN TRAILS
 4 / 209
@@ -1341,7 +1341,7 @@ ROSSIGNOL HIGH PERFORMANCE TEST CENTER
 
 CLOSED FOR SEASON
 
-Closed—Closed
+9:00 AM—3:30 PM
 
 SKI RACING
 
@@ -1353,7 +1353,7 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1428,7 +1428,7 @@ SNOWSHOE TOMMY'S
 
 CLOSED FOR SEASON
 
-Closed—Closed
+9:00 AM—3:30 PM
 
 THE STICKY WICKET
 
@@ -1472,14 +1472,14 @@ THE BRASS TAG
 
 CLOSED FOR SEASON
 
-Closed—Closed
+5:00 PM—9:00 PM
 
 SHOPPING
 DEER VALLEY EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1503,7 +1503,7 @@ SNOW PARK
 
 DEER VALLEY CHALET
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
@@ -1515,13 +1515,13 @@ CLOSED FOR SEASON
 
 DEER VALLEY STORE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—6:00 PM
 

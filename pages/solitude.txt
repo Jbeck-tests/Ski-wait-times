@@ -5,27 +5,30 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
 AREAS & PARKS
 MAPS
 WEATHER
+
+2 inches of new snow overnight
+
 MID-MOUNTAIN
-28
+25
 °F
 °C
 
-MOSTLY CLOUDY
+CLOUDY
 
-H: 34°F / L: 28°F
+H: 29°F / L: 19°F
 
-Wind Chill: 28°F
+Wind Chill: 25°F
 
 Wind: 0mph N
 
-28
+29
 IN
 CM
 
@@ -33,21 +36,13 @@ BASE
 
 Conditions: Variable Conditions
 
-Season Total: 67"
+Season Total: 69"
 
-Last 24 Hour: 1"
+Last 24 Hour: 2"
 
-Last 48 Hour: 2"
+Last 48 Hour: 3"
 
 Mid-Mountain Forecast
-FRI, DEC 4
-
-H: 29°F / L: 18°F
-
-Wind: 10mph
-
-Skies: Snow. Snow
-
 SAT, DEC 5
 
 H: 21°F / L: 16°F
@@ -58,26 +53,34 @@ Skies: Snow. Cloudy
 
 SUN, DEC 6
 
-H: 23°F / L: 16°F
+H: 24°F / L: 17°F
+
+Wind: 4mph
+
+Skies: Partly Cloudy. Mostly Clear
+
+MON, DEC 7
+
+H: 23°F / L: 14°F
 
 Wind: 3mph
 
-Skies: Partly Cloudy. Mostly Clear
+Skies: Mostly Sunny. Cloudy
 
 --" - --"
 NEW SNOW
 
 Mid-Mountain
 
-1"
-TODAY
 2"
+TODAY
+3"
 2-DAY
-4"
+3"
 3-DAY
-67"
+69"
 SEASON TOTAL
-67"
+69"
 14 / 82
 OPEN TRAILS
 4 / 9
@@ -86,7 +89,7 @@ OPEN LIFTS
 GROOMED RUNS
 DAILY MESSAGE
 
-December 03, 2026 at 5:30 a.m. — Major weather is heading our way! 1-2 feet of snow are expected to fall tonight through Saturday. Today, come ski and ride the calm before the storm. We’ve been getting peppered with small amounts of snow on and off over the last several days, keeping the trails lightly refreshed and in fun cruising condition. Lower Main Street has been skiing great with wall-to-wall coverage. Patrol opened up Fluid Drive yesterday, bringing our trail count into double digits. Kids Ski Free Week begins this Saturday. Children 12 and under ski free through December 11 and get 50% off lessons and rentals. If you don’t have a UDOT Cottonwood Canyons sticker yet, now is the time to get one! Don’t slow the flow on powder days — get your free UDOT sticker and help keep traffic moving through traction law checkpoints.
+December 04, 2026 at 5:40 a.m. — The storm has arrived—it’s bombing right now at Solitude! We picked up two inches of new snow last night and another 6-10 inches are predicted during the day today. Zip up your shell and enjoy some classic Utah storm riding. Conditions should be fun to start and only get better as the snow collects. Snow is expected to continue through Saturday with 1-2 feet of accumulation possible. Patrol opened Last Run, Shady Lane, Post Card, and Hal’s Hollow yesterday, bringing our trail count to 14. More terrain is just around the corner. Find the status of lifts and trails on the Solitude website and app. Please be patient as our mountain ops teams continue to prep the mountain—do not duck ropes into closed terrain. Hazards exist in closed areas, including cables and other snowmaking equipment. Kids Ski Free Week begins tomorrow! Children 12 and under ski free through December 11 and get 50% off lessons and rentals. 
 
 MORE RESOURCES
 Buy Lift Tickets

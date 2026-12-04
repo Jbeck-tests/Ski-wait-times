@@ -1,10 +1,10 @@
 Skip To Footer Navigation
-1"
-31°
+2"
+27°
 Menu
-Resort Status Update:
+SR-210 Traction Law
 
-All Uphill travel is CLOSED for snowmaking and winter 2026/27 on-mountain preparation. Snowbird is scheduled to open for lift-serviced operations on November 25.
+The UDOT traction law is currently in effect; all vehicles entering the canyon must have either 4WD, AWD or a traction device like chains
 
 Book Lodging
 Passes & Tickets
@@ -73,21 +73,21 @@ Mountain Report
 > View full mountain report
 Overnight (4 pm - 9 am)
 
-0"
+2"
 
 24 Hour
 
-1"
+2"
 
 Base Depth
 
-40"
+43"
 
 Season Total
 
-86"
+88"
 
-December 3, 2026 - 06:00 am
+December 4, 2026 - 06:30 am
 
 Resort Update: 
 
@@ -95,23 +95,19 @@ The Aerial Tram, Little Cloud, Gadzoom, Wilbere and Chickadee are scheduled to s
 
 All uphill travel is closed, and early-season conditions exist. Please be aware of objects at or below the snow surface.  
 
-Early morning fog exists on SR-210. Please us extra caution while driving up the canyon.
+The UDOT traction law is currently in effect; all cars entering the canyon must either have FWD or AWD or chains. 
+
+ 
 
 Mountain Report: 
 
-Good morning boarders and skiers! We're looking at another classic December day with a bit of everything in store. Mostly clear skies this morning will yield to growing cloud cover as a storm moves in for the weekend. Temps today will range between the low 20s to mid 30s with light winds blowing from the south. Snow is expected to begin falling later this evening, with 3-6 inches expected overnight and some intriguing storm totals over the next few days. 
+Good morning skiers & riders.  Overnight the storm dropped 2" of fresh snow with another 3-5" on the way today. Temps will reach around 30 degrees this morning, before falling into the low 20s later this afternoon. Clouds will continue to hang low over the mountain today as they deliver the goods, so bring up a lowlight lens! 
 
-The season is off to a promising start with solid coverage, packed powder surfaces and some sneaky powder stashes in sheltered areas. The recent storm helped us get a handful of more runs open yesterday, and excitement is running high as the mountain marches steadily towards 100% open. Get some turns in and get stoked for some new snow in the forecast!  
+On top of our solid base, this new snow is going to make for some excellent, fresh, fun, and surfy turns. The upper mountain was skiing like a dream yesterday, with a playful mix of untracked powder, loose snow, and packed powder.The snow continues with a winter storm watch through Saturday night, the heaviest snowfall expected today and tomorrow.  
 
-Looking for some variety in your mountain routine? For all you gamers out there, the Red Bull Legends Inn is all set to run tomorrow with some of the top Apex duos from around the world competing live at The Cliff. Read the full event description here. 
-
-Remember to take care with early season conditions. Watch for exposed rocks and other obstacles, and as always, respect closures and rope lines. Terrain and lift availability are always subject to change with conditions.
+Need to recharge your legs between laps? the Red Bull Legends Inn is all set to run today with some of the top Apex duos from around the world competing live at The Cliff. Read the full event description here. 
 
 Give me The Bird
-
- 
-
- 
 
 > View full mountain report
 
@@ -121,48 +117,48 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-1
+0
 /14
 Open Lifts
-52
+20
 /150
 Open Trails
 Forecast
 > View full weather forecast
-30°/39°
-Thursday
-
-Mostly Cloudy
-
-20°/34°
+21°/35°
 Friday
 
-Snow
+Light Snow
 
-15°/26°
+17°/26°
 Saturday
 
-Light Snow
+Snow
 
 12°/27°
 Sunday
 
-Partly Sunny
+Mostly Sunny
 
-10°/27°
+9°/26°
 Monday
 
 Mostly Sunny
 
-10°/25°
+8°/23°
 Tuesday
 
 Mostly Sunny
 
-13°/28°
+11°/25°
 Wednesday
 
-Slight Chance Light Snow
+Partly Sunny
+
+18°/30°
+Thursday
+
+Mostly Sunny then Chance Light Snow
 
 Webcams
 > View all webcams
@@ -183,10 +179,10 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-1
+0
 /14
 Open Trails
-52
+20
 /150
 Is Mineral Open?
 Closed
@@ -210,7 +206,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-1 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
@@ -241,11 +237,11 @@ Peruvian Tunnel
 Wilbere	
 	Quad	9 am - 4:30 pm	
 Gad Valley
-Trail 30 of 87
+Trail 20 of 87
 Mineral Basin
 Trail 0 of 33
 Peruvian Gulch
-Trail 24 of 55
+Trail 2 of 55
 Terrain & Gates
 Cirque Traverse
 Closed
@@ -256,7 +252,7 @@ Closed
 Mineral Basin
 Closed
 Road to Provo
-Open
+Closed
 Peruvian Gulch
 Closed
 Snowbird/Alta Connection
