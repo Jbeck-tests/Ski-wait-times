@@ -62,26 +62,24 @@ Base Depth
 30"
 LIFT STATUS
 
-Last updated: Friday 10:48 AM
+Last updated: Friday 04:00 PM
 
 Lifts Open
-6
+0
 
 of 8
 
 Lifts Closed
 
-2 of 8
+8 of 8
 
 Show legend
 
 Caterpillar
 
-9:00 AM - 4:00 PM
-
 Crest 6
 
-9:00 AM - 4:00 PM
+Closes 12:00 PM
 
 Explorer
 
@@ -97,11 +95,7 @@ Milly Express
 
 Porcupine
 
-9:00 AM - 4:00 PM
-
 Snake Creek
-
-9:00 AM - 4:00 PM
 
 TRAIL STATUS
 
@@ -304,7 +298,7 @@ Bone Zone
 ROAD CONDITIONS
 SR-190 Big Cottonwood Canyon Mouth to Spruces
 
-Last updated: Friday 08:07 AM
+Last updated: Friday 08:28 AM
 
 Conditions
 Wet
