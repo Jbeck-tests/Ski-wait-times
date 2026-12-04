@@ -20,7 +20,7 @@ MID-MOUNTAIN
 °F
 °C
 
-SNOW
+MOSTLY CLOUDY
 
 H: 29°F / L: 18°F
 
@@ -45,7 +45,7 @@ Last 48 Hour: 3"
 Mid-Mountain Forecast
 SAT, DEC 5
 
-H: 21°F / L: 16°F
+H: 21°F / L: 15°F
 
 Wind: 5mph
 
@@ -55,9 +55,9 @@ SUN, DEC 6
 
 H: 25°F / L: 17°F
 
-Wind: 4mph
+Wind: 5mph
 
-Skies: Partly Cloudy. Clear
+Skies: Mostly Sunny. Clear
 
 MON, DEC 7
 
