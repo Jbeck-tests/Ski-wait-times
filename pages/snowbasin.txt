@@ -53,7 +53,7 @@ Season
 Conditions
 Base
 
-37°F
+34°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind 4 mph S
@@ -62,7 +62,7 @@ Mid Mountain
 29°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 0 mph E
+Wind 0 mph
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -152,6 +152,15 @@ Low
 
 Partly Cloudy
 
+Friday 11th
+High
+
+28°F
+
+Low
+
+28°F
+
 Lifts
 
 5 / 13 Lifts Open
@@ -240,7 +249,7 @@ Lift Closed
 	9:00 AM – 4:00 PM
 Trails
 
-22 / 115 Trails Open
+23 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -398,6 +407,8 @@ Two Bit Street
 Trail Open
 Upper 119
 Trail Open
+Utah Express
+Trail Open
 3 Skis
 Trail Closed
 Bash
@@ -454,8 +465,6 @@ Trail Closed
 Sunshine Bowl
 Trail Closed
 The Wallow
-Trail Closed
-Utah Express
 Trail Closed
 Wildcat Bowl
 Trail Closed
