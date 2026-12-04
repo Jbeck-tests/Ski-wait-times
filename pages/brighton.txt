@@ -62,20 +62,22 @@ Base Depth
 30"
 LIFT STATUS
 
-Last updated: Friday 09:00 AM
+Last updated: Friday 10:48 AM
 
 Lifts Open
-5
+6
 
 of 8
 
 Lifts Closed
 
-3 of 8
+2 of 8
 
 Show legend
 
 Caterpillar
+
+9:00 AM - 4:00 PM
 
 Crest 6
 
@@ -103,7 +105,7 @@ Snake Creek
 
 TRAIL STATUS
 
-Last updated: Friday 07:44 AM
+Last updated: Friday 10:48 AM
 
 Trails Open
 33
@@ -328,7 +330,7 @@ Bottom of Milly Lift
 
 UPHILL TRAVEL
 
-Last updated: Friday 07:44 AM
+Last updated: Friday 10:48 AM
 
 Uphill Travel Status
 

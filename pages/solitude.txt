@@ -53,7 +53,7 @@ Skies: Snow. Cloudy
 
 SUN, DEC 6
 
-H: 24°F / L: 17°F
+H: 25°F / L: 17°F
 
 Wind: 4mph
 
@@ -61,11 +61,11 @@ Skies: Partly Cloudy. Mostly Clear
 
 MON, DEC 7
 
-H: 24°F / L: 14°F
+H: 24°F / L: 15°F
 
 Wind: 3mph
 
-Skies: Mostly Sunny. Cloudy
+Skies: Mostly Sunny. Mostly Cloudy
 
 --" - --"
 NEW SNOW
