@@ -240,7 +240,7 @@ Lift Closed
 	9:00 AM – 4:00 PM
 Trails
 
-20 / 115 Trails Open
+21 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -345,6 +345,8 @@ Trail Name
 Status
 119
 Trail Open
+25th St.
+Trail Open
 Bear Hollow
 Trail Open
 Groomed
@@ -394,8 +396,6 @@ Two Bit Street
 Trail Open
 Upper 119
 Trail Open
-25th St.
-Trail Closed
 3 Skis
 Trail Closed
 Bash
