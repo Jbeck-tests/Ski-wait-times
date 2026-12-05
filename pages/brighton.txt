@@ -57,7 +57,7 @@ Base Depth
 30"
 LIFT STATUS
 
-Last updated: Saturday 09:25 AM
+Last updated: Saturday 10:19 AM
 
 Lifts Open
 5
@@ -100,10 +100,10 @@ Snake Creek
 
 TRAIL STATUS
 
-Last updated: Saturday 09:25 AM
+Last updated: Saturday 10:19 AM
 
 Trails Open
-33
+38
 
 of 76
 
@@ -299,7 +299,7 @@ Bone Zone
 ROAD CONDITIONS
 SR-190 Big Cottonwood Canyon Mouth to Spruces
 
-Last updated: Friday 11:00 PM
+Last updated: Saturday 03:09 AM
 
 Conditions
 Slushy
@@ -325,7 +325,7 @@ Bottom of Milly Lift
 
 UPHILL TRAVEL
 
-Last updated: Saturday 09:25 AM
+Last updated: Saturday 10:19 AM
 
 Uphill Travel Status
 
