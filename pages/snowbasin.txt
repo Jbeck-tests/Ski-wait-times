@@ -53,16 +53,16 @@ Season
 Conditions
 Base
 
-25°F
+23°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 7 mph SW
+Wind 7 mph W
 Mid Mountain
 
 24°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 2 mph NW
+Wind 1 mph SE
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -78,13 +78,13 @@ High
 
 Low
 
-25°F
+23°F
 
 Cloudy with Moderate/Heavy Snowfall
 
 Wind
 
-7 mph SW
+7 mph W
 
 Sunday 6th
 High
@@ -104,9 +104,9 @@ High
 
 Low
 
-16°F
+12°F
 
-Partly Cloudy
+Mostly Sunny
 
 Tuesday 8th
 High
@@ -115,9 +115,9 @@ High
 
 Low
 
-18°F
+16°F
 
-Mostly Cloudy
+Partly Cloudy
 
 Wednesday 9th
 High
@@ -126,7 +126,7 @@ High
 
 Low
 
-21°F
+19°F
 
 Mostly Cloudy
 
@@ -137,7 +137,7 @@ High
 
 Low
 
-23°F
+21°F
 
 Partly Cloudy
 

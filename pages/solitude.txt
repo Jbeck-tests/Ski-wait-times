@@ -55,7 +55,7 @@ MON, DEC 7
 
 H: 25°F / L: 14°F
 
-Wind: 3mph
+Wind: 2mph
 
 Skies: Sunny. Partly Cloudy
 
@@ -65,7 +65,7 @@ H: 24°F / L: 18°F
 
 Wind: 4mph
 
-Skies: Partly Cloudy. Mostly Clear
+Skies: Mostly Sunny. Mostly Clear
 
 --" - --"
 NEW SNOW
