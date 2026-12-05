@@ -1,11 +1,11 @@
 Skip To Main Content
-Join us for Kids Ski Free Week through December 11. The Solitude Nordic & Snowshoe Center is now open for the season.
+Eagle Express, Apex Express, Moonbeam Express, and Link are now spinning. Kids Ski Free Week begins Saturday, December 5.
 Close
 Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,7 +13,7 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-16
+17
 °F
 °C
 
@@ -21,7 +21,7 @@ MOSTLY CLOUDY
 
 H: 21°F / L: 15°F
 
-Wind Chill: 16°F
+Wind Chill: 17°F
 
 Wind: 0mph N
 
@@ -114,19 +114,19 @@ LINK
 
 9:00 AM—4:00 PM
 
-SCHEDULED
+OPEN
 
 MOONBEAM EXPRESS
 
 9:00 AM—4:00 PM
 
-SCHEDULED
+OPEN
 
 MAGIC CARPET
 
 9:00 AM—4:00 PM
 
-SCHEDULED
+OPEN
 
 SOLI PARKS TOW
 
@@ -140,7 +140,7 @@ EAGLE EXPRESS
 
 9:00 AM—4:00 PM
 
-SCHEDULED
+OPEN
 
 POWDERHORN II
 
@@ -154,7 +154,7 @@ APEX EXPRESS
 
 9:00 AM—4:00 PM
 
-SCHEDULED
+OPEN
 
 SUNRISE
 
@@ -594,7 +594,7 @@ CLOSED
 
 CABIN LOOP
 
-CLOSED
+OPEN
 
 CAMP LOOP
 
@@ -602,7 +602,7 @@ CLOSED
 
 CORNUCOPIA
 
-CLOSED
+OPEN
 
 CREEK BOTTOM
 
@@ -614,7 +614,7 @@ CLOSED
 
 LAKE FLAT
 
-CLOSED
+OPEN
 
 LITTLE REDMAN
 
@@ -626,7 +626,7 @@ OPEN
 
 NEW SENSATION
 
-CLOSED
+OPEN
 
 REDMAN LOOP
 
@@ -638,7 +638,7 @@ CLOSED
 
 SILVER LAKE LOOP
 
-CLOSED
+OPEN
 
 SOLITUDE STREET
 
@@ -708,7 +708,7 @@ CLOSED
 
 UPPER TUDE DUDES TERRAIN PARK
 
-SCHEDULED
+OPEN
 
 9:00 AM—3:30 PM
 
