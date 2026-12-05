@@ -115,10 +115,10 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-1
+0
 /14
 Open Lifts
-44
+21
 /150
 Open Trails
 Forecast
@@ -177,10 +177,10 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-1
+0
 /14
 Open Trails
-44
+21
 /150
 Is Mineral Open?
 Closed
@@ -204,7 +204,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-1 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
@@ -239,7 +239,7 @@ Trail 21 of 87
 Mineral Basin
 Trail 0 of 33
 Peruvian Gulch
-Trail 25 of 55
+Trail 2 of 55
 Terrain & Gates
 Cirque Traverse
 Closed

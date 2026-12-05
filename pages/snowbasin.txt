@@ -62,7 +62,7 @@ Mid Mountain
 23°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 2 mph N
+Wind 6 mph NW
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -148,7 +148,7 @@ High
 
 Low
 
-25°F
+23°F
 
 Cloudy with Moderate/Heavy Snowfall
 
@@ -240,7 +240,7 @@ Lift Closed
 	9:00 AM – 4:00 PM
 Trails
 
-23 / 115 Trails Open
+25 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -381,6 +381,9 @@ Trail Open
 Groomed
 Pork Barrel
 Trail Open
+Powder Puff
+Trail Open
+Groomed
 Rocky J
 Trail Open
 School Hill
@@ -390,6 +393,8 @@ Slo Road
 Trail Open
 Groomed
 Snow Shoe
+Trail Open
+Sunshine
 Trail Open
 Sweet Revenge
 Trail Open
@@ -438,9 +443,6 @@ Pfeiffalina
 Trail Closed
 Philpot Ridge
 Trail Closed
-Powder Puff
-Trail Closed
-Groomed
 Showboat
 Trail Closed
 Squirrel
@@ -450,8 +452,6 @@ Trail Closed
 Strawberry Traverse
 Trail Closed
 Sunny Side
-Trail Closed
-Sunshine
 Trail Closed
 Sunshine Bowl
 Trail Closed
