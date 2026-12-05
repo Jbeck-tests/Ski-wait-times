@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 1 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -26,7 +26,7 @@ H: 21°F / L: 16°F
 
 Wind Chill: 25°F
 
-Wind: 0mph N
+Wind: 0mph NW
 
 27
 IN
@@ -1464,7 +1464,7 @@ CLOSED
 
 DEER VALLEY CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—3:30 PM
 
