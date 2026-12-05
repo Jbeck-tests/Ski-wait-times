@@ -62,7 +62,7 @@ Mid Mountain
 22°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 1 mph SE
+Wind 0 mph E
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -148,7 +148,7 @@ High
 
 Low
 
-23°F
+21°F
 
 Cloudy with Moderate/Heavy Snowfall
 
@@ -571,7 +571,7 @@ Availability
 
 Parking inventory is updated on weekends and holidays during the winter only. During the summer period, parking is abundant and is not expected to reach capacity.
 
-5% Full
+50% Full
 
 Empty
 Filling Up
