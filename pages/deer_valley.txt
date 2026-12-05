@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 6 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -26,7 +26,7 @@ H: 21°F / L: 15°F
 
 Wind Chill: 25°F
 
-Wind: 0mph NNW
+Wind: 0mph N
 
 27
 IN
@@ -53,11 +53,11 @@ Skies: Mostly Sunny. Clear
 
 MON, DEC 7
 
-H: 23°F / L: 15°F
+H: 24°F / L: 15°F
 
 Wind: 3mph
 
-Skies: Sunny. Partly Cloudy
+Skies: Sunny. Mostly Clear
 
 TUE, DEC 8
 
