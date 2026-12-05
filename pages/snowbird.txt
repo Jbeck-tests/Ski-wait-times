@@ -1,6 +1,6 @@
 Skip To Footer Navigation
-15"
-17°
+16"
+18°
 Menu
 SR-210 Traction Law
 
@@ -73,11 +73,11 @@ Mountain Report
 > View full mountain report
 Overnight (4 pm - 9 am)
 
-4"
+5"
 
 24 Hour
 
-15"
+16"
 
 Base Depth
 
@@ -85,21 +85,21 @@ Base Depth
 
 Season Total
 
-104"
+105"
 
-December 5, 2026 - 08:00 am
+December 5, 2026 - 09:00 am
 
 The UDOT traction law is currently in effect; all cars entering the canyon must either have 4WD or AWD or chains. 
 
 Resort Update: 
 
-The Aerial Tram, Little Cloud, Gadzoom, Wilbere and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting.  
+The Aerial Tram, Little Cloud, Gadzoom, Wilbere will start the day on hold and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting.  
 
 All uphill travel is closed, and early-season conditions exist. Please be aware of objects at or below the snow surface.  
 
 Mountain Report: 
 
-Good morning, skiers and riders! If you were here yesterday, you know how good it was. Today will only build on that, with the Bird receiving 4 inches of snow overnight, bringing our storm total to 13 inches. We have another 3-7 inches forecast for today, with slightly colder temps so that snow should come in light, dry, and fluffy.  
+Good morning, skiers and riders! If you were here yesterday, you know how good it was. Today will only build on that, with the Bird receiving 5 inches of snow overnight, bringing our storm total to 13 inches. We have another 3-7 inches forecast for today, with slightly colder temps so that snow should come in light, dry, and fluffy.  
 
 We have a Hanukkah Candle Lighting from 5 to 5:15 p.m. at the Cliff Lodge Front Desk. Hanukkah candles will be lit in a traditional ceremony every evening of the holiday at sundown. Guests are welcome to bring their own menorahs. Everyone is welcome. 
 
@@ -115,7 +115,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-0
+5
 /14
 Open Lifts
 21
@@ -177,7 +177,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-0
+5
 /14
 Open Trails
 21
@@ -204,7 +204,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-0 of 14
+5 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
