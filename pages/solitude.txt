@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 1 minutes ago
+Updated 4 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -20,7 +20,7 @@ MID-MOUNTAIN
 °F
 °C
 
-SNOW
+MOSTLY CLOUDY
 
 H: 21°F / L: 15°F
 
