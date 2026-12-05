@@ -4,18 +4,13 @@ Accept All Cookies
 Reject All But Strictly Necessary Cookies
 Manage Cookie Settings
 Skip to main content
-FINAL DAY TO SAVE
-
-A little fresh snow to sweeten the deal. Our Black Friday sale ends at midnight tonight, making today your last chance to score some of our best savings of the season.
-
-SHOP DEALS
 Brighton Resort
 Ski & Ride
 Things To Do
 Plan & Discover
 Host An Event
 Open conditions trails menu
-7"
+16"
 Snow
 Home
 Conditions
@@ -37,7 +32,7 @@ WINTER PARKING & RESERVATIONS
 
 SNOW CONDITIONS
 Brighton
-7"
+16"
 
 Snow 24 Hrs.
 
@@ -47,22 +42,22 @@ Snow Overnight
 
 Snow 48 Hrs.
 
-7"
+15"
 
 Snow 7 Days
 
-8"
+26"
 
 Snow Season Total
 
-93"
+108"
 
 Base Depth
 
 30"
 LIFT STATUS
 
-Last updated: Friday 04:00 PM
+Last updated: Saturday 06:26 AM
 
 Lifts Open
 0
@@ -77,9 +72,11 @@ Show legend
 
 Caterpillar
 
+9:00 AM - 4:00 PM
+
 Crest 6
 
-Closes 12:00 PM
+9:00 AM - 4:00 PM
 
 Explorer
 
@@ -95,11 +92,15 @@ Milly Express
 
 Porcupine
 
+9:00 AM - 4:00 PM
+
 Snake Creek
+
+9:00 AM - 4:00 PM
 
 TRAIL STATUS
 
-Last updated: Friday 10:48 AM
+Last updated: Saturday 06:26 AM
 
 Trails Open
 33
@@ -298,10 +299,10 @@ Bone Zone
 ROAD CONDITIONS
 SR-190 Big Cottonwood Canyon Mouth to Spruces
 
-Last updated: Friday 08:51 AM
+Last updated: Friday 11:00 PM
 
 Conditions
-Wet
+Slushy
 Weather
 Snow
 Restriction
@@ -324,7 +325,7 @@ Bottom of Milly Lift
 
 UPHILL TRAVEL
 
-Last updated: Friday 10:48 AM
+Last updated: Saturday 06:26 AM
 
 Uphill Travel Status
 
