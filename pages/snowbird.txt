@@ -1,5 +1,5 @@
 Skip To Footer Navigation
-8"
+13"
 18°
 Menu
 SR-210 Traction Law
@@ -77,17 +77,17 @@ Overnight (4 pm - 9 am)
 
 24 Hour
 
-8"
+13"
 
 Base Depth
 
-50"
+56"
 
 Season Total
 
-105"
+110"
 
-December 5, 2026 - 09:00 am
+December 5, 2026 - 04:22 pm
 
 The UDOT traction law is currently in effect; all cars entering the canyon must either have 4WD or AWD or chains. 
 
@@ -113,7 +113,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-2
+1
 /14
 Open Lifts
 43
@@ -175,7 +175,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-2
+1
 /14
 Open Trails
 43
@@ -202,7 +202,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-2 of 14
+1 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
