@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 6 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,7 +16,7 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-25
+24
 °F
 °C
 
@@ -24,9 +24,9 @@ SNOW
 
 H: 21°F / L: 15°F
 
-Wind Chill: 25°F
+Wind Chill: 24°F
 
-Wind: 1mph N
+Wind: 0mph NW
 
 27
 IN
@@ -1603,7 +1603,7 @@ OPEN
 
 JORDANELLE TICKET OFFICE
 
-OPEN
+SCHEDULED
 
 8:30 AM—2:00 PM
 
