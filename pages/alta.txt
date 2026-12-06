@@ -1,7 +1,7 @@
 SKI
 STAY
 SHOP
-Road: Open|Parking: Available
+Road: Open|Parking: Limited
 MOUNTAIN OPERATIONS
 LIFT AND
 TERRAIN STATUS
