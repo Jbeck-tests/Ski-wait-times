@@ -122,16 +122,16 @@ run	Tail Feathers	closed	black
 run	The Endoras	closed	black-2	
 run	Upper White Diamonds	closed	black	
 group	Peruvian Gulch
-run	Adager	open	black	
+run	Adager	closed	black	
 run	Blackjack Gully	closed	black	
 run	Blackjack Traverse	closed	black	
 run	Center of Gravity	closed	black-2	
 run	Chickadee	open	green	1
 run	Chickadee Chutes	open	green	1
 run	Chip's Access	closed	blue	
-run	Chip's Bypass	open	blue	
-run	Chip's Face	open	black	
-run	Chip's Run/Phone 3 Road	open	blue	
+run	Chip's Bypass	closed	blue	
+run	Chip's Face	closed	black	
+run	Chip's Run/Phone 3 Road	closed	blue	
 run	Cirque Traverse	closed	black	
 run	Cliff Access	closed	blue	
 run	Condo Bypass	closed	blue	
@@ -142,27 +142,27 @@ run	Great Scott	closed	black-2
 run	Gun Towers	closed	black-2	
 run	High Baldy Traverse	closed	black-2	
 run	Hot Foot Gully	open	black	
-run	Hot Lips Gully	open	black	
-run	Hubba Bubba	open	blue	
-run	Jack Dog	open	black	
+run	Hot Lips Gully	closed	black	
+run	Hubba Bubba	closed	blue	
+run	Jack Dog	closed	black	
 run	Keyhole Chute	closed	black-2	
 run	Lightning Tree Gully	closed	black	
-run	Lower Chip's	open	blue	
+run	Lower Chip's	closed	blue	
 run	Lower Cirque	closed	black	
-run	Lower Mach Schnell	open	black	
-run	Lower Primrose Path	open	black	
-run	Lower Silver Fox	open	black	
-run	Lower Willows	open	black	
+run	Lower Mach Schnell	closed	black	
+run	Lower Primrose Path	closed	black	
+run	Lower Silver Fox	closed	black	
+run	Lower Willows	closed	black	
 run	Mid-Baldy Traverse	closed	black-2	
-run	Middle Chip's Run	open	blue	
+run	Middle Chip's Run	closed	blue	
 run	Middle Cirque	closed	black	
-run	Middle Men's	open	black	
-run	Oh My God	open	black	
-run	Phone 3 Shot	open	black	
+run	Middle Men's	closed	black	
+run	Oh My God	closed	black	
+run	Phone 3 Shot	closed	black	
 run	Primrose Split	closed	black	
-run	Rothman Way	open	blue	1
-run	Route 2 Cliffs	open	black-2	
-run	Route 4 Gully	open	black	
+run	Rothman Way	closed	blue	1
+run	Route 2 Cliffs	closed	black-2	
+run	Route 4 Gully	closed	black	
 run	Thanks for the Memories	closed	black-2	
 run	The Keyhole	closed	black-2	
 run	Tower 3	closed	black-2	
@@ -170,10 +170,10 @@ run	Upper Chip's Run	closed	blue
 run	Upper Cirque	closed	black-2	
 run	Upper Mach Schnell	closed	black-2	
 run	Upper Primrose Path	closed	black	
-run	Upper Silver Fox	open	black-2	
+run	Upper Silver Fox	closed	black-2	
 run	Venus Line	closed	black-2	
 run	West Baldy	closed	black-2	
 run	Westward Ho (from Alta)	closed	black	
 run	Who Cares	closed	black	
 run	Whodunnit	closed	blue	
-run	Willows	open	black	
+run	Willows	closed	black	

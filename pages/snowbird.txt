@@ -1,5 +1,5 @@
 Skip To Footer Navigation
-13"
+5"
 11°
 Menu
 SR-210 Traction Law
@@ -77,7 +77,7 @@ Overnight (4 pm - 9 am)
 
 24 Hour
 
-13"
+5"
 
 Base Depth
 
@@ -115,10 +115,10 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-0
+5
 /14
 Open Lifts
-43
+22
 /150
 Open Trails
 Forecast
@@ -177,10 +177,10 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-0
+5
 /14
 Open Trails
-43
+22
 /150
 Is Mineral Open?
 Closed
@@ -204,7 +204,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-0 of 14
+5 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
@@ -239,7 +239,7 @@ Trail 21 of 87
 Mineral Basin
 Trail 0 of 33
 Peruvian Gulch
-Trail 24 of 55
+Trail 3 of 55
 Terrain & Gates
 Cirque Traverse
 Closed
