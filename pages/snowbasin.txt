@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-18°F
+19°F
 0
 Search Site
 Book Now
@@ -55,17 +55,17 @@ Base
 
 18°F
 
-Partly Cloudy
-Wind 6 mph S
+Mostly Sunny
+Wind 6 mph SE
 Mid Mountain
 
-18°F
+19°F
 
-Partly Cloudy
-Wind 3 mph S
+Mostly Sunny
+Wind 1 mph E
 Lens Recommendation
 
-AMP LS Red Chrome (Ambit)
+AMP Black Chrome (Ambit)
 
 Forecast 
 Previous Day
@@ -80,11 +80,11 @@ Low
 
 16°F
 
-Partly Cloudy
+Mostly Sunny
 
 Wind
 
-6 mph S
+6 mph SE
 
 Monday 7th
 High
