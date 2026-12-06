@@ -53,10 +53,10 @@ Season
 Conditions
 Base
 
-25°F
+27°F
 
 Mostly Sunny
-Wind 4 mph SE
+Wind 2 mph SE
 Mid Mountain
 
 24°F
@@ -84,7 +84,7 @@ Mostly Sunny
 
 Wind
 
-4 mph SE
+2 mph SE
 
 Monday 7th
 High
