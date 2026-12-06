@@ -128,7 +128,7 @@ run	Blackjack Traverse	closed	black
 run	Center of Gravity	closed	black-2	
 run	Chickadee	open	green	1
 run	Chickadee Chutes	open	green	1
-run	Chip's Access	closed	blue	
+run	Chip's Access	open	blue	
 run	Chip's Bypass	open	blue	
 run	Chip's Face	open	black	
 run	Chip's Run/Phone 3 Road	open	blue	
@@ -142,7 +142,7 @@ run	Great Scott	closed	black-2
 run	Gun Towers	closed	black-2	
 run	High Baldy Traverse	closed	black-2	
 run	Hot Foot Gully	open	black	
-run	Hot Lips Gully	open	black	
+run	Hot Lips Gully	closed	black	
 run	Hubba Bubba	open	blue	
 run	Jack Dog	open	black	
 run	Keyhole Chute	closed	black-2	
@@ -159,17 +159,17 @@ run	Middle Cirque	closed	black
 run	Middle Men's	open	black	
 run	Oh My God	open	black	
 run	Phone 3 Shot	open	black	
-run	Primrose Split	closed	black	
+run	Primrose Split	open	black	
 run	Rothman Way	open	blue	1
 run	Route 2 Cliffs	open	black-2	
 run	Route 4 Gully	open	black	
 run	Thanks for the Memories	closed	black-2	
 run	The Keyhole	closed	black-2	
 run	Tower 3	closed	black-2	
-run	Upper Chip's Run	closed	blue	
+run	Upper Chip's Run	open	blue	
 run	Upper Cirque	closed	black-2	
 run	Upper Mach Schnell	closed	black-2	
-run	Upper Primrose Path	closed	black	
+run	Upper Primrose Path	open	black	
 run	Upper Silver Fox	open	black-2	
 run	Venus Line	closed	black-2	
 run	West Baldy	closed	black-2	

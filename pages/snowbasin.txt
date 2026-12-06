@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-23°F
+24°F
 0
 Search Site
 Book Now
@@ -53,16 +53,16 @@ Season
 Conditions
 Base
 
-23°F
+21°F
 
 Mostly Sunny
-Wind 4 mph E
+Wind 4 mph SE
 Mid Mountain
 
-23°F
+24°F
 
 Mostly Sunny
-Wind 3 mph SE
+Wind 1 mph NE
 Lens Recommendation
 
 AMP Black Chrome (Ambit)
@@ -84,16 +84,16 @@ Mostly Sunny
 
 Wind
 
-4 mph E
+4 mph SE
 
 Monday 7th
 High
 
-23°F
+25°F
 
 Low
 
-12°F
+10°F
 
 Mostly Sunny
 
@@ -111,7 +111,7 @@ Partly Cloudy
 Wednesday 9th
 High
 
-28°F
+27°F
 
 Low
 
@@ -144,11 +144,11 @@ Cloudy with Moderate/Heavy Snowfall
 Saturday 12th
 High
 
-21°F
+19°F
 
 Low
 
-18°F
+12°F
 
 Cloudy with Moderate/Heavy Snowfall
 
