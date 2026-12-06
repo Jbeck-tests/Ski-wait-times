@@ -28,11 +28,11 @@ Open
 Trail & Grooming Status
 SUPREME
 
-Opens daily
-@ 09:15 am
+Closes daily
+@ 03:30 pm
 
-Closed
-Closed
+Open
+Open
 Trail & Grooming Status
 SUGARLOAF
 
@@ -96,7 +96,7 @@ BACKSIDE
 via Collins
 	
 
-Scheduled for A.M.
+Open
 	
 EBT/EAST BALDY TRAVERSE
 via Sugarloaf
@@ -114,19 +114,19 @@ MOUNT BALDY
 via Sugarloaf
 	
 
-Scheduled for A.M.
+Open
 	
 ROCK N' ROLL
 via Supreme
 	
 
-Scheduled for A.M.
+Open
 	
 CATHERINE'S AREA
 via Supreme
 	
 
-Scheduled for A.M.
+Open
 	
 SUPREME BOWL
 via Supreme

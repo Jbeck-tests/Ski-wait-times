@@ -240,7 +240,7 @@ Lift Closed
 	9:00 AM – 4:00 PM
 Trails
 
-25 / 115 Trails Open
+26 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -405,6 +405,8 @@ Upper 119
 Trail Open
 Utah Express
 Trail Open
+Willow
+Trail Open
 3 Skis
 Trail Closed
 Bash
@@ -462,8 +464,6 @@ Trail Closed
 Wildcat Ridge
 Trail Closed
 Wildcat Traverse
-Trail Closed
-Willow
 Trail Closed
 Women's GS
 Trail Closed
