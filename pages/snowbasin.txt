@@ -53,7 +53,7 @@ Season
 Conditions
 Base
 
-21°F
+25°F
 
 Mostly Sunny
 Wind 4 mph SE
@@ -62,7 +62,7 @@ Mid Mountain
 24°F
 
 Mostly Sunny
-Wind 1 mph NE
+Wind 3 mph NE
 Lens Recommendation
 
 AMP Black Chrome (Ambit)
