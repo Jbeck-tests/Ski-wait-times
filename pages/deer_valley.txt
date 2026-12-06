@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,7 +16,7 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-19
+20
 °F
 °C
 
@@ -24,9 +24,9 @@ SUNNY
 
 H: 22°F / L: 17°F
 
-Wind Chill: 15°F
+Wind Chill: 18°F
 
-Wind: 3mph ESE
+Wind: 2mph WSW
 
 27
 IN
@@ -57,13 +57,13 @@ H: 23°F / L: 20°F
 
 Wind: 9mph
 
-Skies: Mostly Sunny. Mostly Clear
+Skies: Mostly Sunny. Partly Cloudy
 
 WED, DEC 9
 
 H: 26°F / L: 23°F
 
-Wind: 12mph
+Wind: 13mph
 
 Skies: Mostly Cloudy. Partly Cloudy
 
@@ -85,7 +85,7 @@ SEASON TOTAL
 OPEN TRAILS
 6 / 209
 GROOMED RUNS
-4 / 32
+6 / 32
 OPEN LIFTS
 MORE RESOURCES
 Chairlift Wait Times
@@ -108,7 +108,7 @@ BIG DUTCH PEAK
 BALD EAGLE MOUNTAIN
 HAIL PEAK
 LIFTS
-4/32 OPEN
+6/32 OPEN
 SHOW CLOSED
 BALD MOUNTAIN
 
@@ -122,7 +122,7 @@ STERLING EXPRESS
 
 9:00 AM—3:45 PM
 
-DELAYED
+OPEN
 
 SULTAN EXPRESS
 
@@ -306,7 +306,7 @@ HOMESTAKE EXPRESS
 
 9:00 AM—4:15 PM
 
-DELAYED
+OPEN
 
 SILVER LAKE EXPRESS
 
