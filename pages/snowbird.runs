@@ -2,11 +2,11 @@ group	All Lifts
 group	Gad Valley
 run	Alice Avenue	closed	green	
 run	Bananas	closed	blue	
-run	Barry Barry Steep	closed	black-2	
+run	Barry Barry Steep	open	black-2	
 run	Bass Benches	closed	black	
 run	Bass Highway	open	green	1
 run	Bicarbonate Gully	closed	blue	
-run	Binx's Bumper	closed	black-2	
+run	Binx's Bumper	open	black-2	
 run	Black Forest	closed	black	
 run	Blue Angel	open	black	
 run	Bluebell	closed	blue	
@@ -83,10 +83,10 @@ run	W. 2nd S. On-Ramp	closed	blue
 run	W. 2nd Short	closed	green	
 run	West 2nd South	closed	green	
 run	White Rabbit	closed	black-2	
-run	Wilbere Bowl	closed	black-2	
+run	Wilbere Bowl	open	black-2	
 run	Wilbere Cutoff	open	blue	
 run	Wilbere Ridge	open	blue	1
-run	Wilma's	closed	black-2	
+run	Wilma's	open	black-2	
 group	Mineral Basin
 run	49er Gully	closed	black	
 run	Alimony Chutes	closed	black-2	
@@ -135,10 +135,10 @@ run	Chip's Run/Phone 3 Road	open	blue
 run	Cirque Traverse	closed	black	
 run	Cliff Access	closed	blue	
 run	Condo Bypass	closed	blue	
-run	Dalton's Draw	closed	black-2	
+run	Dalton's Draw	open	black-2	
 run	Fields of Glory	closed	black-2	
-run	Glen's	closed	black	
-run	Great Scott	closed	black-2	
+run	Glen's	open	black	
+run	Great Scott	open	black-2	
 run	Gun Towers	closed	black-2	
 run	High Baldy Traverse	closed	black-2	
 run	Hot Foot Gully	open	black	
@@ -148,14 +148,14 @@ run	Jack Dog	open	black
 run	Keyhole Chute	closed	black-2	
 run	Lightning Tree Gully	closed	black	
 run	Lower Chip's	open	blue	
-run	Lower Cirque	closed	black	
+run	Lower Cirque	open	black	
 run	Lower Mach Schnell	open	black	
 run	Lower Primrose Path	open	black	
 run	Lower Silver Fox	open	black	
 run	Lower Willows	open	black	
 run	Mid-Baldy Traverse	closed	black-2	
 run	Middle Chip's Run	open	blue	
-run	Middle Cirque	closed	black	
+run	Middle Cirque	open	black	
 run	Middle Men's	open	black	
 run	Oh My God	open	black	
 run	Phone 3 Shot	open	black	
@@ -165,10 +165,10 @@ run	Route 2 Cliffs	open	black-2
 run	Route 4 Gully	open	black	
 run	Thanks for the Memories	closed	black-2	
 run	The Keyhole	closed	black-2	
-run	Tower 3	closed	black-2	
+run	Tower 3	open	black-2	
 run	Upper Chip's Run	open	blue	
-run	Upper Cirque	closed	black-2	
-run	Upper Mach Schnell	closed	black-2	
+run	Upper Cirque	open	black-2	
+run	Upper Mach Schnell	open	black-2	
 run	Upper Primrose Path	open	black	
 run	Upper Silver Fox	open	black-2	
 run	Venus Line	closed	black-2	
