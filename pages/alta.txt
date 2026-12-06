@@ -1,7 +1,7 @@
 SKI
 STAY
 SHOP
-Road: Open|Parking: Limited
+Road: Open|Parking: Full
 MOUNTAIN OPERATIONS
 LIFT AND
 TERRAIN STATUS
@@ -138,7 +138,7 @@ EAST CASTLE
 via Supreme
 	
 
-Scheduled for A.M.
+Open
 	
 SUMMER ROAD
 via Sunnyside
