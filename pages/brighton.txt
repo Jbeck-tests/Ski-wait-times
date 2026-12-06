@@ -10,7 +10,7 @@ Things To Do
 Plan & Discover
 Host An Event
 Open conditions trails menu
-16"
+5"
 Snow
 Home
 Conditions
@@ -32,32 +32,32 @@ WINTER PARKING & RESERVATIONS
 
 SNOW CONDITIONS
 Brighton
-16"
+5"
 
 Snow 24 Hrs.
 
 Snow Overnight
 
-5"
+1"
 
 Snow 48 Hrs.
 
-15"
+18"
 
 Snow 7 Days
 
-26"
+29"
 
 Snow Season Total
 
-108"
+112"
 
 Base Depth
 
-30"
+48"
 LIFT STATUS
 
-Last updated: Saturday 04:00 PM
+Last updated: Sunday 05:54 AM
 
 Lifts Open
 0
@@ -72,9 +72,11 @@ Show legend
 
 Caterpillar
 
+9:00 AM - 4:00 PM
+
 Crest 6
 
-Closes 12:00 PM
+9:00 AM - 4:00 PM
 
 Explorer
 
@@ -90,11 +92,15 @@ Milly Express
 
 Porcupine
 
+9:00 AM - 4:00 PM
+
 Snake Creek
+
+9:00 AM - 4:00 PM
 
 TRAIL STATUS
 
-Last updated: Saturday 12:36 PM
+Last updated: Sunday 05:54 AM
 
 Trails Open
 38
@@ -293,12 +299,12 @@ Bone Zone
 ROAD CONDITIONS
 SR-190 Big Cottonwood Canyon Mouth to Spruces
 
-Last updated: Saturday 07:02 AM
+Last updated: Saturday 08:39 PM
 
 Conditions
-Slushy
+Patchy snow
 Weather
-Snow
+Fair
 Restriction
 Traction devices required for all vehicles
 Quick Links
@@ -319,7 +325,7 @@ Bottom of Milly Lift
 
 UPHILL TRAVEL
 
-Last updated: Saturday 12:36 PM
+Last updated: Sunday 05:54 AM
 
 Uphill Travel Status
 

@@ -73,18 +73,18 @@ Scheduled for A.M.
 Scheduled for A.M.
 Status	Area	Comments
 
-Closed
+Scheduled for A.M.
 	
 HIGH TRAVERSE
 via Collins
 	
 
-Closed
+Scheduled for A.M.
 	
 MAIN STREET
 	
 
-Closed
+Scheduled for A.M.
 	
 BALLROOM
 via Collins
@@ -96,7 +96,7 @@ BACKSIDE
 via Collins
 	
 
-Closed
+Scheduled for A.M.
 	
 EBT/EAST BALDY TRAVERSE
 via Sugarloaf
@@ -114,19 +114,19 @@ MOUNT BALDY
 via Sugarloaf
 	
 
-Closed
+Scheduled for A.M.
 	
 ROCK N' ROLL
 via Supreme
 	
 
-Closed
+Scheduled for A.M.
 	
 CATHERINE'S AREA
 via Supreme
 	
 
-Closed
+Scheduled for A.M.
 	
 SUPREME BOWL
 via Supreme
@@ -138,7 +138,7 @@ EAST CASTLE
 via Supreme
 	
 
-Closed
+Scheduled for A.M.
 	
 SUMMER ROAD
 via Sunnyside

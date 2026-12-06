@@ -1,48 +1,48 @@
 {
   "source": "https://www.skiutah.com/snowreport",
-  "fetched_at": "2026-12-05T16:41-07:00",
-  "as_of": "2026-12-05",
+  "fetched_at": "2026-12-06T07:01-07:00",
+  "as_of": "2026-12-06",
   "season": 2027,
   "resorts": {
     "alta": {
       "status": "open",
       "date": null,
-      "raw": "11\" / 49\""
+      "raw": "10\" / 56\""
     },
     "brighton": {
       "status": "open",
       "date": null,
-      "raw": "16\" / 30\""
+      "raw": "5\" / 48\""
     },
     "deer_valley": {
       "status": "open",
       "date": null,
-      "raw": "7\" / 20\""
+      "raw": "7\" / 27\""
     },
     "park_city": {
       "status": "open",
       "date": null,
-      "raw": "8\" / 29\""
+      "raw": "4\" / 31\""
     },
     "powder_mountain": {
       "status": "open",
       "date": null,
-      "raw": "13\" / 29\""
+      "raw": "12\" / 31\""
     },
     "snowbasin": {
       "status": "open",
       "date": null,
-      "raw": "12\" / 30\""
+      "raw": "5\" / 33\""
     },
     "snowbird": {
       "status": "open",
       "date": null,
-      "raw": "10\" / 50\""
+      "raw": "10\" / 57\""
     },
     "solitude": {
       "status": "open",
       "date": null,
-      "raw": "11\" / 38\""
+      "raw": "5\" / 42\""
     }
   }
 }
