@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 5"
-16°
+20°
 Menu
 SR-210 Traction Law
 
@@ -118,7 +118,7 @@ Lift & Trail Report
 5
 /14
 Open Lifts
-57
+47
 /150
 Open Trails
 Forecast
@@ -133,27 +133,27 @@ Monday
 
 Sunny
 
-14°/26°
+13°/25°
 Tuesday
 
 Sunny
 
-17°/31°
+17°/30°
 Wednesday
 
 Mostly Sunny
 
-23°/38°
+23°/37°
 Thursday
 
 Sunny
 
-11°/30°
+11°/32°
 Friday
 
 Chance Light Snow
 
-9°/24°
+7°/22°
 Saturday
 
 Chance Light Snow
@@ -180,12 +180,12 @@ Open Lifts
 5
 /14
 Open Trails
-57
+47
 /150
 Is Mineral Open?
 Closed
 Cirque Traverse
-Closed
+Open
 
 > View All Terrain & Gates
 
@@ -235,14 +235,14 @@ Peruvian Tunnel
 Wilbere	
 	Quad	9 am - 4:30 pm	
 Gad Valley
-Trail 27 of 87
+Trail 22 of 87
 Mineral Basin
 Trail 0 of 33
 Peruvian Gulch
-Trail 32 of 55
+Trail 27 of 55
 Terrain & Gates
 Cirque Traverse
-Closed
+Open
 Gad 2 Boundary
 Closed
 High Baldy
