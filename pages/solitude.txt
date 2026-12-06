@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 1 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,7 +16,7 @@ WEATHER
 Powderhorn chairlift is now open along with all trails in Wanderer Bowl.
 
 MID-MOUNTAIN
-23
+21
 °F
 °C
 
@@ -24,7 +24,7 @@ CLEAR
 
 H: 24°F / L: 16°F
 
-Wind Chill: 23°F
+Wind Chill: 21°F
 
 Wind: 0mph N
 
@@ -49,11 +49,11 @@ H: 26°F / L: 12°F
 
 Wind: 3mph
 
-Skies: Sunny. Mostly Clear
+Skies: Sunny. Clear
 
 TUE, DEC 8
 
-H: 23°F / L: 18°F
+H: 24°F / L: 18°F
 
 Wind: 5mph
 
@@ -65,7 +65,7 @@ H: 26°F / L: 21°F
 
 Wind: 10mph
 
-Skies: Mostly Cloudy. Partly Cloudy
+Skies: Mostly Cloudy. Mostly Clear
 
 --" - --"
 NEW SNOW
