@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 1 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,7 +16,7 @@ WEATHER
 Powderhorn chairlift is now open along with all trails in Wanderer Bowl.
 
 MID-MOUNTAIN
-21
+18
 °F
 °C
 
@@ -24,7 +24,7 @@ CLEAR
 
 H: 24°F / L: 16°F
 
-Wind Chill: 21°F
+Wind Chill: 18°F
 
 Wind: 0mph N
 
@@ -53,7 +53,7 @@ Skies: Sunny. Clear
 
 TUE, DEC 8
 
-H: 24°F / L: 18°F
+H: 24°F / L: 19°F
 
 Wind: 5mph
 
@@ -61,7 +61,7 @@ Skies: Mostly Sunny. Partly Cloudy
 
 WED, DEC 9
 
-H: 26°F / L: 21°F
+H: 26°F / L: 22°F
 
 Wind: 10mph
 
@@ -117,19 +117,19 @@ LINK
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 MOONBEAM EXPRESS
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 MAGIC CARPET
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 SOLI PARKS TOW
 
@@ -143,13 +143,13 @@ EAGLE EXPRESS
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 POWDERHORN II
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 SOLITUDE CANYON
 
@@ -157,7 +157,7 @@ APEX EXPRESS
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 SUNRISE
 
@@ -593,7 +593,7 @@ CLOSED
 
 CABIN FEVER
 
-CLOSED
+OPEN
 
 CABIN LOOP
 
@@ -613,7 +613,7 @@ CLOSED
 
 EVERGREEN
 
-CLOSED
+OPEN
 
 LAKE FLAT
 
@@ -637,7 +637,7 @@ CLOSED
 
 SILVER LAKE
 
-CLOSED
+OPEN
 
 SILVER LAKE LOOP
 
@@ -649,7 +649,7 @@ CLOSED
 
 SOLITUDE TRAIL
 
-CLOSED
+OPEN
 
 AREAS & PARKS
 AREAS & PARKS
@@ -661,7 +661,7 @@ TERRAIN AREAS
 
 EAGLE RIDGE
 
-OPEN
+SCHEDULED
 
 9:00 AM—4:00 PM
 
@@ -691,7 +691,7 @@ CLOSED
 
 MOONBEAM AREA
 
-OPEN
+SCHEDULED
 
 8:00 AM—4:00 PM
 
@@ -711,7 +711,7 @@ CLOSED
 
 UPPER TUDE DUDES TERRAIN PARK
 
-OPEN
+SCHEDULED
 
 9:00 AM—3:30 PM
 

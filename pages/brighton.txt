@@ -57,26 +57,24 @@ Base Depth
 48"
 LIFT STATUS
 
-Last updated: Sunday 11:24 AM
+Last updated: Sunday 04:00 PM
 
 Lifts Open
-6
+0
 
 of 8
 
 Lifts Closed
 
-2 of 8
+8 of 8
 
 Show legend
 
 Caterpillar
 
-9:00 AM - 4:00 PM
-
 Crest 6
 
-9:00 AM - 4:00 PM
+Closes 12:00 PM
 
 Explorer
 
@@ -92,11 +90,7 @@ Milly Express
 
 Porcupine
 
-9:00 AM - 4:00 PM
-
 Snake Creek
-
-9:00 AM - 4:00 PM
 
 TRAIL STATUS
 
