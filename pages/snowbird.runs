@@ -134,13 +134,13 @@ run	Chip's Face	open	black
 run	Chip's Run/Phone 3 Road	open	blue	
 run	Cirque Traverse	open	black	
 run	Cliff Access	closed	blue	
-run	Condo Bypass	closed	blue	
+run	Condo Bypass	open	blue	
 run	Dalton's Draw	open	black-2	
 run	Fields of Glory	open	black-2	
 run	Glen's	open	black	
 run	Great Scott	open	black-2	
 run	Gun Towers	closed	black-2	
-run	High Baldy Traverse	closed	black-2	
+run	High Baldy Traverse	open	black-2	
 run	Hot Foot Gully	open	black	
 run	Hot Lips Gully	closed	black	
 run	Hubba Bubba	open	blue	
@@ -164,7 +164,7 @@ run	Rothman Way	open	blue	1
 run	Route 2 Cliffs	open	black-2	
 run	Route 4 Gully	open	black	
 run	Thanks for the Memories	open	black-2	
-run	The Keyhole	closed	black-2	
+run	The Keyhole	open	black-2	
 run	Tower 3	open	black-2	
 run	Upper Chip's Run	open	blue	
 run	Upper Cirque	open	black-2	
