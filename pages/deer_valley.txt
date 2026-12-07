@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 1 minutes ago
+Updated 6 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,7 +16,7 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-24
+25
 °F
 °C
 
@@ -24,9 +24,9 @@ CLOUDY
 
 H: 24°F / L: 14°F
 
-Wind Chill: 24°F
+Wind Chill: 25°F
 
-Wind: 0mph SSE
+Wind: 0mph WSW
 
 27
 IN
@@ -53,7 +53,7 @@ Skies: Mostly Sunny. Mostly Clear
 
 WED, DEC 9
 
-H: 26°F / L: 23°F
+H: 27°F / L: 23°F
 
 Wind: 12mph
 
