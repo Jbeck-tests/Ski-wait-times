@@ -207,29 +207,29 @@ Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
 Baby Thunder	
-	Double	Closed for the season	
+	Double	Closed	
 Baby Thunder Conveyor	
-	Carpet	Closed for the season	
+	Carpet	Closed	
 Baldy	
-	Quad	Closed for the season	
+	Quad	Closed	
 Chickadee	
 	Quad	9 am - 5 pm	
 Chickadee Conveyor	
-	Carpet	Closed for the season	
+	Carpet	Closed	
 Gad 2	
-	Quad	Closed for the season	
+	Quad	Closed	
 Gadzoom	
 	Quad	9 am - 4 pm	
 Little Cloud	
 	Quad	9 am - 3:45 pm	
 Mid-Gad	
-	Double	Closed for the season	
+	Double	Closed	
 Mineral Basin	
-	Quad	Closed for the season	
+	Quad	Closed	
 Peruvian	
-	Quad	Closed for the season	
+	Quad	Closed	
 Peruvian Tunnel	
-	Carpet	Closed for the season	
+	Carpet	Closed	
 Wilbere	
 	Quad	9 am - 4:30 pm	
 Gad Valley
