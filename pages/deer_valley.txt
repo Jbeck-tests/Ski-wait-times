@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 10 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,17 +16,17 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-24
+20
 °F
 °C
 
-SUNNY
+CLOUDY
 
-H: 22°F / L: 17°F
+H: 24°F / L: 14°F
 
-Wind Chill: 24°F
+Wind Chill: 20°F
 
-Wind: 0mph NW
+Wind: 0mph SE
 
 27
 IN
@@ -38,24 +38,16 @@ Conditions: Powder
 
 Season Total: 45"
 
-Last 24 Hour: 2"
+Last 24 Hour: 0"
 
-Last 48 Hour: 12"
+Last 48 Hour: 2"
 
 Base Forecast
-MON, DEC 7
-
-H: 25°F / L: 14°F
-
-Wind: 3mph
-
-Skies: Sunny. Mostly Clear
-
 TUE, DEC 8
 
-H: 23°F / L: 20°F
+H: 22°F / L: 20°F
 
-Wind: 9mph
+Wind: 11mph
 
 Skies: Mostly Sunny. Partly Cloudy
 
@@ -63,20 +55,28 @@ WED, DEC 9
 
 H: 26°F / L: 23°F
 
-Wind: 13mph
+Wind: 12mph
 
-Skies: Mostly Cloudy. Partly Cloudy
+Skies: Cloudy. Mostly Clear
 
-2" - 2"
+THU, DEC 10
+
+H: 35°F / L: 29°F
+
+Wind: 8mph
+
+Skies: Sunny. Windy
+
+0" - 0"
 NEW SNOW
 
 Mid-Mountain
 
-2"
+0"
 TODAY
-12"
+2"
 2-DAY
-12"
+9"
 3-DAY
 45"
 SEASON TOTAL
@@ -87,6 +87,11 @@ OPEN TRAILS
 GROOMED RUNS
 7 / 32
 OPEN LIFTS
+DAILY MESSAGE
+
+Sunny today, with a few clouds and winds will be light. 
+It’s Kids Ski Free Week at Deer Valley Resort! This week kids 12 and under can enjoy a complimentary daily lift ticket at Deer Valley. Combine complimentary kids’ tickets with exclusive offers on lodging, Ski School, and ski rentals for the ultimate family experience. 
+
 MORE RESOURCES
 Chairlift Wait Times
 Daily Conditions Report
@@ -174,7 +179,7 @@ FLAGSTAFF MOUNTAIN
 
 JUDGE
 
-9:00 AM—4:00 PM
+Closed—Closed
 
 CLOSED
 
@@ -212,7 +217,7 @@ VIKING
 
 9:00 AM—4:15 PM
 
-OPEN
+SCHEDULED
 
 PARK PEAK
 
@@ -294,7 +299,7 @@ CARPENTER EXPRESS
 
 9:00 AM—4:15 PM
 
-OPEN
+SCHEDULED
 
 CROWN POINT
 
@@ -306,13 +311,13 @@ HOMESTAKE EXPRESS
 
 9:00 AM—4:15 PM
 
-OPEN
+SCHEDULED
 
 SILVER LAKE EXPRESS
 
 8:45 AM—4:30 PM
 
-OPEN
+SCHEDULED
 
 SNOWFLAKE
 
@@ -1349,7 +1354,7 @@ ROSSIGNOL HIGH PERFORMANCE TEST CENTER
 
 CLOSED
 
-9:00 AM—3:30 PM
+Closed—Closed
 
 SKI RACING
 
@@ -1361,13 +1366,13 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
 CHILDREN'S CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1382,7 +1387,7 @@ EAST VILLAGE
 
 EAST VILLAGE RESTAURANT
 
-OPEN
+SCHEDULED
 
 8:00 AM—4:30 PM
 
@@ -1392,7 +1397,7 @@ CHUTE ELEVEN
 
 CLOSED
 
-11:00 AM—6:00 PM
+Closed—Closed
 
 CUSHING'S CABIN
 
@@ -1410,7 +1415,7 @@ FIRESIDE DINING
 
 CLOSED
 
-5:30 PM—10:00 PM
+Closed—Closed
 
 SILVER LAKE
 
@@ -1440,7 +1445,7 @@ CLOSED
 
 THE STICKY WICKET
 
-OPEN
+SCHEDULED
 
 11:30 AM—6:00 PM
 
@@ -1448,7 +1453,7 @@ SNOW PARK
 
 CARPENTER CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1456,7 +1461,7 @@ CAST AND CUT
 
 CLOSED
 
-5:30 PM—9:00 PM
+Closed—Closed
 
 DEER VALLEY CAFÉ
 
@@ -1487,7 +1492,7 @@ EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1503,7 +1508,7 @@ SILVER LAKE
 
 SIGNATURES AT SILVER LAKE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
@@ -1511,25 +1516,25 @@ SNOW PARK
 
 DEER VALLEY CHALET
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 DEER VALLEY NEXTGEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
 DEER VALLEY STORE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—8:00 PM
 
@@ -1549,13 +1554,13 @@ SCHEDULED
 
 SKIER SERVICES CONTACT CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
 STEIN ERIKSEN LODGE DEER VALLEY SALES LOCATION
 
-OPEN
+SCHEDULED
 
 8:30 AM—4:30 PM
 
@@ -1569,7 +1574,7 @@ EAST VILLAGE
 
 DEER VALLEY EAST VILLAGE SKIER SERVICES
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1593,7 +1598,7 @@ SNOW PARK
 
 CHAMPION TUNE & REPAIR
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1605,13 +1610,13 @@ SCHEDULED
 
 SKI SCHOOL OFFICE
 
-OPEN
+SCHEDULED
 
 8:30 AM—4:30 PM
 
 SNOW PARK TICKET OFFICE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 

@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-20°F
+18°F
 0
 Search Site
 Book Now
@@ -17,17 +17,15 @@ Christmas Day (12/25): 10am - 4pm
 
 Hello Snowbasin Riders!
 
-Fresh snow has fallen and we have more on the way!
+We've received 22 inches of snow in the last 7 days and we're looking at great early season conditions. We're excited to offer top-to-bottom skiing with Needles Gondola, Littlecat Express, Middle Bowl Express, and Becker spinning today.
 
-We're excited to offer top-to-bottom skiing with Needles Gondola, Littlecat Express, Middle Bowl Express, Becker and Grizzly Carpet spinning today.
-
-Stay alert and ski within your ability.
+We have great coverage out there but watch out for natural obstacles if venturing in an area marked as low coverage. Stay alert and ski within your ability.
 
 Check the lift and trail key below for what's open and closed.
 
-Last Updated Dec 04, 10:37 PM MT
+Last Updated Dec 06, 8:39 PM MT
 
-Last Updated: Dec 06, 5:08 AM MT
+Last Updated: Dec 07, 5:16 AM MT
 
 Snow Report
 Overnight
@@ -40,7 +38,7 @@ Base
 
 24 hours
 
-5”
+0”
 
 Season
 
@@ -48,21 +46,21 @@ Season
 
 7 days
 
-22”
+21”
 
 Conditions
 Base
 
-23°F
+12°F
 
 Mostly Sunny
-Wind 2 mph SE
+Wind 6 mph S
 Mid Mountain
 
-20°F
+18°F
 
 Mostly Sunny
-Wind 3 mph S
+Wind 5 mph S
 Lens Recommendation
 
 AMP Black Chrome (Ambit)
@@ -74,28 +72,17 @@ Extended Forecast (NOAA)
 Today
 High
 
-27°F
-
-Low
-
-16°F
-
-Mostly Sunny
-
-Wind
-
-2 mph SE
-
-Monday 7th
-High
-
-25°F
+23°F
 
 Low
 
 10°F
 
 Mostly Sunny
+
+Wind
+
+6 mph S
 
 Tuesday 8th
 High
@@ -104,9 +91,9 @@ High
 
 Low
 
-14°F
+16°F
 
-Partly Cloudy
+Mostly Sunny
 
 Wednesday 9th
 High
@@ -115,14 +102,14 @@ High
 
 Low
 
-18°F
+19°F
 
 Mostly Cloudy
 
 Thursday 10th
 High
 
-30°F
+32°F
 
 Low
 
@@ -133,7 +120,7 @@ Partly Cloudy
 Friday 11th
 High
 
-27°F
+28°F
 
 Low
 
@@ -155,11 +142,13 @@ Cloudy with Moderate/Heavy Snowfall
 Sunday 13th
 High
 
-12°F
+19°F
 
 Low
 
 12°F
+
+Partly Cloudy
 
 Lifts
 

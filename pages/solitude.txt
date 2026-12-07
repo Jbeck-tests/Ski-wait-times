@@ -5,78 +5,75 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
 AREAS & PARKS
 MAPS
 WEATHER
-
-Powderhorn chairlift is now open along with all trails in Wanderer Bowl.
-
 MID-MOUNTAIN
-18
+21
 °F
 °C
 
 CLEAR
 
-H: 24°F / L: 16°F
+H: 26°F / L: 11°F
 
-Wind Chill: 18°F
+Wind Chill: 21°F
 
 Wind: 0mph N
 
-42
+39
 IN
 CM
 
 BASE
 
-Conditions: Powder
+Conditions: Packed Powder
 
 Season Total: 87"
 
-Last 24 Hour: 5"
+Last 24 Hour: 0"
 
-Last 48 Hour: 16"
+Last 48 Hour: 5"
 
 Mid-Mountain Forecast
-MON, DEC 7
-
-H: 26°F / L: 12°F
-
-Wind: 3mph
-
-Skies: Sunny. Clear
-
 TUE, DEC 8
 
-H: 24°F / L: 19°F
+H: 23°F / L: 18°F
 
-Wind: 5mph
+Wind: 6mph
 
 Skies: Mostly Sunny. Partly Cloudy
 
 WED, DEC 9
 
-H: 26°F / L: 22°F
+H: 26°F / L: 21°F
 
-Wind: 10mph
+Wind: 9mph
 
-Skies: Mostly Cloudy. Mostly Clear
+Skies: Cloudy. Mostly Clear
+
+THU, DEC 10
+
+H: 37°F / L: 30°F
+
+Wind: 6mph
+
+Skies: Sunny. Windy
 
 --" - --"
 NEW SNOW
 
 Mid-Mountain
 
-5"
+0"
 TODAY
-16"
+5"
 2-DAY
-18"
+16"
 3-DAY
 87"
 SEASON TOTAL
@@ -88,9 +85,8 @@ OPEN LIFTS
 7 / 82
 GROOMED RUNS
 DAILY MESSAGE
-
-December 06, 2026 at 5:35 a.m. — It’s going to be a bluebird Sunday at Solitude! The storm has wrapped, leaving us with mostly sunny skies and lots of new snow. We grabbed 19 inches of fluff from the recent storm, including 5 inches in the last 24 hours. Powderhorn chairlift is now open, along with the entire span of trails between Diamond Lane and Sunshine Bowl. Slash loose powder in Wanderer Bowl or cruise packed powder on the lower mountain — the skiing and riding should be great today! Respect our ski patrol by not ducking ropes into closed terrain. Hazards exist just beyond our rope lines, including culverts and cables used for snowmaking. Kids Ski Free week is in full effect with free lift tickets for kids 12 and under. Kids also get half price lessons and rentals. The Solitude Nordic & Snowshoe Center is now open for the season. Have a great Sunday at Solitude!
-
+December 07, 2026 at 5:15 a.m. — On tap for today: endless rays and good vibes. The storm has fully cleared, and sunshine will gleam across our snow-covered ridges. Expect crisp temperatures in the upper teens to start the morning, warming up slightly into the mid-20s by the afternoon. This weekend's storm has brought us soft and playful conditions on the mountain. Six more trails opened yesterday in Eagle Express terrain! Powderhorn chairlift is open, along with the full stretch of terrain between Diamond Lane and Sunshine Bowl. Help our ski patrol to bring you even more terrain by respecting closures and staying within rope lines. Hazards exist just beyond our rope lines, including culverts and cables used for snowmaking. Kids Ski Free Week is underway! Take advantage of deep discounts on lessons, rentals, food and beverage, and retail. Reserve your free lift tickets by visiting the events page. The Solitude Nordic & Snowshoe Center is open for the season.
+read more
 MORE RESOURCES
 Buy Lift Tickets
 First Time Visitor Guide

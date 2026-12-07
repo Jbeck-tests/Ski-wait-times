@@ -1,6 +1,6 @@
 Skip To Footer Navigation
-5"
-13°
+0"
+18°
 Menu
 SR-210 Traction Law
 
@@ -77,17 +77,17 @@ Overnight (4 pm - 9 am)
 
 24 Hour
 
-5"
+0"
 
 Base Depth
 
-57"
+54"
 
 Season Total
 
 110"
 
-December 6, 2026 - 07:42 am
+December 7, 2026 - 06:00 am
 
 Resort Update: 
 
@@ -95,17 +95,15 @@ The Aerial Tram, Little Cloud, Gadzoom, Wilbere and Chickadee are scheduled to s
 
 All uphill travel is closed, and early-season conditions exist. Please be aware of objects at or below the snow surface.  
 
-SR-210 is open. Traction law has been lifted but please use extra caution traveling to and from the mountain. 
-
 Mountain Report: 
 
-Wake up, skiers and riders! Today is looking to be a beautiful bluebird day. Temps will be 28 degrees, with windchill values as low as 7. This storm has delivered some exceptional snow to the Bird. It was cold yesterday and the snow we received was very light and fluffy. It's hard to believe it's only December 6th. The mountain will be riding soft and forgiving today, and there may even be some great leftover pow stashes out there. The only way to find out is to get up here!  
+Gooooood morning skiers and riders! Today is looking to be another beautiful bluebird day. Temps will be 28 degrees, with windchill values as low as 6.  
+
+It's hard to believe conditions are this good so early in the season. Yesterday's Cirque opening was one to remember. Some may say it should be a national holiday. Who else was at rope drop? Make sure to thank a ski patrol today if you see one! The mountain is riding soft, with plenty of settled powder, and the squeaky snow underfoot in my ski boots is a great sign that it's holding up well. 
 
 We have a Hanukkah Candle Lighting from 5 to 5:15 p.m. at the Cliff Lodge Front Desk. Hanukkah candles will be lit in a traditional ceremony every evening of the holiday at sundown. Guests are welcome to bring their own menorahs. Everyone is welcome. 
 
 Give me the Bird. 
-
- 
 
 > View full mountain report
 
@@ -115,7 +113,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-2
+0
 /14
 Open Lifts
 59
@@ -123,11 +121,6 @@ Open Lifts
 Open Trails
 Forecast
 > View full weather forecast
-11°/28°
-Sunday
-
-Sunny
-
 10°/28°
 Monday
 
@@ -143,20 +136,25 @@ Wednesday
 
 Mostly Sunny
 
-23°/37°
+24°/37°
 Thursday
 
 Sunny
 
-11°/32°
+12°/33°
 Friday
 
-Chance Light Snow
+Light Snow Likely
 
-7°/22°
+5°/22°
 Saturday
 
 Chance Light Snow
+
+12°/23°
+Sunday
+
+Mostly Sunny then Slight Chance Light Snow
 
 Webcams
 > View all webcams
@@ -177,7 +175,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-2
+0
 /14
 Open Trails
 59
@@ -204,7 +202,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-2 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
