@@ -113,10 +113,10 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-0
+5
 /14
 Open Lifts
-59
+62
 /150
 Open Trails
 Forecast
@@ -175,10 +175,10 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-0
+5
 /14
 Open Trails
-59
+62
 /150
 Is Mineral Open?
 Closed
@@ -202,7 +202,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-0 of 14
+5 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
@@ -233,11 +233,11 @@ Peruvian Tunnel
 Wilbere	
 	Quad	9 am - 4:30 pm	
 Gad Valley
-Trail 26 of 87
+Trail 28 of 87
 Mineral Basin
 Trail 0 of 33
 Peruvian Gulch
-Trail 35 of 55
+Trail 36 of 55
 Terrain & Gates
 Cirque Traverse
 Open
