@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-20°F
+22°F
 0
 Search Site
 Book Now
@@ -51,16 +51,16 @@ Season
 Conditions
 Base
 
-14°F
+16°F
 
 Mostly Sunny
 Wind 6 mph SE
 Mid Mountain
 
-20°F
+22°F
 
 Mostly Sunny
-Wind 1 mph E
+Wind 0 mph
 Lens Recommendation
 
 AMP Black Chrome (Ambit)
@@ -152,7 +152,7 @@ Partly Cloudy
 
 Lifts
 
-5 / 13 Lifts Open
+4 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -222,7 +222,7 @@ Grizzly Carpet
  
 Conveyor Lift
 	
-Lift Open
+Lift Closed
 	9:00 AM – 3:00 PM
 Wildflower Carpet	
  
