@@ -124,8 +124,8 @@ run	Upper White Diamonds	closed	black
 group	Peruvian Gulch
 run	Adager	open	black	
 run	Blackjack Gully	closed	black	
-run	Blackjack Traverse	closed	black	
-run	Center of Gravity	closed	black-2	
+run	Blackjack Traverse	open	black	
+run	Center of Gravity	open	black-2	
 run	Chickadee	open	green	1
 run	Chickadee Chutes	open	green	1
 run	Chip's Access	open	blue	
@@ -136,7 +136,7 @@ run	Cirque Traverse	open	black
 run	Cliff Access	closed	blue	
 run	Condo Bypass	closed	blue	
 run	Dalton's Draw	open	black-2	
-run	Fields of Glory	closed	black-2	
+run	Fields of Glory	open	black-2	
 run	Glen's	open	black	
 run	Great Scott	open	black-2	
 run	Gun Towers	closed	black-2	
@@ -145,15 +145,15 @@ run	Hot Foot Gully	open	black
 run	Hot Lips Gully	closed	black	
 run	Hubba Bubba	open	blue	
 run	Jack Dog	open	black	
-run	Keyhole Chute	closed	black-2	
-run	Lightning Tree Gully	closed	black	
+run	Keyhole Chute	open	black-2	
+run	Lightning Tree Gully	open	black	
 run	Lower Chip's	open	blue	
 run	Lower Cirque	open	black	
 run	Lower Mach Schnell	open	black	
 run	Lower Primrose Path	open	black	
 run	Lower Silver Fox	open	black	
 run	Lower Willows	open	black	
-run	Mid-Baldy Traverse	closed	black-2	
+run	Mid-Baldy Traverse	open	black-2	
 run	Middle Chip's Run	open	blue	
 run	Middle Cirque	open	black	
 run	Middle Men's	open	black	1
@@ -163,7 +163,7 @@ run	Primrose Split	open	black
 run	Rothman Way	open	blue	1
 run	Route 2 Cliffs	open	black-2	
 run	Route 4 Gully	open	black	
-run	Thanks for the Memories	closed	black-2	
+run	Thanks for the Memories	open	black-2	
 run	The Keyhole	closed	black-2	
 run	Tower 3	open	black-2	
 run	Upper Chip's Run	open	blue	
@@ -171,9 +171,9 @@ run	Upper Cirque	open	black-2
 run	Upper Mach Schnell	open	black-2	
 run	Upper Primrose Path	open	black	
 run	Upper Silver Fox	open	black-2	
-run	Venus Line	closed	black-2	
-run	West Baldy	closed	black-2	
+run	Venus Line	open	black-2	
+run	West Baldy	open	black-2	
 run	Westward Ho (from Alta)	closed	black	
 run	Who Cares	closed	black	
-run	Whodunnit	closed	blue	
+run	Whodunnit	open	blue	
 run	Willows	open	black	

@@ -22,11 +22,11 @@ SUMMIT
 
 CLOUDY
 
-H: 24°F / L: 14°F
+H: 24°F / L: 13°F
 
 Wind Chill: 22°F
 
-Wind: 0mph NNW
+Wind: 0mph ENE
 
 27
 IN
@@ -49,7 +49,7 @@ H: 22°F / L: 20°F
 
 Wind: 11mph
 
-Skies: Mostly Sunny. Mostly Clear
+Skies: Mostly Sunny. Partly Cloudy
 
 WED, DEC 9
 
