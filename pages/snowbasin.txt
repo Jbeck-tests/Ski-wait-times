@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-12°F
+16°F
 0
 Search Site
 Book Now
@@ -61,13 +61,13 @@ Season
 Conditions
 Base
 
-10°F
+12°F
 
 Sunny
 Wind 9 mph SW
 Mid Mountain
 
-12°F
+16°F
 
 Sunny
 Wind 0 mph
@@ -156,13 +156,13 @@ High
 
 Low
 
-10°F
+9°F
 
 Cloudy with Moderate/Heavy Snowfall
 
 Lifts
 
-9 / 13 Lifts Open
+10 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -220,7 +220,7 @@ Becker
  
 Chair
 	
-Lift Closed
+Lift Open
 	9:00 AM – 4:00 PM
 Porcupine	
  
@@ -248,7 +248,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-61 / 115 Trails Open
+60 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -503,8 +503,6 @@ Trail Name
 Status
 Trail Name
 Status
-Upper Bear Springs
-Trail Open
 Carnahan's
 Trail Closed
 Coyote Bowl
@@ -554,6 +552,8 @@ Trail Closed
 Trappers Trail
 Trail Closed
 Twist & Shout
+Trail Closed
+Upper Bear Springs
 Trail Closed
 Upper Elk Ridge
 Trail Closed
