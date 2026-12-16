@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 1 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,7 +16,7 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-19
+22
 °F
 °C
 
@@ -24,9 +24,9 @@ SUNNY
 
 H: 22°F / L: 22°F
 
-Wind Chill: 19°F
+Wind Chill: 22°F
 
-Wind: 0mph NNW
+Wind: 1mph SSE
 
 29
 IN
@@ -47,7 +47,7 @@ THU, DEC 17
 
 H: 28°F / L: 22°F
 
-Wind: 12mph
+Wind: 11mph
 
 Skies: Partly Cloudy. Mostly Clear
 
@@ -1545,13 +1545,13 @@ RESOURCES
 
 GRAND HYATT DEER VALLEY SALES LOCATION
 
-OPEN
+SCHEDULED
 
 8:00 AM—1:30 PM
 
 MONTAGE DEER VALLEY SALES LOCATION
 
-OPEN
+SCHEDULED
 
 8:00 AM—1:30 PM
 
@@ -1569,7 +1569,7 @@ OPEN
 
 ST. REGIS DEER VALLEY SALES LOCATION
 
-OPEN
+SCHEDULED
 
 8:00 AM—1:30 PM
 
