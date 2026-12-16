@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-16°F
+18°F
 0
 Search Site
 Book Now
@@ -61,19 +61,19 @@ Season
 Conditions
 Base
 
-12°F
+18°F
 
-Sunny
-Wind 9 mph SW
+Mostly Sunny
+Wind 4 mph W
 Mid Mountain
 
-16°F
+18°F
 
-Sunny
-Wind 2 mph N
+Mostly Sunny
+Wind 0 mph
 Lens Recommendation
 
-LS Blue Chrome (React)
+AMP Black Chrome (Ambit)
 
 Forecast 
 Previous Day
@@ -88,11 +88,11 @@ Low
 
 10°F
 
-Sunny
+Mostly Sunny
 
 Wind
 
-9 mph SW
+4 mph W
 
 Thursday 17th
 High
