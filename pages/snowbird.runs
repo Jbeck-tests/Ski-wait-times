@@ -88,44 +88,44 @@ run	Wilbere Cutoff	open	blue
 run	Wilbere Ridge	open	blue	1
 run	Wilma's	open	black-2	
 group	Mineral Basin
-run	49er Gully	closed	black	
+run	49er Gully	open	black	
 run	Alimony Chutes	closed	black-2	
 run	Altar Bowl	closed	black-2	
-run	Bassanova	closed	blue	
+run	Bassanova	open	blue	
 run	Bird's Nest	closed	blue	
-run	Blue By You	closed	black	
+run	Blue By You	open	black	
 run	Bookends Bowl	closed	black-2	
 run	Bookends Traverse	closed	black	
 run	Bookmark Gully	closed	black-2	
 run	Chamonix Bowl	closed	black	
 run	Chamonix Chutes	closed	black-2	
 run	Claim Jumper	closed	blue	
-run	Double Down	closed	black	
-run	Fossil Chutes	closed	black-2	
-run	Gheen Gully	closed	black-2	
-run	High Stakes	closed	black	
-run	Junior's Powder Paradise	closed	blue	
-run	Limber Pines	closed	black-2	
-run	Lone Star	closed	black	
-run	Lower White Diamonds	closed	blue	
+run	Double Down	open	black	
+run	Fossil Chutes	open	black-2	
+run	Gheen Gully	open	black-2	
+run	High Stakes	open	black	
+run	Junior's Powder Paradise	open	blue	
+run	Limber Pines	open	black-2	
+run	Lone Star	open	black	
+run	Lower White Diamonds	open	blue	
 run	Luckey Boy	closed	blue	
-run	Lupine Loop	closed	blue	1
-run	Nash Flora Lode	closed	black	
-run	Niagra	closed	black-2	
-run	Not Quite Corn	closed	black	
+run	Lupine Loop	open	blue	1
+run	Nash Flora Lode	open	black	
+run	Niagra	open	black-2	
+run	Not Quite Corn	open	black	
 run	Path to Paradise	closed	blue	
 run	Richie's Run	closed	black-2	
-run	Silver Dipper	closed	black	
+run	Silver Dipper	open	black	
 run	Ski Patrol Gully	closed	black	
-run	Split Rock Gully	closed	black	
+run	Split Rock Gully	open	black	
 run	Tail Feathers	closed	black	
 run	The Endoras	closed	black-2	
 run	Upper White Diamonds	closed	black	
 group	Peruvian Gulch
 run	Adager	open	black	
 run	Blackjack Gully	closed	black	
-run	Blackjack Traverse	closed	black	
-run	Center of Gravity	closed	black-2	
+run	Blackjack Traverse	open	black	
+run	Center of Gravity	open	black-2	
 run	Chickadee	open	green	1
 run	Chickadee Chutes	open	green	1
 run	Chip's Access	open	blue	
@@ -136,16 +136,16 @@ run	Cirque Traverse	open	black
 run	Cliff Access	open	blue	
 run	Condo Bypass	open	blue	
 run	Dalton's Draw	open	black-2	
-run	Fields of Glory	closed	black-2	
+run	Fields of Glory	open	black-2	
 run	Glen's	open	black	
 run	Great Scott	open	black-2	
 run	Gun Towers	open	black-2	
-run	High Baldy Traverse	closed	black-2	
+run	High Baldy Traverse	open	black-2	
 run	Hot Foot Gully	open	black	
 run	Hot Lips Gully	open	black	
 run	Hubba Bubba	open	blue	
 run	Jack Dog	open	black	
-run	Keyhole Chute	closed	black-2	
+run	Keyhole Chute	open	black-2	
 run	Lightning Tree Gully	open	black	
 run	Lower Chip's	open	blue	
 run	Lower Cirque	open	black	
@@ -153,7 +153,7 @@ run	Lower Mach Schnell	open	black
 run	Lower Primrose Path	open	black	
 run	Lower Silver Fox	open	black	
 run	Lower Willows	open	black	1
-run	Mid-Baldy Traverse	closed	black-2	
+run	Mid-Baldy Traverse	open	black-2	
 run	Middle Chip's Run	open	blue	1
 run	Middle Cirque	open	black	
 run	Middle Men's	open	black	1
@@ -163,16 +163,16 @@ run	Primrose Split	open	black
 run	Rothman Way	open	blue	1
 run	Route 2 Cliffs	open	black-2	
 run	Route 4 Gully	open	black	
-run	Thanks for the Memories	closed	black-2	
-run	The Keyhole	closed	black-2	
+run	Thanks for the Memories	open	black-2	
+run	The Keyhole	open	black-2	
 run	Tower 3	open	black-2	
 run	Upper Chip's Run	open	blue	
 run	Upper Cirque	open	black-2	
 run	Upper Mach Schnell	open	black-2	
 run	Upper Primrose Path	open	black	
 run	Upper Silver Fox	open	black-2	
-run	Venus Line	closed	black-2	
-run	West Baldy	closed	black-2	
+run	Venus Line	open	black-2	
+run	West Baldy	open	black-2	
 run	Westward Ho (from Alta)	closed	black	
 run	Who Cares	open	black	
 run	Whodunnit	open	blue	1

@@ -2,9 +2,9 @@ Skip To Footer Navigation
 6"
 12°
 Menu
-Traction Law
+Resort Status Update:
 
-The UDOT traction law is currently in effect; all cars entering the canyon must either have 4WD or AWD or chains. 
+All Uphill travel is CLOSED for snowmaking and winter 2026/27 on-mountain preparation. Snowbird is scheduled to open for lift-serviced operations on November 25.
 
 Book Lodging
 Passes & Tickets
@@ -91,8 +91,6 @@ December 16, 2026 - 06:00 am
 
 Resort Update:   
 
-The UDOT traction law is currently in effect; all cars entering the canyon must either have 4WD or AWD or chains. 
-
 The Aerial Tram, Mineral, Little Cloud, Gadzoom, Gad 2, Wilbere, and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting.    
 
 Mountain Report: 
@@ -115,7 +113,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-7
+8
 /14
 Open Lifts
 
@@ -123,7 +121,7 @@ For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird'
 https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
-89
+110
 /150
 Open Trails
 
@@ -187,7 +185,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-7
+8
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -195,7 +193,7 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
 Open Trails
-89
+110
 /150
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's trails, go to
@@ -203,7 +201,7 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 .
 
 Is Mineral Open?
-On Hold
+Open
 Cirque Traverse
 Open
 
@@ -224,7 +222,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-7 of 14
+8 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
@@ -248,10 +246,6 @@ Mid-Gad
 	Double	Closed	
 Mineral Basin	
 	Quad	9 am - 3:30 pm	
-
-AVALANCHE MITIGATION
-
-
 Peruvian	
 	Quad	Closed	
 Peruvian Tunnel	
@@ -261,9 +255,9 @@ Wilbere
 Gad Valley
 Trail 52 of 87
 Mineral Basin
-Trail 0 of 33
+Trail 17 of 33
 Peruvian Gulch
-Trail 43 of 55
+Trail 53 of 55
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts and trails, go to
 https://api.snowbird.com/api/v1/dor/agent-friendly/trails
@@ -277,9 +271,9 @@ Open
 Gad 2 Boundary
 Closed
 High Baldy
-Closed
+Open
 Mineral Basin
-On Hold
+Open
 Road to Provo
 Closed
 Peruvian Gulch
