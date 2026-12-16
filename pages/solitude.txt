@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 7 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,15 +13,15 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-23
+22
 °F
 °C
 
-CLEAR
+SUNNY
 
 H: 24°F / L: 20°F
 
-Wind Chill: 23°F
+Wind Chill: 22°F
 
 Wind: 0mph N
 
@@ -114,19 +114,19 @@ LINK
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 MOONBEAM EXPRESS
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 MAGIC CARPET
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 SOLI PARKS TOW
 
@@ -140,13 +140,13 @@ EAGLE EXPRESS
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 POWDERHORN II
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 SOLITUDE CANYON
 
@@ -154,13 +154,13 @@ APEX EXPRESS
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 SUNRISE
 
 9:00 AM—4:00 PM
 
-OPEN
+SCHEDULED
 
 SUMMIT EXPRESS
 
@@ -658,7 +658,7 @@ TERRAIN AREAS
 
 EAGLE RIDGE
 
-OPEN
+SCHEDULED
 
 9:00 AM—4:00 PM
 
@@ -688,7 +688,7 @@ CLOSED
 
 MOONBEAM AREA
 
-OPEN
+SCHEDULED
 
 9:00 AM—4:00 PM
 
@@ -742,4 +742,4 @@ Solitude, Utah 84121
 ©2026 Solitude Mountain Resort
 Alterra Mountain Company
 Privacy Policy	Terms of Service	Photo Upload Terms of Use	Accessibility	
-Cookie Preferences
+Your Privacy Choices
