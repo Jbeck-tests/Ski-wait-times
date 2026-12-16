@@ -13,7 +13,7 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-21
+23
 °F
 °C
 
@@ -21,7 +21,7 @@ CLEAR
 
 H: 24°F / L: 20°F
 
-Wind Chill: 21°F
+Wind Chill: 23°F
 
 Wind: 0mph N
 
@@ -62,7 +62,7 @@ H: 37°F / L: 33°F
 
 Wind: 8mph
 
-Skies: Partly Cloudy. Mostly Clear
+Skies: Partly Cloudy. Partly Cloudy
 
 --" - --"
 NEW SNOW
