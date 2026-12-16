@@ -1,50 +1,50 @@
 group	All Lifts
 group	Gad Valley
 run	Alice Avenue	closed	green	
-run	Bananas	closed	blue	
+run	Bananas	open	blue	
 run	Barry Barry Steep	open	black-2	
 run	Bass Benches	closed	black	
 run	Bass Highway	open	green	1
-run	Bicarbonate Gully	closed	blue	
+run	Bicarbonate Gully	open	blue	
 run	Binx's Bumper	open	black-2	
-run	Black Forest	closed	black	
+run	Black Forest	open	black	
 run	Blue Angel	open	black	
 run	Bluebell	closed	blue	
 run	Bonar's Pass	closed	black	
 run	Boundary Bowl	closed	black-2	
 run	Bryce's Run	open	blue	1
-run	Carbonate	closed	black	
+run	Carbonate	open	black	
 run	Cat Crew Cutoff	open	blue	
 run	Come From Behind Gully	closed	black	
 run	Creek Road	open	green	1
 run	Defiance Ledge	closed	black-2	
 run	Easy Street	closed	green	
-run	Elbow Proper	closed	blue	
-run	Election	closed	blue	
+run	Elbow Proper	open	blue	
+run	Election	open	blue	
 run	Exit Gully	closed	black-2	
 run	Fields Cutoff	open	blue	1
 run	Figure 8 Bowl	closed	black-2	
 run	Fluffy Bunny	open	black	1
 run	Gad 2 Return	closed	black	
-run	Gad Chutes	closed	black-2	
-run	Gad Gully	closed	black	
-run	Gadzooks	closed	black	
+run	Gad Chutes	open	black-2	
+run	Gad Gully	open	black	
+run	Gadzooks	open	black	
 run	Get Serious Chutes	closed	black-2	
-run	Goblin Gully	closed	black	
+run	Goblin Gully	open	black	
 run	Harper's Ferry	open	black	
 run	Harper's Ferry East	open	black	
 run	High Saddle	closed	black-2	
 run	Hoop's	closed	black	
 run	Jones Avenue	closed	black-2	
-run	Knucklehead Traverse	closed	black	
+run	Knucklehead Traverse	open	black	
 run	Lazy Susan	closed	blue	
 run	Low Saddle	closed	black	
-run	Lower Bassackwards	closed	blue	
+run	Lower Bassackwards	open	blue	1
 run	Lower Emma	open	green	1
 run	Lower Tiger Tail	closed	black	
-run	Lowest Bassackwards	open	blue	
-run	Madam Annie's	closed	blue	
-run	Mark Malu Fork	closed	black	
+run	Lowest Bassackwards	open	blue	1
+run	Madam Annie's	open	blue	1
+run	Mark Malu Fork	open	black	
 run	Middle Bassackwards	open	blue	1
 run	Middle Emma	open	green	1
 run	Middle Tiger Tail	closed	black	
@@ -53,20 +53,20 @@ run	Mini Miners' Camp	closed	green
 run	Mozzarella Bowl	closed	black	
 run	Mushroom Land	closed	black-2	
 run	Old Hollywood	open	black-2	
-run	Old Ladies	closed	black	
+run	Old Ladies	open	black	
 run	Old Same Place	open	black	
-run	Organ Grinder	closed	black-2	
+run	Organ Grinder	open	black-2	
 run	Pucker Brush	open	black	
 run	Rasta Chutes	closed	black-2	
 run	Red Lens Line	closed	black	
 run	Regulator Gully	open	blue	
 run	Regulator Johnson	open	black	1
 run	Restaurant Roll	open	black-2	
-run	Road to Provo	closed	black	
+run	Road to Provo	open	black	
 run	Roger's Run	open	blue	1
-run	S.T.H.	closed	black	
-run	Shireen	closed	black	
-run	Sneaky Pete	closed	black	
+run	S.T.H.	open	black	
+run	Shireen	open	black	
+run	Sneaky Pete	open	black	
 run	Ted's Bowl	closed	black	
 run	Temptation Chutes	closed	black-2	
 run	The Fin	closed	black-2	
@@ -74,50 +74,50 @@ run	Thunder Alley	closed	black
 run	Thunder Bowl	closed	black-2	
 run	Thunder Junction	closed	green	
 run	Tiny Tiger	closed	blue	
-run	Tricep	closed	black	
+run	Tricep	open	black	
 run	Upper Bassackwards	closed	blue	
 run	Upper Big Emma	open	blue	1
 run	Upper Tiger Tail	closed	black	
-run	W. 2nd Long	closed	green	
-run	W. 2nd S. On-Ramp	closed	blue	
+run	W. 2nd Long	open	green	1
+run	W. 2nd S. On-Ramp	open	blue	1
 run	W. 2nd Short	closed	green	
-run	West 2nd South	closed	green	
+run	West 2nd South	open	green	1
 run	White Rabbit	closed	black-2	
 run	Wilbere Bowl	open	black-2	
 run	Wilbere Cutoff	open	blue	
 run	Wilbere Ridge	open	blue	1
 run	Wilma's	open	black-2	
 group	Mineral Basin
-run	49er Gully	closed	black	
+run	49er Gully	open	black	
 run	Alimony Chutes	closed	black-2	
 run	Altar Bowl	closed	black-2	
-run	Bassanova	closed	blue	
+run	Bassanova	open	blue	
 run	Bird's Nest	closed	blue	
-run	Blue By You	closed	black	
+run	Blue By You	open	black	
 run	Bookends Bowl	closed	black-2	
 run	Bookends Traverse	closed	black	
 run	Bookmark Gully	closed	black-2	
-run	Chamonix Bowl	closed	black	
+run	Chamonix Bowl	open	black	
 run	Chamonix Chutes	closed	black-2	
 run	Claim Jumper	closed	blue	
-run	Double Down	closed	black	
-run	Fossil Chutes	closed	black-2	
-run	Gheen Gully	closed	black-2	
-run	High Stakes	closed	black	
+run	Double Down	open	black	
+run	Fossil Chutes	open	black-2	
+run	Gheen Gully	open	black-2	
+run	High Stakes	open	black	
 run	Junior's Powder Paradise	closed	blue	
-run	Limber Pines	closed	black-2	
-run	Lone Star	closed	black	
-run	Lower White Diamonds	closed	blue	
+run	Limber Pines	open	black-2	
+run	Lone Star	open	black	
+run	Lower White Diamonds	open	blue	
 run	Luckey Boy	closed	blue	
-run	Lupine Loop	closed	blue	
-run	Nash Flora Lode	closed	black	
-run	Niagra	closed	black-2	
-run	Not Quite Corn	closed	black	
+run	Lupine Loop	open	blue	1
+run	Nash Flora Lode	open	black	
+run	Niagra	open	black-2	
+run	Not Quite Corn	open	black	
 run	Path to Paradise	closed	blue	
 run	Richie's Run	closed	black-2	
-run	Silver Dipper	closed	black	
+run	Silver Dipper	open	black	
 run	Ski Patrol Gully	closed	black	
-run	Split Rock Gully	closed	black	
+run	Split Rock Gully	open	black	
 run	Tail Feathers	closed	black	
 run	The Endoras	closed	black-2	
 run	Upper White Diamonds	closed	black	
@@ -129,20 +129,20 @@ run	Center of Gravity	open	black-2
 run	Chickadee	open	green	1
 run	Chickadee Chutes	open	green	1
 run	Chip's Access	open	blue	
-run	Chip's Bypass	open	blue	
+run	Chip's Bypass	open	blue	1
 run	Chip's Face	open	black	
 run	Chip's Run/Phone 3 Road	open	blue	
 run	Cirque Traverse	open	black	
-run	Cliff Access	closed	blue	
+run	Cliff Access	open	blue	
 run	Condo Bypass	open	blue	
 run	Dalton's Draw	open	black-2	
 run	Fields of Glory	open	black-2	
 run	Glen's	open	black	
 run	Great Scott	open	black-2	
-run	Gun Towers	closed	black-2	
+run	Gun Towers	open	black-2	
 run	High Baldy Traverse	open	black-2	
 run	Hot Foot Gully	open	black	
-run	Hot Lips Gully	closed	black	
+run	Hot Lips Gully	open	black	
 run	Hubba Bubba	open	blue	
 run	Jack Dog	open	black	
 run	Keyhole Chute	open	black-2	
@@ -152,9 +152,9 @@ run	Lower Cirque	open	black
 run	Lower Mach Schnell	open	black	
 run	Lower Primrose Path	open	black	
 run	Lower Silver Fox	open	black	
-run	Lower Willows	open	black	
+run	Lower Willows	open	black	1
 run	Mid-Baldy Traverse	open	black-2	
-run	Middle Chip's Run	open	blue	
+run	Middle Chip's Run	open	blue	1
 run	Middle Cirque	open	black	
 run	Middle Men's	open	black	1
 run	Oh My God	open	black	
@@ -174,6 +174,6 @@ run	Upper Silver Fox	open	black-2
 run	Venus Line	open	black-2	
 run	West Baldy	open	black-2	
 run	Westward Ho (from Alta)	closed	black	
-run	Who Cares	closed	black	
-run	Whodunnit	open	blue	
-run	Willows	open	black	
+run	Who Cares	open	black	
+run	Whodunnit	open	blue	1
+run	Willows	open	black	1

@@ -1,10 +1,10 @@
 Skip To Footer Navigation
-0"
-18°
+5"
+9°
 Menu
-Resort Status Update:
+Traction Law
 
-All Uphill travel is CLOSED for snowmaking and winter 2026/27 on-mountain preparation. Snowbird is scheduled to open for lift-serviced operations on November 25.
+The UDOT traction law is currently in effect; all cars entering the canyon must either have 4WD or AWD or chains. 
 
 Book Lodging
 Passes & Tickets
@@ -73,37 +73,39 @@ Mountain Report
 > View full mountain report
 Overnight (4 pm - 9 am)
 
-0"
+5"
 
 24 Hour
 
-0"
+5"
 
 Base Depth
 
-54"
+56"
 
 Season Total
 
-110"
+138"
 
-December 7, 2026 - 06:00 am
+December 16, 2026 - 06:00 am
 
-Resort Update: 
+Resort Update:   
 
-The Aerial Tram, Little Cloud, Gadzoom, Wilbere and Chickadee are scheduled to start spinning at 9 a.m.; conditions permitting.  
+The UDOT traction law is currently in effect; all cars entering the canyon must either have 4WD or AWD or chains. 
 
-All uphill travel is closed, and early-season conditions exist. Please be aware of objects at or below the snow surface.  
+The Aerial Tram, Mineral, Little Cloud, Gadzoom, Gad 2, Wilbere, and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting.    
 
 Mountain Report: 
 
-Gooooood morning skiers and riders! Today is looking to be another beautiful bluebird day. Temps will be 28 degrees, with windchill values as low as 6.  
+Good morning Birders, and surprise! Starting yesterday at around close, we were graced with five inches of snow, what a treat! This Wednesday will bring mostly sunny skies with deliciously skiable powder from top to bottom. The high temperature today is 26 degrees, with windchill temperatures as low as 2 degrees. This is one of those days that Utah skiing is famous for: cold, clear, and rife with light and fluffy turns—conditions you'll want to write in your diary about.  
 
-It's hard to believe conditions are this good so early in the season. Yesterday's Cirque opening was one to remember. Some may say it should be a national holiday. Who else was at rope drop? Make sure to thank a ski patrol today if you see one! The mountain is riding soft, with plenty of settled powder, and the squeaky snow underfoot in my ski boots is a great sign that it's holding up well. 
+This time last year, Snowbird had received fifty inches of snow, and as of right now we've clocked over 10 feet of powder for the season. How lucky are we? Gad 2 opened yesterday for the first time this season, and one skier referred to it as "the best Gad 2 opening day in 45 years." If that's not a reason to visit, then I don't know what is. Come and surf with us! 
 
-We have a Hanukkah Candle Lighting from 5 to 5:15 p.m. at the Cliff Lodge Front Desk. Hanukkah candles will be lit in a traditional ceremony every evening of the holiday at sundown. Guests are welcome to bring their own menorahs. Everyone is welcome. 
+This week's Play Forever Wednesday's organization is First Step House, a non-profit healthcare provider and housing developer. $5 of every ticket bought today will be donated to support FSH's mission, up to $2000.
 
-Give me the Bird. 
+All uphill travel is closed, and early season conditions still exist. Take care out there!  
+
+GMTB 
 
 > View full mountain report
 
@@ -113,48 +115,58 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-5
+0
 /14
 Open Lifts
-71
+
+For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
+https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
+.
+
+110
 /150
 Open Trails
+
+For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's trails, go to
+https://api.snowbird.com/api/v1/dor/agent-friendly/trails
+.
+
 Forecast
 > View full weather forecast
-10°/28°
-Monday
-
-Sunny
-
-13°/25°
-Tuesday
-
-Sunny
-
-17°/30°
+15°/24°
 Wednesday
+
+Sunny
+
+15°/29°
+Thursday
 
 Mostly Sunny
 
-24°/37°
-Thursday
-
-Sunny
-
-12°/33°
+24°/33°
 Friday
+
+Mostly Sunny
+
+28°/39°
+Saturday
+
+Partly Sunny
+
+26°/40°
+Sunday
+
+Partly Sunny
+
+7°/30°
+Monday
 
 Light Snow Likely
 
-5°/22°
-Saturday
+0°/14°
+Tuesday
 
 Chance Light Snow
-
-12°/23°
-Sunday
-
-Mostly Sunny then Slight Chance Light Snow
 
 Webcams
 > View all webcams
@@ -175,13 +187,23 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-5
+0
 /14
+
+For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
+https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
+.
+
 Open Trails
-71
+110
 /150
+
+For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's trails, go to
+https://api.snowbird.com/api/v1/dor/agent-friendly/trails
+.
+
 Is Mineral Open?
-Closed
+Open
 Cirque Traverse
 Open
 
@@ -202,7 +224,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-5 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
@@ -215,9 +237,9 @@ Baldy
 Chickadee	
 	Quad	9 am - 5 pm	
 Chickadee Conveyor	
-	Carpet	Closed	
+	Carpet	9 am - 4 pm	
 Gad 2	
-	Quad	Closed	
+	Quad	9 am - 4 pm	
 Gadzoom	
 	Quad	9 am - 4 pm	
 Little Cloud	
@@ -225,7 +247,7 @@ Little Cloud
 Mid-Gad	
 	Double	Closed	
 Mineral Basin	
-	Quad	Closed	
+	Quad	9 am - 3:30 pm	
 Peruvian	
 	Quad	Closed	
 Peruvian Tunnel	
@@ -233,11 +255,18 @@ Peruvian Tunnel
 Wilbere	
 	Quad	9 am - 4:30 pm	
 Gad Valley
-Trail 28 of 87
+Trail 52 of 87
 Mineral Basin
-Trail 0 of 33
+Trail 17 of 33
 Peruvian Gulch
-Trail 49 of 55
+Trail 53 of 55
+
+For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts and trails, go to
+https://api.snowbird.com/api/v1/dor/agent-friendly/trails
+for trail data and
+https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
+for lift data.
+
 Terrain & Gates
 Cirque Traverse
 Open
@@ -246,7 +275,7 @@ Closed
 High Baldy
 Open
 Mineral Basin
-Closed
+Open
 Road to Provo
 Closed
 Peruvian Gulch

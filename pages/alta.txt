@@ -6,10 +6,6 @@ MOUNTAIN OPERATIONS
 LIFT AND
 TERRAIN STATUS
 
-All five lifts and Big Griz ski conveyor are now open for the season.
-
-Supreme is open to experts only due to early-season conditions. Snowpine lift opening is TBD.
-
 Alta's winter mountain environment is dynamic and conditions can change quickly. This page provides the latest updates on lift, run and terrain openings.
 
 LIFT, RUN, GROOMING AND GATE UPDATES.
@@ -20,43 +16,43 @@ Mountain environments change daily. Stay in the know with these latest mountain 
 
 SUNNYSIDE
 
-Closes daily
-@ 04:30 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 SUPREME
 
-Closes daily
-@ 03:30 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 SUGARLOAF
 
-Closes daily
-@ 04:00 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 COLLINS
 
-Closes daily
-@ 04:30 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 WILDCAT
 
-Closes daily
-@ 04:00 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 TERRAIN
 STATUS
@@ -73,30 +69,30 @@ Scheduled for A.M.
 Scheduled for A.M.
 Status	Area	Comments
 
-Open
+Scheduled for A.M.
 	
 HIGH TRAVERSE
 via Collins
 	
 
-Open
+Scheduled for A.M.
 	
 MAIN STREET
 	
 
-Open
+Scheduled for A.M.
 	
 BALLROOM
 via Collins
 	
 
-Open
+Scheduled for A.M.
 	
 BACKSIDE
 via Collins
 	
 
-Open
+Scheduled for A.M.
 	
 EBT/EAST BALDY TRAVERSE
 via Sugarloaf
@@ -114,19 +110,19 @@ MOUNT BALDY
 via Sugarloaf
 	
 
-Open
+Scheduled for A.M.
 	
 ROCK N' ROLL
 via Supreme
 	
 
-Open
+Scheduled for A.M.
 	
 CATHERINE'S AREA
 via Supreme
 	
 
-Open
+Scheduled for A.M.
 	
 SUPREME BOWL
 via Supreme
@@ -138,7 +134,7 @@ EAST CASTLE
 via Supreme
 	
 
-Open
+Scheduled for A.M.
 	
 SUMMER ROAD
 via Sunnyside
@@ -168,7 +164,7 @@ WHITE CLIFFS
 via Wildcat
 
 
-Open
+Closed
 	
 BLACKJACK TRAVERSE
 via Wildcat

@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-25°F
+11°F
 0
 Search Site
 Book Now
@@ -15,52 +15,62 @@ Safety
 Operating Hours: 9am - 4pm
 Christmas Day (12/25): 10am - 4pm
 
-Hello Snowbasin Riders!
+The storm delivered, and we've got new terrain to show for it! Here's what's opened up, with more to come as we head into another great week of skiing. Coverage is still building, so watch for natural obstacles and always ski and ride within your ability. See you on the hill!
 
-We've received 22 inches of snow in the last 7 days and we're looking at great early season conditions. We're excited to offer top-to-bottom skiing with Needles Gondola, Littlecat Express, Middle Bowl Express, and Becker spinning today.
+John Paul Express - access to expert-only terrain. All ungroomed and there is no easy way down.
+Porcupine Lift
+Needles Run to City Hill, giving you a second way down to the base area
 
-We have great coverage out there but watch out for natural obstacles if venturing in an area marked as low coverage. We are actively making snow on open runs - Stay alert and ski within your ability.
+John Paul Lodge is open for restrooms only. Visit Needles Lodge, Earl's Lodge, or Cinnabar for lunch or après.
 
-Check the lift and trail key below for what's open and closed.
+Upcoming Events:
 
-Last Updated Dec 07, 9:49 AM MT
+Ski with Santa | December 14-24
 
-Last Updated: Dec 07, 5:16 AM MT
+Christmas Eve Celebration | December 24
+
+ 
+
+Check the lift and trail key below for what's open and closed. All uphill travel is closed until further notice. 
+
+Last Updated Dec 13, 11:02 PM MT
+
+Last Updated: Dec 16, 5:07 AM MT
 
 Snow Report
 Overnight
 
-0”
+1”
 
 Base
 
-33”
+36”
 
 24 hours
 
-0”
+2”
 
 Season
 
-56”
+74”
 
 7 days
 
-21”
+18”
 
 Conditions
 Base
 
-19°F
+10°F
 
 Sunny
-Wind 2 mph W
+Wind 9 mph SW
 Mid Mountain
 
-25°F
+11°F
 
 Sunny
-Wind 0 mph
+Wind 3 mph SW
 Lens Recommendation
 
 LS Blue Chrome (React)
@@ -72,7 +82,7 @@ Extended Forecast (NOAA)
 Today
 High
 
-23°F
+21°F
 
 Low
 
@@ -82,77 +92,77 @@ Sunny
 
 Wind
 
-2 mph W
+9 mph SW
 
-Tuesday 8th
+Thursday 17th
 High
 
-21°F
+25°F
 
 Low
 
-16°F
-
-Mostly Sunny
-
-Wednesday 9th
-High
-
-27°F
-
-Low
-
-19°F
+12°F
 
 Mostly Cloudy
 
-Thursday 10th
-High
-
-32°F
-
-Low
-
-19°F
-
-Partly Cloudy
-
-Friday 11th
+Friday 18th
 High
 
 28°F
 
 Low
 
-19°F
-
-Cloudy with Moderate/Heavy Snowfall
-
-Saturday 12th
-High
-
-19°F
-
-Low
-
-12°F
-
-Cloudy with Moderate/Heavy Snowfall
-
-Sunday 13th
-High
-
-19°F
-
-Low
-
 12°F
 
 Partly Cloudy
 
+Saturday 19th
+High
+
+34°F
+
+Low
+
+27°F
+
+Mostly Cloudy
+
+Sunday 20th
+High
+
+37°F
+
+Low
+
+28°F
+
+Mostly Cloudy
+
+Monday 21st
+High
+
+37°F
+
+Low
+
+19°F
+
+Cloudy with Moderate/Heavy Snowfall
+
+Tuesday 22nd
+High
+
+19°F
+
+Low
+
+10°F
+
+Cloudy with Moderate/Heavy Snowfall
+
 Lifts
 
-4 / 13 Lifts Open
+9 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -186,7 +196,7 @@ John Paul Express
  
 Detachable Chairlift
 	
-Lift Closed
+Lift Open
 	9:00 AM – 4:00 PM
 Littlecat Express	
  
@@ -204,41 +214,41 @@ Wildcat Express
  
 Detachable Chairlift
 	
-Lift Closed
+Lift Open
 	9:00 AM – 4:00 PM
 Becker	
  
 Chair
 	
-Lift Open
+Lift Closed
 	9:00 AM – 4:00 PM
 Porcupine	
  
 Chair
 	
-Lift Closed
+Lift Open
 	9:00 AM – 3:30 PM
 Grizzly Carpet	
  
 Conveyor Lift
 	
-Lift Closed
+Lift Open
 	9:00 AM – 3:00 PM
 Wildflower Carpet	
  
 Conveyor Lift
 	
-Lift Closed
+Lift Open
 	9:00 AM – 3:00 PM
 Wildcat Handle Tow	
  
 Rope Tow
 	
-Lift Closed
+Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-28 / 115 Trails Open
+61 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -290,48 +300,48 @@ Status
 Trail Name
 Status
 Deane's
-Trail Closed
+Trail Open
+Ellison's
+Trail Open
+FTS
+Trail Open
+Grizzly Downhill
+Trail Open
+Grizzly Finish
+Trail Open
+Hollywood
+Trail Open
+Janis'
+Trail Open
+John Paul Face
+Trail Open
+Mt. Ogden Bowl Road
+Trail Open
+Parson's
+Trail Open
+Roy's
+Trail Open
+Snow King
+Trail Open
+The Jungle
+Trail Open
+Wildflower Downhill
+Trail Open
+Wildflower Finish
+Trail Open
 Easter Bowl
 Trail Closed
-Ellison's
-Trail Closed
-FTS
-Trail Closed
-Grizzly Downhill
-Trail Closed
-Grizzly Finish
-Trail Closed
 Grizzly Start
-Trail Closed
-Hollywood
-Trail Closed
-Janis'
-Trail Closed
-John Paul Face
 Trail Closed
 Lower Pyramid
 Trail Closed
 Mt. Ogden Bowl
 Trail Closed
-Mt. Ogden Bowl Road
-Trail Closed
 No Name
-Trail Closed
-Parson's
-Trail Closed
-Roy's
 Trail Closed
 Shooting Star
 Trail Closed
-Snow King
-Trail Closed
 The Burn
-Trail Closed
-The Jungle
-Trail Closed
-Wildflower Downhill
-Trail Closed
-Wildflower Finish
 Trail Closed
 Wildflower Start
 Trail Closed
@@ -350,9 +360,16 @@ Trail Open
 Groomed
 Bear Hollow Woods
 Trail Open
+Beaver Slide
+Trail Open
 Boardwalk
 Trail Open
 Bullwinkle
+Trail Open
+Groomed
+Cirque
+Trail Open
+City Hill
 Trail Open
 Groomed
 Dan's Run
@@ -360,7 +377,13 @@ Trail Open
 Dog Leg
 Trail Open
 Groomed
+Dwayne's
+Trail Open
+Ease-a-long
+Trail Open
 Fro Zone
+Trail Open
+Grizz
 Trail Open
 Herbert's
 Trail Open
@@ -369,11 +392,21 @@ Trail Open
 Groomed
 Lo Fro Zone
 Trail Open
+Lower Moose Mound
+Trail Open
 Moose Mound
 Trail Open
+Needles
+Trail Open
+Groomed
 Needles Way
 Trail Open
 Groomed
+Penny Lane
+Trail Open
+Groomed
+Philpot Ridge
+Trail Open
 Pineview
 Trail Open
 Porcupine Traverse
@@ -389,12 +422,18 @@ Trail Open
 School Hill
 Trail Open
 Groomed
+Showboat
+Trail Open
 Slo Road
 Trail Open
 Groomed
 Snow Shoe
 Trail Open
+Sunny Side
+Trail Open
 Sunshine
+Trail Open
+Sunshine Bowl
 Trail Open
 Sweet Revenge
 Trail Open
@@ -411,8 +450,6 @@ Trail Open
 Trail Closed
 Bash
 Trail Closed
-Beaver Slide
-Trail Closed
 Becker Face
 Trail Closed
 Becks
@@ -421,39 +458,15 @@ Bobcat Ridge
 Trail Closed
 Centennial
 Trail Closed
-Cirque
-Trail Closed
-City Hill
-Trail Closed
-Dwayne's
-Trail Closed
-Ease-a-long
-Trail Closed
-Grizz
-Trail Closed
 Harold's
 Trail Closed
-Lower Moose Mound
-Trail Closed
-Needles
-Trail Closed
-Penny Lane
-Trail Closed
 Pfeiffalina
-Trail Closed
-Philpot Ridge
-Trail Closed
-Showboat
 Trail Closed
 Squirrel
 Trail Closed
 Stein's
 Trail Closed
 Strawberry Traverse
-Trail Closed
-Sunny Side
-Trail Closed
-Sunshine Bowl
 Trail Closed
 The Wallow
 Trail Closed
@@ -472,14 +485,14 @@ Status
 Trail Name
 Status
 Middle Bowl Traverse
-Trail Closed
+Trail Open
 Groomed
 Porky Face
-Trail Closed
+Trail Open
 Powderhound Bowl
-Trail Closed
+Trail Open
 Rainer's Run
-Trail Closed
+Trail Open
 Surprise
 Trail Closed
 The Flank
@@ -558,25 +571,25 @@ Terrain Parks
 Toggle accordion
 Trail Name
 Status
+Orson's
+Trail Open
 Blue Grouse
 Trail Closed
 Littlecat Terrain Park
-Trail Closed
-Orson's
 Trail Closed
 Parking
 Availability
 
 Parking inventory is updated on weekends and holidays during the winter only. During the summer period, parking is abundant and is not expected to reach capacity.
 
-50% Full
+0% Full
 
 Empty
 Filling Up
 Full
 Uphill Status
 
-When indicated as open, the Morning Route is open from 4am to 8am and the Daytime Route is open from 9am to 3:30pm.
+When indicated as open, the Morning Route is open from 4am to 8am and the Daytime Route is open from 9am to 3pm.
 
 Morning Route	CLOSED
 Daytime Route	CLOSED
