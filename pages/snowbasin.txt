@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-18°F
+19°F
 0
 Search Site
 Book Now
@@ -63,17 +63,17 @@ Base
 
 21°F
 
-Sunny
+Partly Cloudy
 Wind 7 mph W
 Mid Mountain
 
-18°F
+19°F
 
-Sunny
+Partly Cloudy
 Wind 0 mph
 Lens Recommendation
 
-LS Blue Chrome (React)
+AMP LS Red Chrome (Ambit)
 
 Forecast 
 Previous Day
