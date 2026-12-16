@@ -166,9 +166,12 @@ jobs:
           # the chain (Nov 25 2026 it did). Keep trying for ~15 minutes.
           for i in $(seq 1 15); do
             # Only one chain: skip if another run is already queued or running.
+            # A run "queued" for over 30 min is a ghost GitHub never started
+            # (Dec 7 2026: one sat queued for 9 days and kept blocking this), so ignore it.
             if others=$(gh run list -R "$GITHUB_REPOSITORY" --workflow collect.yml --limit 20 \
-                          --json databaseId,status \
-                          --jq "[.[] | select(.databaseId != ${GITHUB_RUN_ID}) | select(.status != \"completed\")] | length"); then
+                          --json databaseId,status,createdAt \
+                          --jq "[.[] | select(.databaseId != ${GITHUB_RUN_ID}) | select(.status != \"completed\")
+                                 | select(.status != \"queued\" or ((now - (.createdAt | fromdateiso8601)) < 1800))] | length"); then
               if [ "$others" != "0" ]; then echo "Another run is active ($others); not dispatching."; exit 0; fi
             else
               echo "Couldn't list runs (attempt $i); dispatching anyway (the concurrency group keeps it to one chain)."
