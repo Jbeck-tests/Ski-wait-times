@@ -57,7 +57,7 @@ Base Depth
 49"
 LIFT STATUS
 
-Last updated: Wednesday 11:49 AM
+Last updated: Wednesday 12:37 PM
 
 Lifts Open
 7
@@ -74,11 +74,11 @@ Caterpillar
 
 Crest 6
 
-9:00 AM - 4:00 PM
+9:00 AM - 9:00 PM
 
 Explorer
 
-9:00 AM - 4:00 PM
+9:00 AM - 9:00 PM
 
 Great Western Express
 
@@ -86,7 +86,7 @@ Great Western Express
 
 Majestic
 
-9:00 AM - 4:00 PM
+9:00 AM - 9:00 PM
 
 Milly Express
 
@@ -98,20 +98,20 @@ Porcupine
 
 Snake Creek
 
-9:00 AM - 4:00 PM
+9:00 AM - 8:45 PM
 
 TRAIL STATUS
 
-Last updated: Wednesday 11:49 AM
+Last updated: Wednesday 12:39 PM
 
 Trails Open
-52
+64
 
 of 76
 
 Trails Groomed
 
-28
+29
 
 Terrain Parks Open
 
@@ -327,7 +327,7 @@ Bottom of Milly Lift
 
 UPHILL TRAVEL
 
-Last updated: Wednesday 11:49 AM
+Last updated: Wednesday 12:37 PM
 
 Uphill Travel Status
 
