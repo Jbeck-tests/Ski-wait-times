@@ -63,17 +63,17 @@ Base
 
 18°F
 
-Mostly Sunny
-Wind 4 mph W
+Sunny
+Wind 7 mph W
 Mid Mountain
 
 17°F
 
-Mostly Sunny
+Sunny
 Wind 3 mph N
 Lens Recommendation
 
-AMP Black Chrome (Ambit)
+LS Blue Chrome (React)
 
 Forecast 
 Previous Day
@@ -82,26 +82,26 @@ Extended Forecast (NOAA)
 Today
 High
 
-21°F
+23°F
 
 Low
 
 10°F
 
-Mostly Sunny
+Sunny
 
 Wind
 
-4 mph W
+7 mph W
 
 Thursday 17th
 High
 
-25°F
+27°F
 
 Low
 
-12°F
+10°F
 
 Mostly Cloudy
 
@@ -112,7 +112,7 @@ High
 
 Low
 
-12°F
+14°F
 
 Partly Cloudy
 
@@ -123,9 +123,9 @@ High
 
 Low
 
-27°F
+25°F
 
-Mostly Cloudy
+Partly Cloudy
 
 Sunday 20th
 High
@@ -145,18 +145,18 @@ High
 
 Low
 
-19°F
+12°F
 
 Cloudy with Moderate/Heavy Snowfall
 
 Tuesday 22nd
 High
 
-19°F
+12°F
 
 Low
 
-9°F
+7°F
 
 Cloudy with Moderate/Heavy Snowfall
 
