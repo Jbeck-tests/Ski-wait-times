@@ -2,10 +2,11 @@ Skip To Main Content
 Deer Valley’s single-day lift tickets and Ikon Pass reservations are sold out for December 28-31, 2026. Multi-day lift tickets are still available for purchase at this time. Visit our FAQ page for more information.
 Close
 Menu
+0
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 8 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -15,7 +16,7 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-10
+11
 °F
 °C
 
@@ -23,9 +24,9 @@ SUNNY
 
 H: 22°F / L: 22°F
 
-Wind Chill: 10°F
+Wind Chill: 11°F
 
-Wind: 1mph W
+Wind: 1mph WSW
 
 29
 IN
@@ -44,11 +45,11 @@ Last 48 Hour: 5"
 Base Forecast
 THU, DEC 17
 
-H: 29°F / L: 22°F
+H: 28°F / L: 22°F
 
 Wind: 12mph
 
-Skies: Partly Cloudy. Mostly Clear
+Skies: Partly Cloudy. Clear
 
 FRI, DEC 18
 
@@ -60,11 +61,11 @@ Skies: Partly Cloudy. Mostly Cloudy
 
 SAT, DEC 19
 
-H: 37°F / L: 34°F
+H: 37°F / L: 33°F
 
 Wind: 11mph
 
-Skies: Partly Cloudy. Mostly Clear
+Skies: Partly Cloudy. Partly Cloudy
 
 5" - 5"
 NEW SNOW
@@ -1423,7 +1424,7 @@ SILVER LAKE
 
 DALY LIFT
 
-SCHEDULED
+OPEN
 
 8:30 AM—2:30 PM
 
@@ -1435,7 +1436,7 @@ CLOSED
 
 SILVER LAKE RESTAURANT
 
-SCHEDULED
+OPEN
 
 8:30 AM—4:00 PM
 
@@ -1510,7 +1511,7 @@ SILVER LAKE
 
 SIGNATURES AT SILVER LAKE
 
-SCHEDULED
+OPEN
 
 8:30 AM—5:00 PM
 
@@ -1518,7 +1519,7 @@ SNOW PARK
 
 DEER VALLEY CHALET
 
-SCHEDULED
+OPEN
 
 8:30 AM—5:00 PM
 
@@ -1530,7 +1531,7 @@ OPEN
 
 DEER VALLEY STORE
 
-SCHEDULED
+OPEN
 
 8:30 AM—5:00 PM
 
@@ -1562,7 +1563,7 @@ OPEN
 
 STEIN ERIKSEN LODGE DEER VALLEY SALES LOCATION
 
-SCHEDULED
+OPEN
 
 8:30 AM—4:30 PM
 
@@ -1584,7 +1585,7 @@ EMPIRE CANYON
 
 SILVER STRIKE TICKET OFFICE
 
-SCHEDULED
+OPEN
 
 8:30 AM—12:30 PM
 
@@ -1592,7 +1593,7 @@ SILVER LAKE
 
 SILVER LAKE TICKET OFFICE
 
-SCHEDULED
+OPEN
 
 8:30 AM—4:00 PM
 
@@ -1606,19 +1607,19 @@ OPEN
 
 JORDANELLE TICKET OFFICE
 
-SCHEDULED
+OPEN
 
 8:30 AM—2:00 PM
 
 SKI SCHOOL OFFICE
 
-SCHEDULED
+OPEN
 
 8:30 AM—4:30 PM
 
 SNOW PARK TICKET OFFICE
 
-SCHEDULED
+OPEN
 
 8:30 AM—4:30 PM
 
