@@ -26,7 +26,7 @@ H: 28°F / L: 21°F
 
 Wind Chill: 29°F
 
-Wind: 0mph WNW
+Wind: 1mph N
 
 29
 IN
@@ -49,7 +49,7 @@ H: 33°F / L: 31°F
 
 Wind: 9mph
 
-Skies: Mostly Cloudy. Cloudy
+Skies: Partly Cloudy. Cloudy
 
 SAT, DEC 19
 
@@ -57,7 +57,7 @@ H: 37°F / L: 32°F
 
 Wind: 10mph
 
-Skies: Partly Cloudy. Mostly Clear
+Skies: Mostly Sunny. Mostly Clear
 
 SUN, DEC 20
 
@@ -85,7 +85,7 @@ SEASON TOTAL
 OPEN TRAILS
 31 / 209
 GROOMED RUNS
-13 / 32
+14 / 32
 OPEN LIFTS
 DAILY MESSAGE
 
@@ -112,7 +112,7 @@ BIG DUTCH PEAK
 BALD EAGLE MOUNTAIN
 HAIL PEAK
 LIFTS
-13/32 OPEN
+14/32 OPEN
 SHOW CLOSED
 BALD MOUNTAIN
 
@@ -186,7 +186,7 @@ NORTHSIDE EXPRESS
 
 9:00 AM—3:45 PM
 
-CLOSED
+OPEN
 
 QUINCY EXPRESS
 

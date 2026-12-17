@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 0"
-20°
+23°
 Menu
 Resort Status Update:
 
@@ -113,7 +113,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-10
+11
 /14
 Open Lifts
 
@@ -131,40 +131,40 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-12°/29°
+16°/29°
 Thursday
 
 Mostly Sunny
 
-23°/33°
+25°/34°
 Friday
 
 Mostly Sunny
 
-28°/38°
+29°/40°
 Saturday
 
 Mostly Sunny
 
-17°/42°
+24°/42°
 Sunday
 
 Partly Sunny
 
-3°/24°
+7°/29°
 Monday
 
 Snow
 
--3°/12°
+2°/13°
 Tuesday
 
-Light Snow Likely
+Light Snow
 
--4°/10°
+0°/12°
 Wednesday
 
-Mostly Sunny
+Chance Light Snow
 
 Webcams
 > View all webcams
@@ -185,7 +185,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-10
+11
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -222,14 +222,10 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-10 of 14
+11 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
-
-WIND HOLD
-
-
 Baby Thunder	
 	Double	Closed	
 Baby Thunder Conveyor	
