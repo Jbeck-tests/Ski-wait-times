@@ -1,6 +1,6 @@
 Toggle Main Menu
 Menu
-25°F
+26°F
 0
 Search Site
 Book Now
@@ -56,16 +56,16 @@ Season
 Conditions
 Base
 
-18°F
+23°F
 
 Partly Cloudy
 Wind 8 mph W
 Mid Mountain
 
-25°F
+26°F
 
 Partly Cloudy
-Wind 1 mph S
+Wind 2 mph E
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
