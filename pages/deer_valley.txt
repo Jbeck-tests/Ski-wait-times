@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -24,9 +24,9 @@ CLEAR
 
 H: 28°F / L: 21°F
 
-Wind Chill: 25°F
+Wind Chill: 27°F
 
-Wind: 3mph WSW
+Wind: 2mph SSE
 
 29
 IN
@@ -49,11 +49,11 @@ H: 33°F / L: 31°F
 
 Wind: 9mph
 
-Skies: Partly Cloudy. Cloudy
+Skies: Mostly Cloudy. Cloudy
 
 SAT, DEC 19
 
-H: 37°F / L: 33°F
+H: 36°F / L: 32°F
 
 Wind: 10mph
 
@@ -61,7 +61,7 @@ Skies: Partly Cloudy. Mostly Clear
 
 SUN, DEC 20
 
-H: 39°F / L: 26°F
+H: 40°F / L: 27°F
 
 Wind: 18mph
 
@@ -89,7 +89,7 @@ GROOMED RUNS
 OPEN LIFTS
 DAILY MESSAGE
 
-Be the first to know! Sign up for text alerts to get the most up-to-date mountain information. Download the Ikon Pass App to receive fresh powder alerts, weather updates, parking area alerts, and skier capacity updates!
+New terrain opens at Deer Valley today including Big stick and Northside Express. Be in the know by checking the current lift status on the Mountain Report on our website.
 
 MORE RESOURCES
 Chairlift Wait Times
