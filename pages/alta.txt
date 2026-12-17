@@ -24,19 +24,19 @@ Open
 Trail & Grooming Status
 SUPREME
 
-Closes daily
-@ 03:30 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 SUGARLOAF
 
-Closes daily
-@ 04:00 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 COLLINS
 
@@ -48,11 +48,11 @@ Open
 Trail & Grooming Status
 WILDCAT
 
-Closes daily
-@ 04:00 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 TERRAIN
 STATUS
@@ -86,7 +86,7 @@ BALLROOM
 via Collins
 	
 
-Open
+Closed
 	
 BACKSIDE
 via Collins
@@ -110,19 +110,19 @@ MOUNT BALDY
 via Sugarloaf
 	
 
-Open
+Closed
 	
 ROCK N' ROLL
 via Supreme
 	
 
-Open
+Closed
 	
 CATHERINE'S AREA
 via Supreme
 	
 
-Open
+Closed
 	
 SUPREME BOWL
 via Supreme
@@ -152,7 +152,7 @@ SUGARLOAF PASS
 via Sugarloaf
 
 
-Open
+Closed
 	
 KEYHOLE
 via Wildcat
@@ -164,7 +164,7 @@ WHITE CLIFFS
 via Wildcat
 
 
-Open
+Closed
 	
 BLACKJACK TRAVERSE
 via Wildcat
