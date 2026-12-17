@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-15°F
+27°F
 0
 Search Site
 Book Now
@@ -35,12 +35,12 @@ Check the lift and trail key below for what's open and closed. All uphill travel
 
 Last Updated Dec 16, 8:50 AM MT
 
-Last Updated: Dec 16, 5:07 AM MT
+Last Updated: Dec 17, 5:17 AM MT
 
 Snow Report
 Overnight
 
-1”
+0”
 
 Base
 
@@ -48,7 +48,7 @@ Base
 
 24 hours
 
-2”
+0”
 
 Season
 
@@ -61,40 +61,25 @@ Season
 Conditions
 Base
 
-19°F
+12°F
 
-Partly Cloudy
-Wind 7 mph W
+Mostly Cloudy
+Wind 11 mph W
 Mid Mountain
 
-15°F
+27°F
 
-Partly Cloudy
-Wind 0 mph
+Mostly Cloudy
+Wind 2 mph N
 Lens Recommendation
 
-AMP LS Red Chrome (Ambit)
+AMP LS Bronze Chrome (Shield)
 
 Forecast 
 Previous Day
 Next Day
 Extended Forecast (NOAA)
 Today
-High
-
-23°F
-
-Low
-
-10°F
-
-Sunny
-
-Wind
-
-7 mph W
-
-Thursday 17th
 High
 
 27°F
@@ -105,6 +90,10 @@ Low
 
 Mostly Cloudy
 
+Wind
+
+11 mph W
+
 Friday 18th
 High
 
@@ -114,7 +103,7 @@ Low
 
 14°F
 
-Partly Cloudy
+Mostly Sunny
 
 Saturday 19th
 High
@@ -130,11 +119,11 @@ Partly Cloudy
 Sunday 20th
 High
 
-37°F
+41°F
 
 Low
 
-28°F
+27°F
 
 Mostly Cloudy
 
@@ -152,7 +141,7 @@ Cloudy with Moderate/Heavy Snowfall
 Tuesday 22nd
 High
 
-12°F
+14°F
 
 Low
 
@@ -163,11 +152,13 @@ Cloudy with Moderate/Heavy Snowfall
 Wednesday 23rd
 High
 
-7°F
+12°F
 
 Low
 
 5°F
+
+Sunny
 
 Lifts
 

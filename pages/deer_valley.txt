@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 8 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,17 +16,17 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-20
+28
 °F
 °C
 
-SUNNY
+CLEAR
 
-H: 22°F / L: 22°F
+H: 28°F / L: 21°F
 
-Wind Chill: 20°F
+Wind Chill: 25°F
 
-Wind: 0mph WSW
+Wind: 3mph WSW
 
 29
 IN
@@ -34,30 +34,22 @@ CM
 
 MID-MOUNTAIN BASE
 
-Conditions: New natural snow
+Conditions: Machine Groomed
 
 Season Total: 58"
 
-Last 24 Hour: 5"
+Last 24 Hour: 0"
 
 Last 48 Hour: 5"
 
 Base Forecast
-THU, DEC 17
-
-H: 28°F / L: 22°F
-
-Wind: 12mph
-
-Skies: Partly Cloudy. Mostly Clear
-
 FRI, DEC 18
 
 H: 33°F / L: 31°F
 
 Wind: 9mph
 
-Skies: Partly Cloudy. Mostly Cloudy
+Skies: Partly Cloudy. Cloudy
 
 SAT, DEC 19
 
@@ -67,29 +59,37 @@ Wind: 10mph
 
 Skies: Partly Cloudy. Mostly Clear
 
-5" - 5"
+SUN, DEC 20
+
+H: 39°F / L: 26°F
+
+Wind: 18mph
+
+Skies: Windy. Windy
+
+0" - 0"
 NEW SNOW
 
 Mid-Mountain
 
-5"
+0"
 TODAY
 5"
 2-DAY
-6"
+5"
 3-DAY
 58"
 SEASON TOTAL
 58"
-50 / 209
+63 / 209
 OPEN TRAILS
-20 / 209
+31 / 209
 GROOMED RUNS
-12 / 32
+14 / 32
 OPEN LIFTS
 DAILY MESSAGE
 
-Deer Valley has received 5” of snow in the last 24 hours. For real-time updates including terrain and chairlift openings, we encourage guests to download the Ikon Pass App or explore the Mountain Report on our website.
+Be the first to know! Sign up for text alerts to get the most up-to-date mountain information. Download the Ikon Pass App to receive fresh powder alerts, weather updates, parking area alerts, and skier capacity updates!
 
 MORE RESOURCES
 Chairlift Wait Times
@@ -112,7 +112,7 @@ BIG DUTCH PEAK
 BALD EAGLE MOUNTAIN
 HAIL PEAK
 LIFTS
-12/32 OPEN
+14/32 OPEN
 SHOW CLOSED
 BALD MOUNTAIN
 
@@ -186,13 +186,13 @@ NORTHSIDE EXPRESS
 
 9:00 AM—3:45 PM
 
-CLOSED
+SCHEDULED
 
 QUINCY EXPRESS
 
 9:00 AM—3:45 PM
 
-CLOSED
+SCHEDULED
 
 RED CLOUD
 
@@ -333,7 +333,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-50/209 OPEN
+63/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -361,8 +361,6 @@ Moguls Top
 Moguls Bottom
 
 GROOMING:
-
-Grooming
 
 Grooming 1st Shift
 
@@ -422,7 +420,7 @@ OPEN
 
 HOMEWARD BOUND (MID)
 
-CLOSED
+OPEN
 
 HOMEWARD BOUND (UPPER)
 
@@ -700,7 +698,7 @@ CLOSED
 
 BOULDER BUMPS
 
-CLOSED
+OPEN
 
 CUSTER
 
@@ -728,7 +726,7 @@ OPEN
 
 HAWKEYE
 
-CLOSED
+OPEN
 
 HIDDEN TREASURE
 
@@ -744,7 +742,7 @@ CLOSED
 
 LOST BOULDER
 
-CLOSED
+OPEN
 
 LUCKY JACK
 
@@ -752,7 +750,7 @@ CLOSED
 
 LUCKY STAR
 
-CLOSED
+OPEN
 
 MOUNTAIN DAISY
 
@@ -764,7 +762,7 @@ OPEN
 
 ONTARIO (UPPER)
 
-CLOSED
+OPEN
 
 ONTARIO BOWL
 
@@ -776,7 +774,7 @@ OPEN
 
 SIDEWINDER
 
-CLOSED
+OPEN
 
 SILVER BUCK (LOWER)
 
@@ -800,7 +798,7 @@ OPEN
 
 TRUMP
 
-CLOSED
+OPEN
 
 WOODSIDE
 
@@ -1196,11 +1194,11 @@ BALD EAGLE MOUNTAIN
 
 BIG STICK (LOWER)
 
-CLOSED
+GROOMER'S CHOICE
 
 BIG STICK (UPPER)
 
-CLOSED
+GROOMER'S CHOICE
 
 CHAMPION
 
@@ -1232,15 +1230,15 @@ CLOSED
 
 LITTLE STICK (LOWER)
 
-CLOSED
+OPEN
 
 LITTLE STICK (MID)
 
-CLOSED
+OPEN
 
 LITTLE STICK (UPPER)
 
-CLOSED
+OPEN
 
 LUCKY BILL
 
@@ -1369,13 +1367,13 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
 CHILDREN'S CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1448,7 +1446,7 @@ CLOSED
 
 THE STICKY WICKET
 
-OPEN
+SCHEDULED
 
 11:30 AM—6:00 PM
 
@@ -1456,7 +1454,7 @@ SNOW PARK
 
 CARPENTER CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1464,7 +1462,7 @@ CAST AND CUT
 
 CLOSED
 
-Closed—Closed
+5:30 PM—9:00 PM
 
 DEER VALLEY CAFÉ
 
@@ -1474,7 +1472,7 @@ SCHEDULED
 
 EDGAR'S APRÈS
 
-OPEN
+SCHEDULED
 
 11:30 AM—5:30 PM
 
@@ -1495,7 +1493,7 @@ EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1511,7 +1509,7 @@ SILVER LAKE
 
 SIGNATURES AT SILVER LAKE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
@@ -1519,25 +1517,25 @@ SNOW PARK
 
 DEER VALLEY CHALET
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 DEER VALLEY NEXTGEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
 DEER VALLEY STORE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—8:00 PM
 
@@ -1557,7 +1555,7 @@ SCHEDULED
 
 SKIER SERVICES CONTACT CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1577,7 +1575,7 @@ EAST VILLAGE
 
 DEER VALLEY EAST VILLAGE SKIER SERVICES
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1601,7 +1599,7 @@ SNOW PARK
 
 CHAMPION TUNE & REPAIR
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 

@@ -1,6 +1,6 @@
 Skip To Footer Navigation
-6"
-14°
+0"
+20°
 Menu
 Resort Status Update:
 
@@ -73,11 +73,11 @@ Mountain Report
 > View full mountain report
 Overnight (4 pm - 9 am)
 
-6"
+0"
 
 24 Hour
 
-6"
+0"
 
 Base Depth
 
@@ -87,7 +87,7 @@ Season Total
 
 139"
 
-December 16, 2026 - 06:00 am
+December 17, 2026 - 05:07 am
 
 Resort Update:   
 
@@ -95,13 +95,13 @@ The Aerial Tram, Mineral, Little Cloud, Gadzoom, Gad 2, Wilbere, and Chickadee 
 
 Mountain Report: 
 
-Good morning Birders, and surprise! Starting yesterday at around close, we were graced with five inches of snow, what a treat! This Wednesday will bring mostly sunny skies with deliciously skiable powder from top to bottom. The high temperature today is 26 degrees, with windchill temperatures as low as 2 degrees. This is one of those days that Utah skiing is famous for: cold, clear, and rife with light and fluffy turns—conditions you'll want to write in your diary about.  
+Good morning Birders, and happy Thursday! Today's weather is proof that you can't have too much of a good thing; we will be seeing sunny skies and a mild midday high of 29 degrees. There is plentiful powder lurking on sheltered aspects of the mountain, and a playful mix of packed powder and soft bumps from summit to base.  The peaks will be seeing some consistent winds today, watch for drifted snow and changing conditions. 
 
-This time last year, Snowbird had received fifty inches of snow, and as of right now we've clocked over 10 feet of powder for the season. How lucky are we? Gad 2 opened yesterday for the first time this season, and one skier referred to it as "the best Gad 2 opening day in 45 years." If that's not a reason to visit, then I don't know what is. Come and surf with us! 
+The next storm is forecasted to arrive after this weekend, so take advantage of these sunny days while they're here. Treat yourself to a weekday ski, work on that goggle tan, get in some good bump skiing and get those legs shaped up for lots more snow ahead! 
 
-This week's Play Forever Wednesday's organization is First Step House, a non-profit healthcare provider and housing developer. $5 of every ticket bought today will be donated to support FSH's mission, up to $2000.
+With wide open skies, today is the perfect day to check out The Summit for a bite to eat and some unmatched mountain views. My favorite is currently the turkey, bacon, and brie panini with fig jam. Yum!  
 
-All uphill travel is closed, and early season conditions still exist. Take care out there!  
+All uphill travel is closed, and early season conditions still exist. Have fun out there! 
 
 GMTB 
 
@@ -131,40 +131,40 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-14°/24°
-Wednesday
-
-Sunny
-
-15°/30°
+12°/29°
 Thursday
 
 Mostly Sunny
 
-25°/33°
+23°/33°
 Friday
 
 Mostly Sunny
 
-29°/38°
+28°/38°
 Saturday
 
 Mostly Sunny
 
-23°/42°
+17°/42°
 Sunday
 
 Partly Sunny
 
-7°/26°
+3°/24°
 Monday
 
 Snow
 
-2°/14°
+-3°/12°
 Tuesday
 
-Chance Light Snow
+Light Snow Likely
+
+-4°/10°
+Wednesday
+
+Mostly Sunny
 
 Webcams
 > View all webcams
