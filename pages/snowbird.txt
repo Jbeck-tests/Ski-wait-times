@@ -58,12 +58,12 @@ Welcome Winter Lodging Special
 
 Save 33% on lodging between Nov. 26 - Dec. 24.
 
-Save On Early Season Stays
-Flex-5
+Save On Stays
+Lift Tickets
 
-5 days of the best skiing and riding in Utah with no blackout dates.
+Buy 2 weeks ahead of your visit and save.
 
-Buy Your Pass
+Get On-Mountain
 Stay & Save
 
 Save on lift tickets, rentals & demos and select lessons.
@@ -113,7 +113,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-0
+10
 /14
 Open Lifts
 
@@ -185,7 +185,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-0
+10
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -222,10 +222,14 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-0 of 14
+10 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
+
+WIND HOLD
+
+
 Baby Thunder	
 	Double	Closed	
 Baby Thunder Conveyor	
