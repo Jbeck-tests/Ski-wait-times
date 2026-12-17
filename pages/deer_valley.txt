@@ -1,5 +1,5 @@
 Skip To Main Content
-Deer Valley’s single-day lift tickets and Ikon Pass reservations are sold out for December 28 through January 1, 2027. Multi-day lift tickets are still available for purchase at this time. Visit our FAQ page for more information.
+Deer Valley’s single-day lift tickets and Ikon Pass reservations are sold out for December 27 through January 1, 2027. Multi-day lift tickets are still available for purchase at this time. Visit our FAQ page for more information.
 Close
 Menu
 0
@@ -16,7 +16,7 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-28
+30
 °F
 °C
 
@@ -24,9 +24,9 @@ SUNNY
 
 H: 28°F / L: 21°F
 
-Wind Chill: 27°F
+Wind Chill: 30°F
 
-Wind: 2mph ENE
+Wind: 0mph NE
 
 29
 IN
@@ -1355,7 +1355,7 @@ ROSSIGNOL HIGH PERFORMANCE TEST CENTER
 
 CLOSED
 
-Closed—Closed
+9:00 AM—3:30 PM
 
 SKI RACING
 

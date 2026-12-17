@@ -1,6 +1,6 @@
 Toggle Main Menu
 Menu
-26°F
+25°F
 0
 Search Site
 Book Now
@@ -62,10 +62,10 @@ Partly Cloudy
 Wind 8 mph W
 Mid Mountain
 
-26°F
+25°F
 
 Partly Cloudy
-Wind 1 mph NE
+Wind 3 mph NW
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
