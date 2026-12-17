@@ -65,7 +65,7 @@ Mid Mountain
 27°F
 
 Partly Cloudy
-Wind 2 mph NE
+Wind 4 mph SW
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -260,7 +260,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-60 / 115 Trails Open
+66 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -367,6 +367,10 @@ Status
 Trail Open
 25th St.
 Trail Open
+3 Skis
+Trail Open
+Bash
+Trail Open
 Bear Hollow
 Trail Open
 Groomed
@@ -374,11 +378,15 @@ Bear Hollow Woods
 Trail Open
 Beaver Slide
 Trail Open
+Becks
+Trail Open
 Boardwalk
 Trail Open
 Bullwinkle
 Trail Open
 Groomed
+Centennial
+Trail Open
 Cirque
 Trail Open
 City Hill
@@ -456,19 +464,15 @@ Upper 119
 Trail Open
 Utah Express
 Trail Open
+Wildcat Bowl
+Trail Open
+Wildcat Ridge
+Trail Open
 Willow
 Trail Open
-3 Skis
-Trail Closed
-Bash
-Trail Closed
 Becker Face
 Trail Closed
-Becks
-Trail Closed
 Bobcat Ridge
-Trail Closed
-Centennial
 Trail Closed
 Harold's
 Trail Closed
@@ -481,10 +485,6 @@ Trail Closed
 Strawberry Traverse
 Trail Closed
 The Wallow
-Trail Closed
-Wildcat Bowl
-Trail Closed
-Wildcat Ridge
 Trail Closed
 Wildcat Traverse
 Trail Closed
