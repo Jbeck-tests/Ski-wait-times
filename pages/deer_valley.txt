@@ -16,7 +16,7 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-30
+29
 °F
 °C
 
@@ -24,9 +24,9 @@ SUNNY
 
 H: 28°F / L: 21°F
 
-Wind Chill: 30°F
+Wind Chill: 29°F
 
-Wind: 0mph E
+Wind: 0mph WSW
 
 29
 IN
@@ -1535,7 +1535,7 @@ OPEN
 
 SIGNATURES ON MAIN STREET
 
-SCHEDULED
+OPEN
 
 10:00 AM—8:00 PM
 
