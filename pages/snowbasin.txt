@@ -1,6 +1,6 @@
 Toggle Main Menu
 Menu
-27°F
+26°F
 0
 Search Site
 Book Now
@@ -62,10 +62,10 @@ Partly Cloudy
 Wind 8 mph W
 Mid Mountain
 
-27°F
+26°F
 
 Partly Cloudy
-Wind 4 mph SW
+Wind 4 mph SE
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -91,21 +91,21 @@ Wind
 Friday 18th
 High
 
-28°F
+30°F
 
 Low
 
-14°F
+18°F
 
 Mostly Sunny
 Wind
 
-8 mph W
+6 mph W
 
 Saturday 19th
 High
 
-34°F
+36°F
 
 Low
 
@@ -119,11 +119,11 @@ Wind
 Sunday 20th
 High
 
-41°F
+39°F
 
 Low
 
-27°F
+28°F
 
 Mostly Cloudy
 Wind
@@ -137,12 +137,12 @@ High
 
 Low
 
-12°F
+16°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-4 mph W
+11 mph SW
 
 Tuesday 22nd
 High
@@ -151,7 +151,7 @@ High
 
 Low
 
-7°F
+9°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
@@ -165,12 +165,21 @@ High
 
 Low
 
-5°F
+7°F
 
 Sunny
 Wind
 
 1 mph E
+
+Thursday 24th
+High
+
+7°F
+
+Low
+
+7°F
 
 Lifts
 

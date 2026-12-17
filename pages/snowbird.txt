@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 0"
---°
+22°
 Menu
 Resort Status Update:
 
@@ -131,6 +131,41 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
+16°/29°
+Thursday
+
+Mostly Sunny
+
+25°/34°
+Friday
+
+Mostly Sunny
+
+29°/40°
+Saturday
+
+Mostly Sunny
+
+24°/42°
+Sunday
+
+Partly Sunny
+
+7°/29°
+Monday
+
+Snow
+
+2°/13°
+Tuesday
+
+Light Snow
+
+0°/12°
+Wednesday
+
+Chance Light Snow
+
 Webcams
 > View all webcams
 
