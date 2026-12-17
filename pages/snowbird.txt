@@ -243,13 +243,13 @@ Gadzoom
 Little Cloud	
 	Quad	9 am - 3:45 pm	
 Mid-Gad	
-	Double	Closed	
+	Double	9 am - 4 pm	
 Mineral Basin	
 	Quad	9 am - 3:30 pm	
 Peruvian	
-	Quad	Closed	
+	Quad	9 am - 4 pm	
 Peruvian Tunnel	
-	Carpet	Closed	
+	Carpet	9 am - 3:30 pm	
 Wilbere	
 	Quad	9 am - 4:30 pm	
 Gad Valley
