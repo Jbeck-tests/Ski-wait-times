@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 0"
-21°
+20°
 Menu
 Resort Status Update:
 
@@ -222,7 +222,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-7 of 14
+2 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
