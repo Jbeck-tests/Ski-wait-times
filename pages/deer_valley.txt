@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 9 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -20,13 +20,13 @@ SUMMIT
 °F
 °C
 
-CLEAR
+MOSTLY CLOUDY
 
 H: 33°F / L: 31°F
 
 Wind Chill: 24°F
 
-Wind: 1mph E
+Wind: 0mph WNW
 
 27
 IN
