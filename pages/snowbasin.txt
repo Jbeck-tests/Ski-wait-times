@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-25°F
+27°F
 0
 Search Site
 Book Now
@@ -63,10 +63,10 @@ Partly Cloudy
 Wind 6 mph W
 Mid Mountain
 
-25°F
+27°F
 
 Partly Cloudy
-Wind 3 mph S
+Wind 5 mph SW
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -175,7 +175,7 @@ Wind
 
 Lifts
 
-10 / 13 Lifts Open
+12 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -197,13 +197,13 @@ Strawberry Gondola
  
 Gondola
 	
-Lift Closed
+Lift Open
 	9:00 AM – 3:30 PM
 DeMoisy Express	
  
 Detachable Chairlift
 	
-Lift Closed
+Lift Open
 	9:00 AM – 3:30 PM
 John Paul Express	
  
