@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-29°F
+28°F
 0
 Search Site
 Book Now
@@ -57,16 +57,16 @@ Season
 Conditions
 Base
 
-27°F
+28°F
 
 Partly Cloudy
 Wind 9 mph W
 Mid Mountain
 
-29°F
+28°F
 
 Partly Cloudy
-Wind 1 mph E
+Wind 3 mph SW
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -261,7 +261,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-92 / 115 Trails Open
+93 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -542,6 +542,8 @@ Smokey's
 Trail Open
 Sow Back
 Trail Open
+Strawberry Fields
+Trail Open
 Sun King
 Trail Open
 The Diamond
@@ -577,8 +579,6 @@ Trail Closed
 Needles Cirque
 Trail Closed
 Sister's Bowl
-Trail Closed
-Strawberry Fields
 Trail Closed
 Terrain Parks
 Toggle accordion

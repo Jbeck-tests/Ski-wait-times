@@ -89,14 +89,14 @@ run	Wilbere Ridge	open	blue	1
 run	Wilma's	open	black-2	
 group	Mineral Basin
 run	49er Gully	open	black	
-run	Alimony Chutes	closed	black-2	
-run	Altar Bowl	closed	black-2	
+run	Alimony Chutes	open	black-2	
+run	Altar Bowl	open	black-2	
 run	Bassanova	open	blue	
 run	Bird's Nest	open	blue	
 run	Blue By You	open	black	
-run	Bookends Bowl	closed	black-2	
-run	Bookends Traverse	closed	black	
-run	Bookmark Gully	closed	black-2	
+run	Bookends Bowl	open	black-2	
+run	Bookends Traverse	open	black	
+run	Bookmark Gully	open	black-2	
 run	Chamonix Bowl	open	black	
 run	Chamonix Chutes	closed	black-2	
 run	Claim Jumper	open	blue	
@@ -113,14 +113,14 @@ run	Lupine Loop	open	blue	1
 run	Nash Flora Lode	open	black	
 run	Niagra	open	black-2	
 run	Not Quite Corn	open	black	
-run	Path to Paradise	closed	blue	
-run	Richie's Run	closed	black-2	
+run	Path to Paradise	open	blue	
+run	Richie's Run	open	black-2	
 run	Silver Dipper	open	black	
 run	Ski Patrol Gully	closed	black	
 run	Split Rock Gully	open	black	
 run	Tail Feathers	closed	black	
-run	The Endoras	closed	black-2	
-run	Upper White Diamonds	closed	black	
+run	The Endoras	open	black-2	
+run	Upper White Diamonds	open	black	
 group	Peruvian Gulch
 run	Adager	open	black	
 run	Blackjack Gully	closed	black	
