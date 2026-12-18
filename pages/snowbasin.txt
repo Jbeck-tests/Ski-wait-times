@@ -261,7 +261,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-88 / 115 Trails Open
+89 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -516,6 +516,8 @@ Trail Name
 Status
 Trail Name
 Status
+Carnahan's
+Trail Open
 Coyote Bowl
 Trail Open
 Gordon's
@@ -564,8 +566,6 @@ White Room
 Trail Open
 Wolverine
 Trail Open
-Carnahan's
-Trail Closed
 Hohmann's
 Trail Closed
 Lone Tree
