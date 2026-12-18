@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-27°F
+26°F
 0
 Search Site
 Book Now
@@ -57,16 +57,16 @@ Season
 Conditions
 Base
 
-18°F
+19°F
 
 Partly Cloudy
 Wind 6 mph W
 Mid Mountain
 
-27°F
+26°F
 
 Partly Cloudy
-Wind 5 mph SW
+Wind 3 mph W
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -261,7 +261,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-66 / 115 Trails Open
+88 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -426,6 +426,8 @@ Groomed
 Penny Lane
 Trail Open
 Groomed
+Pfeiffalina
+Trail Open
 Philpot Ridge
 Trail Open
 Pineview
@@ -450,6 +452,8 @@ Trail Open
 Groomed
 Snow Shoe
 Trail Open
+Strawberry Traverse
+Trail Open
 Sunny Side
 Trail Open
 Sunshine
@@ -469,25 +473,21 @@ Wildcat Bowl
 Trail Open
 Wildcat Ridge
 Trail Open
-Willow
-Trail Open
 Becker Face
 Trail Closed
 Bobcat Ridge
 Trail Closed
 Harold's
 Trail Closed
-Pfeiffalina
-Trail Closed
 Squirrel
 Trail Closed
 Stein's
 Trail Closed
-Strawberry Traverse
-Trail Closed
 The Wallow
 Trail Closed
 Wildcat Traverse
+Trail Closed
+Willow
 Trail Closed
 Women's GS
 Trail Closed
@@ -506,9 +506,9 @@ Powderhound Bowl
 Trail Open
 Rainer's Run
 Trail Open
-Surprise
-Trail Closed
 The Flank
+Trail Open
+Surprise
 Trail Closed
 Strawberry
 Toggle accordion
@@ -516,69 +516,69 @@ Trail Name
 Status
 Trail Name
 Status
-Carnahan's
-Trail Closed
 Coyote Bowl
-Trail Closed
+Trail Open
 Gordon's
-Trail Closed
+Trail Open
 Gordon's Gully
-Trail Closed
+Trail Open
 Gun Tower
+Trail Open
+Last Chance
+Trail Open
+Lower Bear Springs
+Trail Open
+Lower Main Street
+Trail Open
+Mid Elk Ridge
+Trail Open
+Mid Main Street
+Trail Open
+Moonshine Bowl
+Trail Open
+Smokey's
+Trail Open
+Sow Back
+Trail Open
+Sun King
+Trail Open
+The Diamond
+Trail Open
+The Walrus
+Trail Open
+Trappers Trail
+Trail Open
+Twist & Shout
+Trail Open
+Upper Bear Springs
+Trail Open
+Upper Elk Ridge
+Trail Open
+Upper Main Street
+Trail Open
+WFO
+Trail Open
+White Lightning
+Trail Open
+White Room
+Trail Open
+Wolverine
+Trail Open
+Carnahan's
 Trail Closed
 Hohmann's
 Trail Closed
-Last Chance
-Trail Closed
 Lone Tree
-Trail Closed
-Lower Bear Springs
 Trail Closed
 Lower Elk Ridge
 Trail Closed
-Lower Main Street
-Trail Closed
-Mid Elk Ridge
-Trail Closed
-Mid Main Street
-Trail Closed
 Middle Bowl Cirque
-Trail Closed
-Moonshine Bowl
 Trail Closed
 Needles Cirque
 Trail Closed
 Sister's Bowl
 Trail Closed
-Smokey's
-Trail Closed
-Sow Back
-Trail Closed
 Strawberry Fields
-Trail Closed
-Sun King
-Trail Closed
-The Diamond
-Trail Closed
-The Walrus
-Trail Closed
-Trappers Trail
-Trail Closed
-Twist & Shout
-Trail Closed
-Upper Bear Springs
-Trail Closed
-Upper Elk Ridge
-Trail Closed
-Upper Main Street
-Trail Closed
-WFO
-Trail Closed
-White Lightning
-Trail Closed
-White Room
-Trail Closed
-Wolverine
 Trail Closed
 Terrain Parks
 Toggle accordion

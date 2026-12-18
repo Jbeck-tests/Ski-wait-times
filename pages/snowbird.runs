@@ -92,14 +92,14 @@ run	49er Gully	open	black
 run	Alimony Chutes	closed	black-2	
 run	Altar Bowl	closed	black-2	
 run	Bassanova	open	blue	
-run	Bird's Nest	closed	blue	
+run	Bird's Nest	open	blue	
 run	Blue By You	open	black	
 run	Bookends Bowl	closed	black-2	
 run	Bookends Traverse	closed	black	
 run	Bookmark Gully	closed	black-2	
-run	Chamonix Bowl	closed	black	
+run	Chamonix Bowl	open	black	
 run	Chamonix Chutes	closed	black-2	
-run	Claim Jumper	closed	blue	
+run	Claim Jumper	open	blue	
 run	Double Down	open	black	
 run	Fossil Chutes	open	black-2	
 run	Gheen Gully	open	black-2	
@@ -108,7 +108,7 @@ run	Junior's Powder Paradise	open	blue
 run	Limber Pines	open	black-2	
 run	Lone Star	open	black	
 run	Lower White Diamonds	open	blue	
-run	Luckey Boy	closed	blue	
+run	Luckey Boy	open	blue	
 run	Lupine Loop	open	blue	1
 run	Nash Flora Lode	open	black	
 run	Niagra	open	black-2	
