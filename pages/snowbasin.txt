@@ -60,13 +60,13 @@ Base
 25°F
 
 Partly Cloudy
-Wind 8 mph W
+Wind 9 mph W
 Mid Mountain
 
 28°F
 
 Partly Cloudy
-Wind 4 mph W
+Wind 7 mph SE
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -87,21 +87,21 @@ Low
 Partly Cloudy
 Wind
 
-8 mph W
+9 mph W
 
 Saturday 19th
 High
 
-36°F
+34°F
 
 Low
 
-23°F
+25°F
 
 Partly Cloudy
 Wind
 
-12 mph SW
+9 mph SW
 
 Sunday 20th
 High
@@ -110,7 +110,7 @@ High
 
 Low
 
-28°F
+30°F
 
 Mostly Cloudy
 Wind
@@ -120,21 +120,21 @@ Wind
 Monday 21st
 High
 
-37°F
+39°F
 
 Low
 
-14°F
+16°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-15 mph SW
+14 mph SW
 
 Tuesday 22nd
 High
 
-12°F
+16°F
 
 Low
 
@@ -143,7 +143,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-1 mph NE
+1 mph E
 
 Wednesday 23rd
 High
@@ -152,26 +152,26 @@ High
 
 Low
 
-5°F
+3°F
 
 Sunny
 Wind
 
-1 mph E
+0 mph
 
 Thursday 24th
 High
 
-18°F
+16°F
 
 Low
 
 9°F
 
-Partly Cloudy
+Sunny
 Wind
 
-1 mph SE
+2 mph SE
 
 Lifts
 
@@ -272,13 +272,13 @@ Trail Name
 Status
 Flank Gate
 Trail Open
+Lower Demoisy Gate
+Trail Open
 Lower Mt Ogden Bowl Gate
 Trail Open
 Easter Bowl Gate
 Trail Closed
 Lone Tree Gate
-Trail Closed
-Lower Demoisy Gate
 Trail Closed
 Lower Sister's Gate
 Trail Closed
