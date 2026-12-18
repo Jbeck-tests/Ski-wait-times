@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,17 +16,17 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-33
+32
 °F
 °C
 
-PARTLY CLOUDY
+CLOUDY
 
-H: 33°F / L: 31°F
+H: 33°F / L: 30°F
 
-Wind Chill: 33°F
+Wind Chill: 32°F
 
-Wind: 0mph NE
+Wind: 0mph SSE
 
 27
 IN
@@ -65,7 +65,7 @@ H: 27°F / L: 6°F
 
 Wind: 16mph
 
-Skies: Snow and Wind. Cloudy
+Skies: Snow and Wind. Mostly Cloudy
 
 0" - 0"
 NEW SNOW
@@ -1423,7 +1423,7 @@ SILVER LAKE
 
 DALY LIFT
 
-OPEN
+SCHEDULED
 
 8:30 AM—2:30 PM
 
@@ -1479,7 +1479,7 @@ OPEN
 
 SNOW PARK RESTAURANT
 
-OPEN
+SCHEDULED
 
 8:00 AM—2:30 PM
 
