@@ -175,7 +175,7 @@ Wind
 
 Lifts
 
-12 / 13 Lifts Open
+13 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -185,7 +185,7 @@ Allen Peak Tram
  
 Tram
 	
-Lift Closed
+Lift Open
 	9:00 AM – 3:30 PM
 Needles Gondola	
  
@@ -261,7 +261,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-89 / 115 Trails Open
+92 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -314,6 +314,8 @@ Trail Name
 Status
 Deane's
 Trail Open
+Easter Bowl
+Trail Open
 Ellison's
 Trail Open
 FTS
@@ -321,6 +323,8 @@ Trail Open
 Grizzly Downhill
 Trail Open
 Grizzly Finish
+Trail Open
+Grizzly Start
 Trail Open
 Hollywood
 Trail Open
@@ -342,10 +346,8 @@ Wildflower Downhill
 Trail Open
 Wildflower Finish
 Trail Open
-Easter Bowl
-Trail Closed
-Grizzly Start
-Trail Closed
+Wildflower Start
+Trail Open
 Lower Pyramid
 Trail Closed
 Mt. Ogden Bowl
@@ -355,8 +357,6 @@ Trail Closed
 Shooting Star
 Trail Closed
 The Burn
-Trail Closed
-Wildflower Start
 Trail Closed
 Needles
 Toggle accordion
