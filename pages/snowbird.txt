@@ -229,7 +229,7 @@ Baby Thunder
 Baby Thunder Conveyor	
 	Carpet	Closed	
 Baldy	
-	Quad	Closed	
+	Quad	9 am - 3:30 pm	
 Chickadee	
 	Quad	9 am - 5 pm	
 Chickadee Conveyor	
