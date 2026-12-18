@@ -16,19 +16,19 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-28
+24
 °F
 °C
 
-SUNNY
+CLEAR
 
-H: 28°F / L: 21°F
+H: 33°F / L: 31°F
 
-Wind Chill: 28°F
+Wind Chill: 24°F
 
-Wind: 0mph NE
+Wind: 1mph E
 
-29
+27
 IN
 CM
 
@@ -36,26 +36,18 @@ MID-MOUNTAIN BASE
 
 Conditions: Machine Groomed
 
-Season Total: 58"
+Season Total: 59"
 
 Last 24 Hour: 0"
 
-Last 48 Hour: 5"
+Last 48 Hour: 0"
 
 Base Forecast
-FRI, DEC 18
-
-H: 33°F / L: 31°F
-
-Wind: 9mph
-
-Skies: Mostly Cloudy. Cloudy
-
 SAT, DEC 19
 
-H: 37°F / L: 32°F
+H: 37°F / L: 33°F
 
-Wind: 11mph
+Wind: 12mph
 
 Skies: Mostly Sunny. Mostly Clear
 
@@ -67,6 +59,14 @@ Wind: 17mph
 
 Skies: Windy. Windy
 
+MON, DEC 21
+
+H: 25°F / L: 5°F
+
+Wind: 15mph
+
+Skies: Snow and Wind. Partly Cloudy
+
 0" - 0"
 NEW SNOW
 
@@ -74,22 +74,23 @@ Mid-Mountain
 
 0"
 TODAY
-5"
+0"
 2-DAY
 5"
 3-DAY
-58"
+59"
 SEASON TOTAL
-58"
-64 / 209
+59"
+69 / 209
 OPEN TRAILS
-31 / 209
+36 / 209
 GROOMED RUNS
-14 / 32
+15 / 32
 OPEN LIFTS
 DAILY MESSAGE
 
-New terrain opens at Deer Valley today including Big stick and Northside Express. Be in the know by checking the current lift status on the Mountain Report on our website.
+Increasing clouds, with a high near 30. Wind chill values as low as 3. West northwest wind 5 to 7 mph.
+Don’t let weather slow down your day; be in the know by checking the current lift status on the Mountain Report on our website.
 
 MORE RESOURCES
 Chairlift Wait Times
@@ -112,7 +113,7 @@ BIG DUTCH PEAK
 BALD EAGLE MOUNTAIN
 HAIL PEAK
 LIFTS
-14/32 OPEN
+15/32 OPEN
 SHOW CLOSED
 BALD MOUNTAIN
 
@@ -164,7 +165,7 @@ KEETLEY EXPRESS
 
 9:00 AM—4:00 PM
 
-CLOSED
+SCHEDULED
 
 LADY MORGAN
 
@@ -230,7 +231,7 @@ EAST VILLAGE GONDOLA MID STATION
 
 9:00 AM—3:45 PM
 
-CLOSED
+SCHEDULED
 
 PINYON EXPRESS
 
@@ -333,7 +334,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-64/209 OPEN
+69/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -578,7 +579,7 @@ KEETLEY POINT
 
 ALL RIGHT
 
-CLOSED
+OPEN
 
 CORNER STONE
 
@@ -594,7 +595,7 @@ OPEN
 
 LADY OF THE LAKE
 
-CLOSED
+OPEN
 
 LAKE SHORE
 
@@ -614,7 +615,7 @@ CLOSED
 
 MAYFLOWER LINK
 
-CLOSED
+OPEN
 
 OVERLOOKED
 
@@ -812,7 +813,7 @@ CLOSED
 
 AGE OF REASON (MID)
 
-CLOSED
+OPEN
 
 AGE OF REASON (UPPER)
 
@@ -1184,7 +1185,7 @@ CLOSED
 
 U BET
 
-CLOSED
+OPEN
 
 WELCOME STRANGER
 
@@ -1367,13 +1368,13 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
 CHILDREN'S CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1446,7 +1447,7 @@ CLOSED
 
 THE STICKY WICKET
 
-OPEN
+SCHEDULED
 
 11:30 AM—6:00 PM
 
@@ -1454,7 +1455,7 @@ SNOW PARK
 
 CARPENTER CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1472,7 +1473,7 @@ SCHEDULED
 
 EDGAR'S APRÈS
 
-OPEN
+SCHEDULED
 
 11:30 AM—5:30 PM
 
@@ -1493,7 +1494,7 @@ EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1509,7 +1510,7 @@ SILVER LAKE
 
 SIGNATURES AT SILVER LAKE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
@@ -1517,25 +1518,25 @@ SNOW PARK
 
 DEER VALLEY CHALET
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 DEER VALLEY NEXTGEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
 DEER VALLEY STORE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—8:00 PM
 
@@ -1555,7 +1556,7 @@ SCHEDULED
 
 SKIER SERVICES CONTACT CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1575,7 +1576,7 @@ EAST VILLAGE
 
 DEER VALLEY EAST VILLAGE SKIER SERVICES
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1599,7 +1600,7 @@ SNOW PARK
 
 CHAMPION TUNE & REPAIR
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 

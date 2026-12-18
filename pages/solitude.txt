@@ -13,19 +13,19 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-20
+24
 °F
 °C
 
 CLEAR
 
-H: 29°F / L: 19°F
+H: 34°F / L: 30°F
 
-Wind Chill: 20°F
+Wind Chill: 24°F
 
 Wind: 0mph N
 
-40
+37
 IN
 CM
 
@@ -37,22 +37,14 @@ Season Total: 99"
 
 Last 24 Hour: 0"
 
-Last 48 Hour: 3"
+Last 48 Hour: 0"
 
 Mid-Mountain Forecast
-FRI, DEC 18
-
-H: 35°F / L: 30°F
-
-Wind: 7mph
-
-Skies: Mostly Cloudy. Cloudy
-
 SAT, DEC 19
 
 H: 37°F / L: 32°F
 
-Wind: 9mph
+Wind: 10mph
 
 Skies: Mostly Sunny. Partly Cloudy
 
@@ -64,6 +56,14 @@ Wind: 16mph
 
 Skies: Windy. Windy
 
+MON, DEC 21
+
+H: 25°F / L: 5°F
+
+Wind: 11mph
+
+Skies: Snow and Wind. Mostly Cloudy
+
 --" - --"
 NEW SNOW
 
@@ -71,9 +71,9 @@ Mid-Mountain
 
 0"
 TODAY
-3"
+0"
 2-DAY
-3"
+4"
 3-DAY
 99"
 SEASON TOTAL
@@ -86,7 +86,7 @@ OPEN LIFTS
 GROOMED RUNS
 DAILY MESSAGE
 
-December 17, 2026 at 5:45 a.m. — Summit Express opens for the season at 11:00 a.m. today! Most core Summit terrain will be open — cruise corduroy on Dynamite, link turns on Liberty, or slash pow in Headwall Forest. The snow is stellar up there right now with plenty of untouched fluff waiting for your arrival. Mostly sunny skies should make for spectacular views as well. Recent storms and cold temperatures have left the mountain in fine skiing and riding condition. Be aware of thin coverage in ungroomed areas. Hard pack conditions are present at the top of Apex. Now is a great time to learn how to ski or ride (or introduce a friend to the sport) with the Solitude Mountain Ready bundle. Score a lift ticket, rental gear, and a beginner lesson, all at 50% off!
+December 18, 2026 at 5:35 a.m. — The Earliest Lifts in Utah are back! Link, Moonbeam Express, and Apex Express open at 8:00 a.m. daily starting today. Summit Express opened for the season yesterday to loud cheers and deep snow. Even if you missed first tracks, you’ll still find lots of loose fluff in Summit terrain. Cold temperatures and multiple storms have left the mountain in fine skiing and riding shape. Cruise morning corduroy from Moonbeam or dig into chalky bumps from Eagle. Early season conditions are present, including thin coverage in some sections. Hard pack conditions are present at the top of Apex and can develop in high traffic areas over the course of the day. A friendly reminder that paid parking reservations are now in effect Friday through Sunday, as well as designated holidays, before 11:00 a.m. Outside of those times, parking is free with no reservations required. Visit our parking page for complete info.
 
 MORE RESOURCES
 Buy Lift Tickets
