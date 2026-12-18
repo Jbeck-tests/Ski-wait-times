@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-28°F
+27°F
 0
 Search Site
 Book Now
@@ -57,16 +57,16 @@ Season
 Conditions
 Base
 
-19°F
+21°F
 
 Partly Cloudy
 Wind 6 mph W
 Mid Mountain
 
-28°F
+27°F
 
 Partly Cloudy
-Wind 2 mph W
+Wind 3 mph W
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -272,13 +272,13 @@ Trail Name
 Status
 Flank Gate
 Trail Open
+Lower Mt Ogden Bowl Gate
+Trail Open
 Easter Bowl Gate
 Trail Closed
 Lone Tree Gate
 Trail Closed
 Lower Demoisy Gate
-Trail Closed
-Lower Mt Ogden Bowl Gate
 Trail Closed
 Lower Sister's Gate
 Trail Closed
