@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-26°F
+25°F
 0
 Search Site
 Book Now
@@ -60,13 +60,13 @@ Base
 18°F
 
 Partly Cloudy
-Wind 7 mph W
+Wind 6 mph W
 Mid Mountain
 
-26°F
+25°F
 
 Partly Cloudy
-Wind 2 mph NE
+Wind 3 mph S
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -87,7 +87,7 @@ Low
 Partly Cloudy
 Wind
 
-7 mph W
+6 mph W
 
 Saturday 19th
 High
