@@ -52,7 +52,7 @@ Season
 Conditions
 Base
 
-30°F
+34°F
 
 Partly Cloudy
 Wind 9 mph SW
@@ -61,7 +61,7 @@ Mid Mountain
 36°F
 
 Partly Cloudy
-Wind 3 mph W
+Wind 5 mph NW
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -273,6 +273,8 @@ Lower Demoisy Gate
 Trail Open
 Lower Mt Ogden Bowl Gate
 Trail Open
+Middle Bowl Cirque Gate
+Trail Open
 Mt Ogden Road Gate
 Trail Open
 Tram Gate
@@ -280,8 +282,6 @@ Trail Open
 Easter Bowl Gate
 Trail Closed
 Lower Sister's Gate
-Trail Closed
-Middle Bowl Cirque Gate
 Trail Closed
 Needles Ridge Gate
 Trail Closed
