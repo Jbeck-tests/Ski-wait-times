@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 0"
-30°
+27°
 Menu
 Resort Status Update:
 
@@ -81,27 +81,27 @@ Overnight (4 pm - 9 am)
 
 Base Depth
 
-55"
+54"
 
 Season Total
 
 139"
 
-December 18, 2026 - 05:30 am
+December 19, 2026 - 05:30 am
 
 Resort Update:   
 
-The Aerial Tram, Mineral, Little Cloud, Gadzoom, Mid Gad, Gad 2, Wilbere, Peruvian Express, and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting.     
+The Aerial Tram, Mineral, Little Cloud, Gadzoom, Gad 2, Mid Gad, Peruvian, Baldy, Wilbere, and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting.   
 
 Mountain Report: 
 
-Good morning Birders. It's Friday, it's sunny, and holiday break is just around the corner! Amen. While snow-lovers everywhere anxiously wait for our next storm, there is some seriously fun skiing to be had out there. I had the pleasure of ripping a few laps with my reporter counterparts yesterday, and sampled a bit of everything from smooth drifted powder fields and playful bumps, to silky, deliciously carveable windboard. We're up to 10 lifts spinning for the season along with the Peruvian tunnel, and the Bird is nearing its full glory.  
+Good morning Birders! Haley here with your Saturday report. Great news: we are now spinning all lifts on the mountain, with the exception of Baby Thunder. The opening of Baldy yesterday was a great success, and we are happy to report that 87% of our terrain is now open. What a time to be alive!  
 
-The mountain is headed into a mild weekend with highs in the low 30s and clear skies. Today will be slightly warmer than the past few days with a high of 34 and a few clouds drifting in the afternoon. Thanks to continuously shifting winds, there is whoop-worthy snow nestled on nearly every aspect if you know where to look. 
+Today's weather will be sunny and mild; next week's forecasted storm will bring a considerable cold front, so enjoy these last few days of warm laps and sunshine. When I put my boots on today, I'll be scoping the slopes for soft wind-drifts and fun bumps.   
 
-Come unwind after a long week and catch Après at the Tram Club with Roar playing from 3-6pm.  
+Beyond the realm of rope drops and first tracks, other mountain favorites are also opening for the season. Yesterday was Side Door cafe's first day operating this winter, and I must say they are slinging some delicious beverages. Snag a latte or hot chocolate between laps, right off of the Plaza Deck!  
 
-GMTB 
+Stay safe out there and give me the Bird.
 
 > View full mountain report
 
@@ -111,7 +111,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-1
+0
 /14
 Open Lifts
 
@@ -129,40 +129,40 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-25°/34°
-Friday
-
-Mostly Sunny
-
-29°/39°
+29°/40°
 Saturday
 
 Mostly Sunny
 
-20°/42°
+22°/42°
 Sunday
 
-Mostly Cloudy
+Cloudy
 
-7°/28°
+8°/30°
 Monday
 
 Snow
 
-1°/14°
+-1°/14°
 Tuesday
 
 Light Snow
 
-1°/12°
+0°/12°
 Wednesday
 
-Chance Light Snow
+Slight Chance Light Snow
 
-11°/22°
+11°/20°
 Thursday
 
 Mostly Sunny
+
+17°/31°
+Friday
+
+Partly Sunny then Slight Chance Light Snow
 
 Webcams
 > View all webcams
@@ -183,7 +183,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-1
+0
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -220,7 +220,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-1 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	

@@ -16,19 +16,19 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-34
+29
 °F
 °C
 
-CLOUDY
+CLEAR
 
-H: 33°F / L: 30°F
+H: 37°F / L: 33°F
 
-Wind Chill: 34°F
+Wind Chill: 32°F
 
-Wind: 0mph SW
+Wind: 1mph South-southeast
 
-27
+26
 IN
 CM
 
@@ -43,54 +43,40 @@ Last 24 Hour: 0"
 Last 48 Hour: 0"
 
 Base Forecast
-SAT, DEC 19
-
-H: 37°F / L: 33°F
-
-Wind: 12mph
-
-Skies: Mostly Sunny. Mostly Clear
-
 SUN, DEC 20
 
-H: 40°F / L: 29°F
+H: 39°F / L: 31°F
 
-Wind: 18mph
+Wind: 19mph
 
 Skies: Windy. Windy
 
 MON, DEC 21
 
-H: 27°F / L: 6°F
+H: 29°F / L: 6°F
 
 Wind: 16mph
 
-Skies: Snow and Wind. Mostly Cloudy
+Skies: Snow and Wind. Partly Cloudy
 
-0" - 0"
-NEW SNOW
+TUE, DEC 22
 
-Mid-Mountain
+H: 7°F / L: 1°F
 
-0"
-TODAY
-0"
-2-DAY
-5"
-3-DAY
-59"
-SEASON TOTAL
-59"
-70 / 209
+Wind: 12mph
+
+Skies: Snow. Cloudy
+
+72 / 209
 OPEN TRAILS
-35 / 209
+37 / 209
 GROOMED RUNS
 15 / 32
 OPEN LIFTS
 DAILY MESSAGE
 
-Increasing clouds, with a high near 30. Wind chill values as low as 3. West northwest wind 5 to 7 mph.
-Don’t let weather slow down your day; be in the know by checking the current lift status on the Mountain Report on our website.
+Sunny, with a high near 36. West-southwest wind 7 to 10 mph.
+Chute Eleven opens today! 11 am - 6 pm 
 
 MORE RESOURCES
 Chairlift Wait Times
@@ -179,7 +165,7 @@ FLAGSTAFF MOUNTAIN
 
 JUDGE
 
-Closed—Closed
+9:00 AM—4:00 PM
 
 CLOSED
 
@@ -334,7 +320,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-70/209 OPEN
+72/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -373,7 +359,7 @@ BALD MOUNTAIN
 
 BIRDSEYE
 
-OPEN
+GROOMER'S CHOICE
 
 BLACK FOREST
 
@@ -1177,11 +1163,11 @@ CLOSED
 
 TUG OF WAR (LOWER)
 
-CLOSED
+OPEN
 
 TUG OF WAR (UPPER)
 
-CLOSED
+OPEN
 
 U BET
 
@@ -1368,13 +1354,13 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
 CHILDREN'S CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1447,7 +1433,7 @@ CLOSED
 
 THE STICKY WICKET
 
-OPEN
+SCHEDULED
 
 11:30 AM—6:00 PM
 
@@ -1455,7 +1441,7 @@ SNOW PARK
 
 CARPENTER CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1473,7 +1459,7 @@ SCHEDULED
 
 EDGAR'S APRÈS
 
-OPEN
+SCHEDULED
 
 11:30 AM—5:30 PM
 
@@ -1494,7 +1480,7 @@ EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1510,7 +1496,7 @@ SILVER LAKE
 
 SIGNATURES AT SILVER LAKE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
@@ -1518,25 +1504,25 @@ SNOW PARK
 
 DEER VALLEY CHALET
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 DEER VALLEY NEXTGEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
 DEER VALLEY STORE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—8:00 PM
 
@@ -1556,7 +1542,7 @@ SCHEDULED
 
 SKIER SERVICES CONTACT CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1576,7 +1562,7 @@ EAST VILLAGE
 
 DEER VALLEY EAST VILLAGE SKIER SERVICES
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1600,7 +1586,7 @@ SNOW PARK
 
 CHAMPION TUNE & REPAIR
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
