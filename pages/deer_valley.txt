@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -24,7 +24,7 @@ CLEAR
 
 H: 37°F / L: 33°F
 
-Wind Chill: 38°F
+Wind Chill: 42°F
 
 Wind: 1mph South-southeast
 
@@ -67,9 +67,9 @@ Wind: 12mph
 
 Skies: Cloudy. Cloudy
 
-70 / 209
+72 / 209
 OPEN TRAILS
-35 / 209
+37 / 209
 GROOMED RUNS
 16 / 32
 OPEN LIFTS
@@ -320,7 +320,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-70/209 OPEN
+72/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -1163,11 +1163,11 @@ CLOSED
 
 TUG OF WAR (LOWER)
 
-CLOSED
+OPEN
 
 TUG OF WAR (UPPER)
 
-CLOSED
+OPEN
 
 U BET
 
