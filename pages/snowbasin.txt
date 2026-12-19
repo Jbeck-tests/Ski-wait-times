@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-36°F
+37°F
 0
 Search Site
 Book Now
@@ -58,10 +58,10 @@ Partly Cloudy
 Wind 9 mph SW
 Mid Mountain
 
-36°F
+37°F
 
 Partly Cloudy
-Wind 5 mph NW
+Wind 0 mph
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -256,7 +256,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-93 / 115 Trails Open
+96 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -277,6 +277,8 @@ Middle Bowl Cirque Gate
 Trail Open
 Mt Ogden Road Gate
 Trail Open
+No Name Peak Gate
+Trail Open
 Tram Gate
 Trail Open
 Easter Bowl Gate
@@ -284,8 +286,6 @@ Trail Closed
 Lower Sister's Gate
 Trail Closed
 Needles Ridge Gate
-Trail Closed
-No Name Peak Gate
 Trail Closed
 Silicone Gate
 Trail Closed
@@ -329,11 +329,17 @@ John Paul Face
 Trail Open
 Mt. Ogden Bowl Road
 Trail Open
+No Name
+Trail Open
 Parson's
 Trail Open
 Roy's
 Trail Open
+Shooting Star
+Trail Open
 Snow King
+Trail Open
+The Burn
 Trail Open
 The Jungle
 Trail Open
@@ -346,12 +352,6 @@ Trail Open
 Lower Pyramid
 Trail Closed
 Mt. Ogden Bowl
-Trail Closed
-No Name
-Trail Closed
-Shooting Star
-Trail Closed
-The Burn
 Trail Closed
 Needles
 Toggle accordion
