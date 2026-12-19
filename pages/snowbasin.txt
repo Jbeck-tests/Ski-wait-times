@@ -265,7 +265,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-96 / 115 Trails Open
+99 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -288,6 +288,8 @@ Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
 Trail Open
+The Burn Gate
+Trail Open
 Tram Gate
 Trail Open
 Easter Bowl Gate
@@ -301,8 +303,6 @@ Trail Closed
 Sister's Ridge Gate
 Trail Closed
 Surprise Gate
-Trail Closed
-The Burn Gate
 Trail Closed
 The Wallow
 Trail Closed
@@ -483,6 +483,8 @@ Wildcat Bowl
 Trail Open
 Wildcat Ridge
 Trail Open
+Women's GS
+Trail Open
 Becker Face
 Trail Closed
 Bobcat Ridge
@@ -500,8 +502,6 @@ Trail Closed
 Willow
 Trail Closed
 Groomed
-Women's GS
-Trail Closed
 Porcupine
 Toggle accordion
 Trail Name
@@ -540,6 +540,8 @@ Gun Tower
 Trail Open
 Last Chance
 Trail Open
+Lone Tree
+Trail Open
 Lower Bear Springs
 Trail Open
 Groomed
@@ -551,6 +553,8 @@ Trail Open
 Mid Main Street
 Trail Open
 Groomed
+Middle Bowl Cirque
+Trail Open
 Moonshine Bowl
 Trail Open
 Smokey's
@@ -588,11 +592,7 @@ Wolverine
 Trail Open
 Hohmann's
 Trail Closed
-Lone Tree
-Trail Closed
 Lower Elk Ridge
-Trail Closed
-Middle Bowl Cirque
 Trail Closed
 Needles Cirque
 Trail Closed
