@@ -52,7 +52,7 @@ Season
 Conditions
 Base
 
-36°F
+34°F
 
 Partly Cloudy
 Wind 9 mph SW
@@ -61,7 +61,7 @@ Mid Mountain
 37°F
 
 Partly Cloudy
-Wind 5 mph N
+Wind 4 mph NW
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -265,7 +265,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-100 / 115 Trails Open
+98 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -276,13 +276,9 @@ Trail Name
 Status
 Flank Gate
 Trail Open
-Lone Tree Gate
-Trail Open
 Lower Demoisy Gate
 Trail Open
 Lower Mt Ogden Bowl Gate
-Trail Open
-Middle Bowl Cirque Gate
 Trail Open
 Mt Ogden Road Gate
 Trail Open
@@ -294,7 +290,11 @@ Tram Gate
 Trail Open
 Easter Bowl Gate
 Trail Closed
+Lone Tree Gate
+Trail Closed
 Lower Sister's Gate
+Trail Closed
+Middle Bowl Cirque Gate
 Trail Closed
 Needles Ridge Gate
 Trail Closed
@@ -540,8 +540,6 @@ Gun Tower
 Trail Open
 Last Chance
 Trail Open
-Lone Tree
-Trail Open
 Lower Bear Springs
 Trail Open
 Groomed
@@ -553,8 +551,6 @@ Trail Open
 Mid Main Street
 Trail Open
 Groomed
-Middle Bowl Cirque
-Trail Open
 Moonshine Bowl
 Trail Open
 Smokey's
@@ -592,7 +588,11 @@ Wolverine
 Trail Open
 Hohmann's
 Trail Closed
+Lone Tree
+Trail Closed
 Lower Elk Ridge
+Trail Closed
+Middle Bowl Cirque
 Trail Closed
 Needles Cirque
 Trail Closed
