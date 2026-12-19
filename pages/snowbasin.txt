@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-35°F
+34°F
 0
 Search Site
 Book Now
@@ -55,13 +55,13 @@ Base
 25°F
 
 Mostly Sunny
-Wind 9 mph SW
+Wind 11 mph SW
 Mid Mountain
 
-35°F
+34°F
 
 Mostly Sunny
-Wind 1 mph NE
+Wind 2 mph N
 Lens Recommendation
 
 AMP Black Chrome (Ambit)
@@ -82,7 +82,7 @@ Low
 Mostly Sunny
 Wind
 
-9 mph SW
+11 mph SW
 
 Sunday 20th
 High
@@ -271,6 +271,10 @@ Lower Demoisy Gate
 Trail Open
 Lower Mt Ogden Bowl Gate
 Trail Open
+Mt Ogden Road Gate
+Trail Open
+Tram Gate
+Trail Open
 Easter Bowl Gate
 Trail Closed
 Lone Tree Gate
@@ -278,8 +282,6 @@ Trail Closed
 Lower Sister's Gate
 Trail Closed
 Middle Bowl Cirque Gate
-Trail Closed
-Mt Ogden Road Gate
 Trail Closed
 Needles Ridge Gate
 Trail Closed
@@ -294,8 +296,6 @@ Trail Closed
 The Burn Gate
 Trail Closed
 The Wallow
-Trail Closed
-Tram Gate
 Trail Closed
 Upper Mt Ogden Bowl Gate
 Trail Closed
