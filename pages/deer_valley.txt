@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -24,7 +24,7 @@ CLEAR
 
 H: 37°F / L: 33°F
 
-Wind Chill: 35°F
+Wind Chill: 39°F
 
 Wind: 1mph South-southeast
 
@@ -47,13 +47,13 @@ SUN, DEC 20
 
 H: 39°F / L: 30°F
 
-Wind: 19mph
+Wind: 18mph
 
 Skies: Windy. Windy
 
 MON, DEC 21
 
-H: 29°F / L: 6°F
+H: 30°F / L: 6°F
 
 Wind: 16mph
 
@@ -61,7 +61,7 @@ Skies: Snow and Wind. Mostly Clear
 
 TUE, DEC 22
 
-H: 7°F / L: 1°F
+H: 8°F / L: 1°F
 
 Wind: 12mph
 
@@ -1346,7 +1346,7 @@ OPEN
 
 SKI RACING
 
-SCHEDULED
+OPEN
 
 11:00 AM—3:00 PM
 
@@ -1383,7 +1383,7 @@ EMPIRE CANYON
 
 CHUTE ELEVEN
 
-SCHEDULED
+OPEN
 
 11:00 AM—6:00 PM
 
