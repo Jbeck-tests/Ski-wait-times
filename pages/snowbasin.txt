@@ -54,17 +54,17 @@ Base
 
 30°F
 
-Mostly Sunny
-Wind 11 mph SW
+Partly Cloudy
+Wind 9 mph SW
 Mid Mountain
 
 36°F
 
-Mostly Sunny
+Partly Cloudy
 Wind 3 mph W
 Lens Recommendation
 
-AMP Black Chrome (Ambit)
+AMP LS Red Chrome (Ambit)
 
 Forecast 
 Previous Day
@@ -79,10 +79,10 @@ Low
 
 25°F
 
-Mostly Sunny
+Partly Cloudy
 Wind
 
-11 mph SW
+9 mph SW
 
 Sunday 20th
 High
@@ -96,7 +96,7 @@ Low
 Mostly Cloudy
 Wind
 
-11 mph SW
+14 mph SW
 
 Monday 21st
 High
@@ -105,12 +105,12 @@ High
 
 Low
 
-16°F
+18°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-12 mph SW
+14 mph SW
 
 Tuesday 22nd
 High
@@ -119,12 +119,12 @@ High
 
 Low
 
-7°F
+9°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-4 mph W
+6 mph W
 
 Wednesday 23rd
 High
@@ -133,17 +133,17 @@ High
 
 Low
 
-1°F
+7°F
 
 Sunny
 Wind
 
-4 mph E
+0 mph
 
 Thursday 24th
 High
 
-14°F
+18°F
 
 Low
 
@@ -152,7 +152,7 @@ Low
 Sunny
 Wind
 
-4 mph SE
+4 mph E
 
 Friday 25th
 High
@@ -161,12 +161,12 @@ High
 
 Low
 
-12°F
+18°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-4 mph SE
+1 mph E
 
 Lifts
 
