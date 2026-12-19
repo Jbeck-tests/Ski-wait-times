@@ -45,7 +45,7 @@ Last 48 Hour: 0"
 Base Forecast
 SUN, DEC 20
 
-H: 39°F / L: 30°F
+H: 40°F / L: 30°F
 
 Wind: 18mph
 
@@ -53,9 +53,9 @@ Skies: Windy. Windy
 
 MON, DEC 21
 
-H: 30°F / L: 6°F
+H: 29°F / L: 6°F
 
-Wind: 16mph
+Wind: 17mph
 
 Skies: Snow and Wind. Mostly Clear
 

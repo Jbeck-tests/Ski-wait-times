@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 1 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,15 +13,15 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-35
+34
 °F
 °C
 
-PARTLY CLOUDY
+CLEAR
 
 H: 38°F / L: 33°F
 
-Wind Chill: 35°F
+Wind Chill: 34°F
 
 Wind: 0mph N
 
@@ -50,7 +50,7 @@ Skies: Windy. Windy
 
 MON, DEC 21
 
-H: 30°F / L: 5°F
+H: 29°F / L: 5°F
 
 Wind: 11mph
 
@@ -64,7 +64,7 @@ Wind: 8mph
 
 Skies: Snow. Snow
 
-55 / 82
+56 / 82
 OPEN TRAILS
 7 / 9
 OPEN LIFTS
@@ -162,7 +162,7 @@ HONEYCOMB RETURN
 CLOSED
 
 TRAILS
-55/82 OPEN
+56/82 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -449,7 +449,7 @@ OPEN
 
 SOLBRIGHT
 
-CLOSED
+OPEN
 
 SOUTH STAR
 

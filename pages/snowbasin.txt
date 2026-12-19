@@ -61,7 +61,7 @@ Mid Mountain
 37°F
 
 Partly Cloudy
-Wind 0 mph
+Wind 4 mph SW
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -378,6 +378,7 @@ Becks
 Trail Open
 Boardwalk
 Trail Open
+Groomed
 Bullwinkle
 Trail Open
 Groomed
@@ -390,6 +391,7 @@ Trail Open
 Groomed
 Dan's Run
 Trail Open
+Groomed
 Dog Leg
 Trail Open
 Groomed
@@ -444,6 +446,7 @@ Trail Open
 Groomed
 Showboat
 Trail Open
+Groomed
 Slo Road
 Trail Open
 Groomed
@@ -451,6 +454,7 @@ Snow Shoe
 Trail Open
 Strawberry Traverse
 Trail Open
+Groomed
 Sunny Side
 Trail Open
 Sunshine
@@ -486,6 +490,7 @@ Wildcat Traverse
 Trail Closed
 Willow
 Trail Closed
+Groomed
 Women's GS
 Trail Closed
 Porcupine
@@ -499,6 +504,7 @@ Trail Open
 Groomed
 Porky Face
 Trail Open
+Groomed
 Powderhound Bowl
 Trail Open
 Rainer's Run
@@ -527,12 +533,15 @@ Last Chance
 Trail Open
 Lower Bear Springs
 Trail Open
+Groomed
 Lower Main Street
 Trail Open
+Groomed
 Mid Elk Ridge
 Trail Open
 Mid Main Street
 Trail Open
+Groomed
 Moonshine Bowl
 Trail Open
 Smokey's
@@ -549,12 +558,15 @@ The Walrus
 Trail Open
 Trappers Trail
 Trail Open
+Groomed
 Twist & Shout
 Trail Open
 Upper Bear Springs
 Trail Open
+Groomed
 Upper Elk Ridge
 Trail Open
+Groomed
 Upper Main Street
 Trail Open
 WFO
