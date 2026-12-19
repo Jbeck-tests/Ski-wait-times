@@ -52,7 +52,7 @@ Season
 Conditions
 Base
 
-34°F
+36°F
 
 Partly Cloudy
 Wind 9 mph SW
@@ -61,7 +61,7 @@ Mid Mountain
 36°F
 
 Partly Cloudy
-Wind 0 mph SE
+Wind 0 mph
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -265,7 +265,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-99 / 115 Trails Open
+100 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -336,6 +336,8 @@ Janis'
 Trail Open
 John Paul Face
 Trail Open
+Mt. Ogden Bowl
+Trail Open
 Mt. Ogden Bowl Road
 Trail Open
 No Name
@@ -359,8 +361,6 @@ Trail Open
 Wildflower Start
 Trail Open
 Lower Pyramid
-Trail Closed
-Mt. Ogden Bowl
 Trail Closed
 Needles
 Toggle accordion

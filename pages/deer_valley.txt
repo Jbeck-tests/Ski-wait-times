@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 6 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -24,7 +24,7 @@ CLEAR
 
 H: 37°F / L: 33°F
 
-Wind Chill: 38°F
+Wind Chill: 41°F
 
 Wind: 1mph South-southeast
 
@@ -1346,7 +1346,7 @@ OPEN
 
 SKI RACING
 
-OPEN
+SCHEDULED
 
 11:00 AM—3:00 PM
 
@@ -1389,7 +1389,7 @@ OPEN
 
 CUSHING'S CABIN
 
-OPEN
+SCHEDULED
 
 9:00 AM—3:00 PM
 
