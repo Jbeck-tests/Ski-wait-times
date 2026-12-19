@@ -1,7 +1,7 @@
 group	All Lifts
 group	Gad Valley
 run	Alice Avenue	closed	green	
-run	Bananas	open	blue	
+run	Bananas	open	blue	1
 run	Barry Barry Steep	open	black-2	
 run	Bass Benches	open	black	
 run	Bass Highway	open	green	1
@@ -19,8 +19,8 @@ run	Come From Behind Gully	open	black
 run	Creek Road	open	green	1
 run	Defiance Ledge	closed	black-2	
 run	Easy Street	closed	green	
-run	Elbow Proper	open	blue	
-run	Election	open	blue	
+run	Elbow Proper	open	blue	1
+run	Election	open	blue	1
 run	Exit Gully	closed	black-2	
 run	Fields Cutoff	open	blue	1
 run	Figure 8 Bowl	closed	black-2	
@@ -91,8 +91,8 @@ group	Mineral Basin
 run	49er Gully	open	black	
 run	Alimony Chutes	open	black-2	
 run	Altar Bowl	open	black-2	
-run	Bassanova	open	blue	
-run	Bird's Nest	open	blue	
+run	Bassanova	open	blue	1
+run	Bird's Nest	open	blue	1
 run	Blue By You	open	black	
 run	Bookends Bowl	open	black-2	
 run	Bookends Traverse	open	black	
@@ -104,7 +104,7 @@ run	Double Down	open	black
 run	Fossil Chutes	open	black-2	
 run	Gheen Gully	open	black-2	
 run	High Stakes	open	black	
-run	Junior's Powder Paradise	open	blue	
+run	Junior's Powder Paradise	open	blue	1
 run	Limber Pines	open	black-2	
 run	Lone Star	open	black	
 run	Lower White Diamonds	open	blue	
@@ -113,7 +113,7 @@ run	Lupine Loop	open	blue	1
 run	Nash Flora Lode	open	black	
 run	Niagra	open	black-2	
 run	Not Quite Corn	open	black	
-run	Path to Paradise	open	blue	
+run	Path to Paradise	open	blue	1
 run	Richie's Run	open	black-2	
 run	Silver Dipper	open	black	
 run	Ski Patrol Gully	closed	black	
@@ -128,10 +128,10 @@ run	Blackjack Traverse	open	black
 run	Center of Gravity	open	black-2	
 run	Chickadee	open	green	1
 run	Chickadee Chutes	open	green	1
-run	Chip's Access	open	blue	
+run	Chip's Access	open	blue	1
 run	Chip's Bypass	open	blue	1
-run	Chip's Face	open	black	
-run	Chip's Run/Phone 3 Road	open	blue	
+run	Chip's Face	open	black	1
+run	Chip's Run/Phone 3 Road	open	blue	1
 run	Cirque Traverse	open	black	
 run	Cliff Access	open	blue	
 run	Condo Bypass	open	blue	
@@ -143,11 +143,11 @@ run	Gun Towers	open	black-2
 run	High Baldy Traverse	open	black-2	
 run	Hot Foot Gully	open	black	
 run	Hot Lips Gully	open	black	
-run	Hubba Bubba	open	blue	
+run	Hubba Bubba	open	blue	1
 run	Jack Dog	open	black	
 run	Keyhole Chute	open	black-2	
 run	Lightning Tree Gully	open	black	
-run	Lower Chip's	open	blue	
+run	Lower Chip's	open	blue	1
 run	Lower Cirque	open	black	
 run	Lower Mach Schnell	open	black	
 run	Lower Primrose Path	open	black	
