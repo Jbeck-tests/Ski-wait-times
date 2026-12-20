@@ -24,7 +24,7 @@ CLEAR
 
 H: 40°F / L: 30°F
 
-Wind Chill: 32°F
+Wind Chill: 33°F
 
 Wind: 1mph South-southeast
 

@@ -257,7 +257,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-96 / 115 Trails Open
+95 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -266,6 +266,8 @@ Trail Name
 Status
 Trail Name
 Status
+Easter Bowl Gate
+Trail Open
 Flank Gate
 Trail Open
 Lower Demoisy Gate
@@ -280,8 +282,6 @@ The Burn Gate
 Trail Open
 Tram Gate
 Trail Open
-Easter Bowl Gate
-Trail Closed
 Lone Tree Gate
 Trail Closed
 Lower Sister's Gate
@@ -505,7 +505,6 @@ Trail Open
 Groomed
 Porky Face
 Trail Open
-Groomed
 Powderhound Bowl
 Trail Open
 Rainer's Run
@@ -520,8 +519,6 @@ Trail Name
 Status
 Trail Name
 Status
-Carnahan's
-Trail Open
 Gordon's
 Trail Open
 Gordon's Gully
@@ -574,6 +571,8 @@ White Lightning
 Trail Open
 White Room
 Trail Open
+Carnahan's
+Trail Closed
 Coyote Bowl
 Trail Closed
 Hohmann's

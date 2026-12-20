@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Refresh webpage for latest information
+Updated 45 seconds ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,7 +13,7 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-35
+36
 °F
 °C
 
@@ -21,7 +21,7 @@ MOSTLY CLOUDY
 
 H: 40°F / L: 30°F
 
-Wind Chill: 35°F
+Wind Chill: 36°F
 
 Wind: 0mph N
 
@@ -42,9 +42,9 @@ Last 48 Hour: 0"
 Mid-Mountain Forecast
 MON, DEC 21
 
-H: 27°F / L: 5°F
+H: 28°F / L: 5°F
 
-Wind: 10mph
+Wind: 11mph
 
 Skies: Snow and Wind. Partly Cloudy
 
@@ -100,19 +100,19 @@ LINK
 
 8:00 AM—4:00 PM
 
-SCHEDULED
+OPEN
 
 MOONBEAM EXPRESS
 
 8:00 AM—4:00 PM
 
-SCHEDULED
+OPEN
 
 MAGIC CARPET
 
 8:00 AM—4:00 PM
 
-SCHEDULED
+OPEN
 
 SOLI PARKS TOW
 
@@ -140,7 +140,7 @@ APEX EXPRESS
 
 8:00 AM—4:00 PM
 
-SCHEDULED
+OPEN
 
 SUNRISE
 
