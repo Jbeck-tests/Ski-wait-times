@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -44,7 +44,7 @@ MON, DEC 21
 
 H: 27°F / L: 5°F
 
-Wind: 11mph
+Wind: 10mph
 
 Skies: Snow and Wind. Mostly Cloudy
 
@@ -62,7 +62,7 @@ H: 5°F / L: 1°F
 
 Wind: 8mph
 
-Skies: Mostly Cloudy. Clear
+Skies: Mostly Cloudy. Mostly Clear
 
 56 / 82
 OPEN TRAILS

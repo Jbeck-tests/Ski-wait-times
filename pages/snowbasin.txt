@@ -53,7 +53,7 @@ Season
 Conditions
 Base
 
-34°F
+36°F
 
 Mostly Cloudy
 Wind 12 mph SW
@@ -62,7 +62,7 @@ Mid Mountain
 42°F
 
 Mostly Cloudy
-Wind 7 mph E
+Wind 0 mph NW
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
