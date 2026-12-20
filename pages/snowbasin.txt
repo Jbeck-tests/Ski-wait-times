@@ -171,7 +171,7 @@ Wind
 
 Lifts
 
-13 / 13 Lifts Open
+12 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -181,7 +181,7 @@ Allen Peak Tram
  
 Tram
 	
-Lift Open
+Lift Closed
 	9:00 AM – 3:30 PM
 Needles Gondola	
  

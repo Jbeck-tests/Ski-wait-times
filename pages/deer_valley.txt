@@ -24,7 +24,7 @@ CLEAR
 
 H: 40°F / L: 30°F
 
-Wind Chill: 35°F
+Wind Chill: 34°F
 
 Wind: 1mph South-southeast
 
@@ -1525,7 +1525,7 @@ OPEN
 
 SIGNATURES ON MAIN STREET
 
-SCHEDULED
+OPEN
 
 10:00 AM—8:00 PM
 
