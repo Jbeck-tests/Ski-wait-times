@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-40°F
+41°F
 0
 Search Site
 Book Now
@@ -56,13 +56,13 @@ Base
 32°F
 
 Mostly Cloudy
-Wind 11 mph W
+Wind 12 mph SW
 Mid Mountain
 
-40°F
+41°F
 
 Mostly Cloudy
-Wind 7 mph E
+Wind 5 mph E
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -83,7 +83,7 @@ Low
 Mostly Cloudy
 Wind
 
-11 mph W
+12 mph SW
 
 Monday 21st
 High
@@ -257,7 +257,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-98 / 115 Trails Open
+96 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -522,8 +522,6 @@ Trail Name
 Status
 Carnahan's
 Trail Open
-Coyote Bowl
-Trail Open
 Gordon's
 Trail Open
 Gordon's Gully
@@ -576,8 +574,8 @@ White Lightning
 Trail Open
 White Room
 Trail Open
-Wolverine
-Trail Open
+Coyote Bowl
+Trail Closed
 Hohmann's
 Trail Closed
 Lone Tree
@@ -589,6 +587,8 @@ Trail Closed
 Needles Cirque
 Trail Closed
 Sister's Bowl
+Trail Closed
+Wolverine
 Trail Closed
 Terrain Parks
 Toggle accordion
