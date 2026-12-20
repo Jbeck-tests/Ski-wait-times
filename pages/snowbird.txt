@@ -119,7 +119,7 @@ For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird'
 https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
-129
+132
 /150
 Open Trails
 
@@ -191,7 +191,7 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
 Open Trails
-129
+132
 /150
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's trails, go to
@@ -251,7 +251,7 @@ Peruvian Tunnel
 Wilbere	
 	Quad	9 am - 4:30 pm	
 Gad Valley
-Trail 58 of 87
+Trail 62 of 87
 Mineral Basin
 Trail 30 of 33
 Peruvian Gulch

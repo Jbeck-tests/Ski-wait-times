@@ -25,7 +25,7 @@ run	Exit Gully	closed	black-2
 run	Fields Cutoff	open	blue	1
 run	Figure 8 Bowl	closed	black-2	
 run	Fluffy Bunny	open	black	1
-run	Gad 2 Return	closed	black	
+run	Gad 2 Return	open	black	
 run	Gad Chutes	open	black-2	
 run	Gad Gully	open	black	
 run	Gadzooks	open	black	
@@ -41,7 +41,7 @@ run	Lazy Susan	closed	blue
 run	Low Saddle	closed	black	
 run	Lower Bassackwards	open	blue	1
 run	Lower Emma	open	green	1
-run	Lower Tiger Tail	closed	black	
+run	Lower Tiger Tail	open	black	
 run	Lowest Bassackwards	open	blue	1
 run	Madam Annie's	open	blue	1
 run	Mark Malu Fork	open	black	
@@ -50,7 +50,7 @@ run	Middle Emma	open	green	1
 run	Middle Tiger Tail	closed	black	
 run	Miner's Road	open	green	1
 run	Mini Miners' Camp	closed	green	
-run	Mozzarella Bowl	closed	black	
+run	Mozzarella Bowl	open	black	
 run	Mushroom Land	closed	black-2	
 run	Old Hollywood	open	black-2	
 run	Old Ladies	open	black	
@@ -67,7 +67,7 @@ run	Roger's Run	open	blue	1
 run	S.T.H.	open	black	
 run	Shireen	open	black	
 run	Sneaky Pete	open	black	
-run	Ted's Bowl	closed	black	
+run	Ted's Bowl	open	black	
 run	Temptation Chutes	closed	black-2	
 run	The Fin	closed	black-2	
 run	Thunder Alley	closed	black	
