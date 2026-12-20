@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -19,7 +19,7 @@ MID-MOUNTAIN
 
 MOSTLY CLOUDY
 
-H: 40°F / L: 30°F
+H: 40°F / L: 29°F
 
 Wind Chill: 36°F
 
@@ -44,7 +44,7 @@ MON, DEC 21
 
 H: 27°F / L: 5°F
 
-Wind: 10mph
+Wind: 11mph
 
 Skies: Snow and Wind. Mostly Cloudy
 
@@ -52,7 +52,7 @@ TUE, DEC 22
 
 H: 8°F / L: 2°F
 
-Wind: 7mph
+Wind: 8mph
 
 Skies: Snow. Snow
 
