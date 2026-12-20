@@ -62,7 +62,7 @@ Mid Mountain
 42°F
 
 Cloudy
-Wind 5 mph SE
+Wind 13 mph SE
 Lens Recommendation
 
 AMP Ice Chrome (React)
@@ -285,8 +285,6 @@ Middle Bowl Cirque Gate
 Trail Open
 Mt Ogden Road Gate
 Trail Open
-No Name Peak Gate
-Trail Open
 Easter Bowl Gate
 Trail Closed
 Lower Mt Ogden Bowl Gate
@@ -294,6 +292,8 @@ Trail Closed
 Lower Sister's Gate
 Trail Closed
 Needles Ridge Gate
+Trail Closed
+No Name Peak Gate
 Trail Closed
 Silicone Gate
 Trail Closed
