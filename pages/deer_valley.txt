@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 4 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -24,7 +24,7 @@ CLEAR
 
 H: 40°F / L: 29°F
 
-Wind Chill: 36°F
+Wind Chill: 39°F
 
 Wind: 1mph South-southeast
 
@@ -67,7 +67,7 @@ Wind: 12mph
 
 Skies: Mostly Cloudy. Clear
 
-73 / 209
+74 / 209
 OPEN TRAILS
 39 / 209
 GROOMED RUNS
@@ -323,7 +323,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-73/209 OPEN
+74/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -676,7 +676,7 @@ FLAGSTAFF MOUNTAIN
 
 BANDANA
 
-CLOSED
+OPEN
 
 BANNER
 
@@ -700,7 +700,7 @@ CLOSED
 
 FOUR PLY
 
-CLOSED
+OPEN
 
 GEMINI
 
@@ -1573,7 +1573,7 @@ EMPIRE CANYON
 
 SILVER STRIKE TICKET OFFICE
 
-OPEN
+SCHEDULED
 
 8:30 AM—12:30 PM
 
