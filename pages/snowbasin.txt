@@ -55,17 +55,17 @@ Base
 
 36°F
 
-Mostly Cloudy
+Cloudy
 Wind 12 mph SW
 Mid Mountain
 
 42°F
 
-Mostly Cloudy
+Cloudy
 Wind 7 mph E
 Lens Recommendation
 
-AMP LS Bronze Chrome (Shield)
+AMP Ice Chrome (React)
 
 Forecast 
 Previous Day
@@ -80,7 +80,7 @@ Low
 
 30°F
 
-Mostly Cloudy
+Cloudy
 Wind
 
 12 mph SW
@@ -97,7 +97,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-11 mph W
+12 mph W
 
 Tuesday 22nd
 High
@@ -106,7 +106,7 @@ High
 
 Low
 
-10°F
+12°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
@@ -120,12 +120,12 @@ High
 
 Low
 
-7°F
+9°F
 
 Sunny
 Wind
 
-2 mph E
+1 mph SE
 
 Thursday 24th
 High
@@ -134,7 +134,7 @@ High
 
 Low
 
-7°F
+5°F
 
 Sunny
 Wind
@@ -153,21 +153,21 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-1 mph SE
+1 mph S
 
 Saturday 26th
 High
 
-27°F
+28°F
 
 Low
 
-21°F
+19°F
 
 Mostly Cloudy
 Wind
 
-1 mph E
+2 mph E
 
 Lifts
 
