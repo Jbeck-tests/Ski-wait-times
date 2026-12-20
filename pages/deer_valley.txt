@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -53,9 +53,9 @@ Skies: Snow and Wind. Mostly Cloudy
 
 TUE, DEC 22
 
-H: 8°F / L: 2°F
+H: 8°F / L: 1°F
 
-Wind: 11mph
+Wind: 12mph
 
 Skies: Snow. Cloudy
 
@@ -65,7 +65,7 @@ H: 5°F / L: 3°F
 
 Wind: 12mph
 
-Skies: Mostly Cloudy. Clear
+Skies: Partly Cloudy. Clear
 
 74 / 209
 OPEN TRAILS
@@ -1349,7 +1349,7 @@ OPEN
 
 SKI RACING
 
-OPEN
+SCHEDULED
 
 11:00 AM—3:00 PM
 
@@ -1392,7 +1392,7 @@ OPEN
 
 CUSHING'S CABIN
 
-OPEN
+SCHEDULED
 
 9:00 AM—3:00 PM
 
