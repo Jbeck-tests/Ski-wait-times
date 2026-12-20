@@ -220,7 +220,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-9 of 14
+7 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
