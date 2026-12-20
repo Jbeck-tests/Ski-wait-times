@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 6 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,15 +13,15 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-33
+36
 °F
 °C
 
-CLEAR
+MOSTLY CLOUDY
 
-H: 38°F / L: 33°F
+H: 40°F / L: 30°F
 
-Wind Chill: 33°F
+Wind Chill: 36°F
 
 Wind: 0mph N
 
@@ -40,19 +40,11 @@ Last 24 Hour: 0"
 Last 48 Hour: 0"
 
 Mid-Mountain Forecast
-SUN, DEC 20
-
-H: 40°F / L: 30°F
-
-Wind: 16mph
-
-Skies: Windy. Windy
-
 MON, DEC 21
 
-H: 28°F / L: 5°F
+H: 27°F / L: 5°F
 
-Wind: 11mph
+Wind: 10mph
 
 Skies: Snow and Wind. Partly Cloudy
 
@@ -60,9 +52,17 @@ TUE, DEC 22
 
 H: 8°F / L: 1°F
 
-Wind: 8mph
+Wind: 7mph
 
 Skies: Snow. Snow
+
+WED, DEC 23
+
+H: 5°F / L: 2°F
+
+Wind: 8mph
+
+Skies: Mostly Cloudy. Clear
 
 56 / 82
 OPEN TRAILS
@@ -71,8 +71,9 @@ OPEN LIFTS
 11 / 82
 GROOMED RUNS
 DAILY MESSAGE
-December 19, 2026 at 5:40 a.m. — Welcome to the weekend! The Earliest Lifts in Utah are back in action with Link, Moonbeam Express, and Apex Express loading at 8:00 a.m. daily. Arrive early to carve the morning corduroy and watch the sun light up the mountain. Summit Express opened for the season on Thursday, offering spectacular views and stellar skiing and riding. Headwall Forest still has loose fluff and Corner Chute welcomes your jump turns. Dynamite makes for a great top-to-bottom cruiser. To access Summit Express without skiing hardpack from the top of Apex, catch a ride on Sunrise. Conditions across the mountain are variable but fun. Thin coverage exists in some ungroomed areas. A friendly reminder that paid parking reservations are now in effect Friday through Sunday, as well as designated holidays, before 11:00 a.m. Outside of those times, parking is free with no reservations required. Complete info can be found on our parking page.
-read more
+
+December 20, 2026 at 5:40 a.m. — Clouds move in today as Mother Nature prepares the next snow party. Enjoy the warm before the storm with temperatures reaching 40 degrees and soft snow underfoot. Winds are likely to pick up on ridgelines this afternoon. Snow should start falling around sunrise tomorrow with 8-12 inches expected during daylight hours. Summit Express has been skiing like a dream since its debut on Thursday. Dynamite offers a fun mix of chalky bumps up top and smooth cruising after the initial pitch. Or take a scenic ride on Solbright which just opened. You’ll find great views and a few powder stashes as well. The Earliest Lifts in Utah are back! Link, Moonbeam Express, and Apex Express now load at 8:00 a.m. daily. 12 Days of Holiday Cheer begins today with the Village Tree Lighting at 5:00 p.m.. We’ve got fun holiday events coming your way every day for the rest of the month. Celebrate the season at Solitude!
+
 MORE RESOURCES
 Buy Lift Tickets
 First Time Visitor Guide

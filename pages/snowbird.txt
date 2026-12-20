@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 0"
-33°
+34°
 Menu
 Resort Status Update:
 
@@ -81,27 +81,27 @@ Overnight (4 pm - 9 am)
 
 Base Depth
 
-54"
+52"
 
 Season Total
 
 139"
 
-December 19, 2026 - 05:30 am
+December 20, 2026 - 06:00 am
 
 Resort Update:   
 
-The Aerial Tram, Mineral, Little Cloud, Gadzoom, Gad 2, Mid Gad, Peruvian, Baldy, Wilbere, and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting.   
+The Aerial Tram, Mineral, Little Cloud, Gadzoom, Gad 2, Mid Gad, Peruvian, Baldy, Wilbere, and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting.   
 
 Mountain Report: 
 
-Good morning Birders! Haley here with your Saturday report. Great news: we are now spinning all lifts on the mountain, with the exception of Baby Thunder. The opening of Baldy yesterday was a great success, and we are happy to report that 87% of our terrain is now open. What a time to be alive!  
+Cacaw Birders! Merry Sunday. If you haven't tasted all of our new open terrain, you should. You're missing out if you haven't. The snow has been holding up so well, but I don't think we're greedy to hope for more. In the words of a great poet, "Come snow, come snow, fall fast, fall slow." Our forecast for this week is looking great, and I'm hoping Santa will bring me bottomless pow for Christmas.  
 
-Today's weather will be sunny and mild; next week's forecasted storm will bring a considerable cold front, so enjoy these last few days of warm laps and sunshine. When I put my boots on today, I'll be scoping the slopes for soft wind-drifts and fun bumps.   
+Today will start out sunny, but as tomorrow's storm begins to move in, expect to see clouds forming and temperatures falling. It might be a good day for transition lenses (if you're cool like that). The windbuff machine has turned on this week, smoothing out lots of aspects around the mountain and has made for some incredibly soft and supple skiing. 
 
-Beyond the realm of rope drops and first tracks, other mountain favorites are also opening for the season. Yesterday was Side Door cafe's first day operating this winter, and I must say they are slinging some delicious beverages. Snag a latte or hot chocolate between laps, right off of the Plaza Deck!  
+Did you know you can order ahead online at Gritts? Your breakfast or lunch fuel of choice will be waiting, hot and ready, so you can spend more time on the slopes: Home | General Gritts Online Ordering. I know where I'll be this morning. 
 
-Stay safe out there and give me the Bird.
+GMTB
 
 > View full mountain report
 
@@ -111,7 +111,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-1
+0
 /14
 Open Lifts
 
@@ -129,22 +129,17 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-30°/40°
-Saturday
-
-Mostly Sunny
-
-24°/42°
+22°/42°
 Sunday
 
-Cloudy
+Mostly Cloudy
 
-8°/33°
+5°/32°
 Monday
 
 Snow
 
-2°/14°
+1°/14°
 Tuesday
 
 Light Snow
@@ -154,15 +149,20 @@ Wednesday
 
 Chance Light Snow
 
-14°/22°
+15°/24°
 Thursday
 
 Mostly Sunny
 
-13°/28°
+14°/27°
 Friday
 
-Chance Light Snow
+Light Snow Likely
+
+19°/32°
+Saturday
+
+Partly Sunny
 
 Webcams
 > View all webcams
@@ -183,7 +183,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-1
+0
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -220,7 +220,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-1 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
