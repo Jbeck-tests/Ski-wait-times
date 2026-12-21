@@ -123,7 +123,7 @@ For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird'
 https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
-126
+114
 /150
 Open Trails
 
@@ -195,7 +195,7 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
 Open Trails
-126
+114
 /150
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's trails, go to
@@ -257,7 +257,7 @@ Wilbere
 Gad Valley
 Trail 56 of 87
 Mineral Basin
-Trail 30 of 33
+Trail 18 of 33
 Peruvian Gulch
 Trail 53 of 55
 
