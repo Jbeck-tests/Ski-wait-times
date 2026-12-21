@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 1"
-15°
+16°
 Menu
 Traction Law
 
@@ -133,12 +133,12 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-7°/31°
+5°/31°
 Monday
 
 Snow
 
-1°/15°
+0°/14°
 Tuesday
 
 Light Snow
@@ -229,7 +229,7 @@ Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
 Baby Thunder	
-	Double	9 am - 3:45	
+	Double	9 am - 3:45 pm	
 Baby Thunder Conveyor	
 	Carpet	9 am - 3:30 pm	
 Baldy	
