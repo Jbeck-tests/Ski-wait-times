@@ -169,7 +169,7 @@ Wind
 
 Lifts
 
-12 / 13 Lifts Open
+13 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -179,7 +179,7 @@ Allen Peak Tram
  
 Tram
 	
-Lift Delayed
+Lift Open
 	9:00 AM – 3:30 PM
 Needles Gondola	
  
@@ -255,7 +255,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-86 / 115 Trails Open
+87 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -265,6 +265,8 @@ Status
 Trail Name
 Status
 Mt Ogden Road Gate
+Trail Open
+Tram Gate
 Trail Open
 Easter Bowl Gate
 Trail Closed
@@ -294,8 +296,6 @@ The Burn Gate
 Trail Closed
 The Wallow
 Trail Closed
-Tram Gate
-Trail Closed
 Upper Mt Ogden Bowl Gate
 Trail Closed
 Upper Sister's Gate
@@ -315,6 +315,8 @@ Trail Open
 Grizzly Downhill
 Trail Open
 Grizzly Finish
+Trail Open
+Grizzly Start
 Trail Open
 Hollywood
 Trail Open
@@ -339,8 +341,6 @@ Trail Open
 Wildflower Start
 Trail Open
 Easter Bowl
-Trail Closed
-Grizzly Start
 Trail Closed
 Lower Pyramid
 Trail Closed
