@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 1"
-16°
+17°
 Menu
 Traction Law
 
@@ -136,34 +136,34 @@ Forecast
 5°/31°
 Monday
 
-Snow
+Light Snow
 
 0°/14°
 Tuesday
 
 Light Snow
 
-0°/12°
+0°/11°
 Wednesday
 
-Slight Chance Light Snow then Partly Sunny
+Slight Chance Light Snow then Mostly Sunny
 
-16°/24°
+16°/25°
 Thursday
 
 Mostly Sunny
 
-15°/29°
+14°/28°
 Friday
 
 Chance Light Snow
 
-21°/32°
+19°/32°
 Saturday
 
-Mostly Sunny
+Mostly Sunny then Slight Chance Light Snow
 
-15°/32°
+13°/31°
 Sunday
 
 Chance Light Snow
