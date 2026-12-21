@@ -24,11 +24,11 @@ Open
 Trail & Grooming Status
 SUPREME
 
-Closes daily
-@ 03:30 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 SUGARLOAF
 
@@ -152,7 +152,7 @@ SUGARLOAF PASS
 via Sugarloaf
 
 
-Open
+Closed
 	
 KEYHOLE
 via Wildcat
