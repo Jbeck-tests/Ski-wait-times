@@ -1,6 +1,6 @@
 group	All Lifts
 group	Gad Valley
-run	Alice Avenue	closed	green	
+run	Alice Avenue	open	green	
 run	Bananas	open	blue	1
 run	Barry Barry Steep	open	black-2	
 run	Bass Benches	open	black	
@@ -9,7 +9,7 @@ run	Bicarbonate Gully	open	blue
 run	Binx's Bumper	open	black-2	
 run	Black Forest	open	black	
 run	Blue Angel	open	black	
-run	Bluebell	closed	blue	
+run	Bluebell	open	blue	
 run	Bonar's Pass	open	black	
 run	Boundary Bowl	closed	black-2	
 run	Bryce's Run	open	blue	1
@@ -18,7 +18,7 @@ run	Cat Crew Cutoff	open	blue
 run	Come From Behind Gully	open	black	
 run	Creek Road	open	green	1
 run	Defiance Ledge	closed	black-2	
-run	Easy Street	closed	green	
+run	Easy Street	open	green	
 run	Elbow Proper	open	blue	1
 run	Election	open	blue	1
 run	Exit Gully	closed	black-2	
@@ -49,7 +49,7 @@ run	Middle Bassackwards	open	blue	1
 run	Middle Emma	open	green	1
 run	Middle Tiger Tail	closed	black	
 run	Miner's Road	open	green	1
-run	Mini Miners' Camp	closed	green	
+run	Mini Miners' Camp	open	green	
 run	Mozzarella Bowl	open	black	
 run	Mushroom Land	closed	black-2	
 run	Old Hollywood	open	black-2	
@@ -80,7 +80,7 @@ run	Upper Big Emma	open	blue	1
 run	Upper Tiger Tail	closed	black	
 run	W. 2nd Long	open	green	1
 run	W. 2nd S. On-Ramp	open	blue	1
-run	W. 2nd Short	closed	green	
+run	W. 2nd Short	open	green	
 run	West 2nd South	open	green	1
 run	White Rabbit	closed	black-2	
 run	Wilbere Bowl	open	black-2	
