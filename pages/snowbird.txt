@@ -1,5 +1,5 @@
 Skip To Footer Navigation
-1"
+7"
 14°
 Menu
 Traction Law
@@ -77,7 +77,7 @@ Overnight (4 pm - 9 am)
 
 24 Hour
 
-1"
+7"
 
 Base Depth
 
@@ -85,9 +85,9 @@ Base Depth
 
 Season Total
 
-140"
+146"
 
-December 21, 2026 - 09:00 am
+December 21, 2026 - 03:00 pm
 
 The UDOT Traction Law is currently in effect for SR-210; all vehicles entering the canyon must have either 4WD/AWD or chains.   
 
@@ -115,7 +115,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-10
+7
 /14
 Open Lifts
 
@@ -187,7 +187,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-10
+7
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -224,7 +224,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-10 of 14
+7 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
