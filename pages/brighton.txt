@@ -301,7 +301,7 @@ Lower Majestic
 Bone Zone
 
 ROAD CONDITIONS
-No road condition data available at this time.
+We've had an issue loading our road conditions data feed. Please check back later.
 Quick Links
 Travel Information & Cams
 Ride the Ski Bus
