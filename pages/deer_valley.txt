@@ -24,7 +24,7 @@ CLEAR
 
 H: 28°F / L: 6°F
 
-Wind Chill: 20°F
+Wind Chill: 21°F
 
 Wind: 1mph South-southeast
 
@@ -49,13 +49,13 @@ H: 7°F / L: 0°F
 
 Wind: 13mph
 
-Skies: Snow. Cloudy
+Skies: Snow and Wind. Mostly Cloudy
 
 WED, DEC 23
 
 H: 5°F / L: 5°F
 
-Wind: 12mph
+Wind: 13mph
 
 Skies: Mostly Sunny. Clear
 
@@ -1530,13 +1530,13 @@ RESOURCES
 
 GRAND HYATT DEER VALLEY SALES LOCATION
 
-OPEN
+SCHEDULED
 
 8:00 AM—1:30 PM
 
 MONTAGE DEER VALLEY SALES LOCATION
 
-OPEN
+SCHEDULED
 
 8:00 AM—1:30 PM
 
@@ -1554,7 +1554,7 @@ OPEN
 
 ST. REGIS DEER VALLEY SALES LOCATION
 
-OPEN
+SCHEDULED
 
 8:00 AM—1:30 PM
 
