@@ -60,7 +60,7 @@ Mid Mountain
 19°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 5 mph SE
+Wind 2 mph NE
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -270,6 +270,8 @@ Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
 Trail Open
+The Burn Gate
+Trail Open
 Tram Gate
 Trail Open
 Easter Bowl Gate
@@ -291,8 +293,6 @@ Trail Closed
 Sister's Ridge Gate
 Trail Closed
 Surprise Gate
-Trail Closed
-The Burn Gate
 Trail Closed
 The Wallow
 Trail Closed
