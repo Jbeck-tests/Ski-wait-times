@@ -22,7 +22,7 @@ SUMMIT
 
 CLEAR
 
-H: 28°F / L: 5°F
+H: 28°F / L: 6°F
 
 Wind Chill: 18°F
 
@@ -47,29 +47,29 @@ TUE, DEC 22
 
 H: 7°F / L: 0°F
 
-Wind: 12mph
+Wind: 13mph
 
-Skies: Snow. Cloudy
+Skies: Snow. Mostly Cloudy
 
 WED, DEC 23
 
-H: 5°F / L: 4°F
+H: 5°F / L: 5°F
 
 Wind: 12mph
 
-Skies: Partly Cloudy. Mostly Clear
+Skies: Mostly Sunny. Clear
 
 THU, DEC 24
 
-H: 23°F / L: 22°F
+H: 24°F / L: 22°F
 
 Wind: 10mph
 
-Skies: Mostly Sunny. Cloudy
+Skies: Mostly Sunny. Mostly Cloudy
 
-89 / 209
+91 / 209
 OPEN TRAILS
-39 / 209
+41 / 209
 GROOMED RUNS
 20 / 32
 OPEN LIFTS
@@ -320,7 +320,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-89/209 OPEN
+91/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -1163,11 +1163,11 @@ CLOSED
 
 TUG OF WAR (LOWER)
 
-CLOSED
+OPEN
 
 TUG OF WAR (UPPER)
 
-CLOSED
+OPEN
 
 U BET
 
