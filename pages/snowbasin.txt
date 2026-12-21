@@ -264,7 +264,11 @@ Trail Name
 Status
 Trail Name
 Status
+Lower Demoisy Gate
+Trail Open
 Mt Ogden Road Gate
+Trail Open
+No Name Peak Gate
 Trail Open
 Tram Gate
 Trail Open
@@ -274,8 +278,6 @@ Flank Gate
 Trail Closed
 Lone Tree Gate
 Trail Closed
-Lower Demoisy Gate
-Trail Closed
 Lower Mt Ogden Bowl Gate
 Trail Closed
 Lower Sister's Gate
@@ -283,8 +285,6 @@ Trail Closed
 Middle Bowl Cirque Gate
 Trail Closed
 Needles Ridge Gate
-Trail Closed
-No Name Peak Gate
 Trail Closed
 Silicone Gate
 Trail Closed
