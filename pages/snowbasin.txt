@@ -51,7 +51,7 @@ Season
 Conditions
 Base
 
-30°F
+28°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind 24 mph W
@@ -60,7 +60,7 @@ Mid Mountain
 20°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 2 mph NE
+Wind 5 mph W
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -191,7 +191,7 @@ Strawberry Gondola
  
 Gondola
 	
-Lift Open
+Lift Delayed
 	9:00 AM – 3:30 PM
 DeMoisy Express	
  
