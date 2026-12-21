@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 4 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -22,13 +22,13 @@ SUMMIT
 
 CLEAR
 
-H: 40°F / L: 30°F
+H: 28°F / L: 5°F
 
-Wind Chill: 33°F
+Wind Chill: 23°F
 
 Wind: 1mph South-southeast
 
-26
+25
 IN
 CM
 
@@ -43,43 +43,40 @@ Last 24 Hour: 0"
 Last 48 Hour: 0"
 
 Base Forecast
-MON, DEC 21
-
-H: 27°F / L: 6°F
-
-Wind: 15mph
-
-Skies: Snow and Wind. Mostly Cloudy
-
 TUE, DEC 22
 
-H: 8°F / L: 1°F
+H: 7°F / L: 0°F
 
-Wind: 12mph
+Wind: 13mph
 
 Skies: Snow. Cloudy
 
 WED, DEC 23
 
-H: 5°F / L: 3°F
+H: 5°F / L: 4°F
 
 Wind: 12mph
 
-Skies: Partly Cloudy. Clear
+Skies: Partly Cloudy. Mostly Clear
 
-74 / 209
+THU, DEC 24
+
+H: 23°F / L: 22°F
+
+Wind: 10mph
+
+Skies: Mostly Sunny. Cloudy
+
+90 / 209
 OPEN TRAILS
-39 / 209
+41 / 209
 GROOMED RUNS
-15 / 32
+21 / 32
 OPEN LIFTS
 DAILY MESSAGE
 
-A mix of clouds and sun, with a high of 36. Winds will increase this afternoon with guest into the high 30s.
-After an unforgettable day on the slopes, keep the energy going with après-ski! 
-Chute Eleven – Kick back with live slopeside sets from resident DJs, craft cocktails, and a vibrant yurt atmosphere adjacent to Empire Canyon Lodge. 
-The Sticky Wicket – Warm up with elevated pub fare, locally inspired drinks, and an inviting vintage alpine vibe in Silver Lake Lodge. 
-Edgar’s Après - Enjoy live sports on our state-of-the-art screens and live music today during après at Edgar’s in Snow Park Lodge, open 2:30 to 5:30 p.m. 
+Snow today, with stong winds out of the northwest. 
+Don’t let weather slow down your day; be in the know by checking the current lift status on the Mountain Report on our website.
 
 MORE RESOURCES
 Chairlift Wait Times
@@ -102,7 +99,7 @@ BIG DUTCH PEAK
 BALD EAGLE MOUNTAIN
 HAIL PEAK
 LIFTS
-15/32 OPEN
+21/32 OPEN
 SHOW CLOSED
 BALD MOUNTAIN
 
@@ -168,7 +165,7 @@ FLAGSTAFF MOUNTAIN
 
 JUDGE
 
-9:00 AM—4:00 PM
+Closed—Closed
 
 SCHEDULED
 
@@ -194,13 +191,13 @@ RUBY EXPRESS
 
 9:00 AM—3:45 PM
 
-CLOSED
+SCHEDULED
 
 SILVER STRIKE EXPRESS
 
 9:00 AM—3:45 PM
 
-CLOSED
+SCHEDULED
 
 VIKING
 
@@ -226,7 +223,7 @@ PINYON EXPRESS
 
 9:00 AM—3:45 PM
 
-WIND CLOSURE
+SCHEDULED
 
 REVELATOR EXPRESS
 
@@ -260,7 +257,7 @@ EMPIRE EXPRESS
 
 9:00 AM—3:00 PM
 
-WIND CLOSURE
+SCHEDULED
 
 LITTLE BALDY PEAK
 
@@ -268,13 +265,13 @@ JORDANELLE EXPRESS GONDOLA
 
 9:00 AM—4:15 PM
 
-CLOSED
+SCHEDULED
 
 MOUNTAINEER EXPRESS
 
 Closed—Closed
 
-CLOSED
+SCHEDULED
 
 BALD EAGLE MOUNTAIN
 
@@ -323,7 +320,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-74/209 OPEN
+90/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -362,7 +359,7 @@ BALD MOUNTAIN
 
 BIRDSEYE
 
-GROOMER'S CHOICE
+OPEN
 
 BLACK FOREST
 
@@ -430,7 +427,7 @@ OPEN
 
 LITTLE REB
 
-OPEN
+GROOMER'S CHOICE
 
 MAYFLOWER BOWL
 
@@ -680,7 +677,7 @@ OPEN
 
 BANNER
 
-CLOSED
+OPEN
 
 BLUEBELL
 
@@ -724,11 +721,11 @@ OPEN
 
 LILY (LOWER)
 
-CLOSED
+OPEN
 
 LILY (UPPER)
 
-CLOSED
+OPEN
 
 LOST BOULDER
 
@@ -736,7 +733,7 @@ OPEN
 
 LUCKY JACK
 
-CLOSED
+OPEN
 
 LUCKY STAR
 
@@ -768,7 +765,7 @@ OPEN
 
 SILVER BUCK (LOWER)
 
-CLOSED
+OPEN
 
 SILVER BUCK (UPPER)
 
@@ -990,11 +987,11 @@ CLOSED
 
 BUCKEYE
 
-CLOSED
+OPEN
 
 CONVICTION
 
-CLOSED
+OPEN
 
 DALY BOWL
 
@@ -1006,11 +1003,11 @@ CLOSED
 
 DOMINGO
 
-CLOSED
+OPEN
 
 EMPIRE BOWL
 
-CLOSED
+OPEN
 
 LADY MORGAN BOWL
 
@@ -1018,15 +1015,15 @@ CLOSED
 
 NUGGET
 
-CLOSED
+OPEN
 
 ORE CART
 
-CLOSED
+OPEN
 
 ORION
 
-CLOSED
+OPEN
 
 QUINCY KNOLL
 
@@ -1034,15 +1031,15 @@ CLOSED
 
 SOLACE
 
-CLOSED
+OPEN
 
 SUPREME (LOWER)
 
-CLOSED
+OPEN
 
 SUPREME (UPPER)
 
-CLOSED
+OPEN
 
 X-FILES
 
@@ -1064,11 +1061,11 @@ CLOSED
 
 DEER HOLLOW (LOWER)
 
-CLOSED
+OPEN
 
 DEER HOLLOW (UPPER)
 
-CLOSED
+OPEN
 
 DEERTRAIL
 
@@ -1184,11 +1181,11 @@ BALD EAGLE MOUNTAIN
 
 BIG STICK (LOWER)
 
-GROOMER'S CHOICE
+OPEN
 
 BIG STICK (UPPER)
 
-GROOMER'S CHOICE
+OPEN
 
 CHAMPION
 
@@ -1357,13 +1354,13 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
 CHILDREN'S CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1386,9 +1383,9 @@ EMPIRE CANYON
 
 CHUTE ELEVEN
 
-OPEN
+SCHEDULED
 
-11:00 AM—6:00 PM
+Closed—Closed
 
 CUSHING'S CABIN
 
@@ -1406,7 +1403,7 @@ FIRESIDE DINING
 
 SCHEDULED
 
-5:30 PM—10:00 PM
+Closed—Closed
 
 SILVER LAKE
 
@@ -1436,7 +1433,7 @@ SCHEDULED
 
 THE STICKY WICKET
 
-OPEN
+SCHEDULED
 
 11:30 AM—6:00 PM
 
@@ -1444,7 +1441,7 @@ SNOW PARK
 
 CARPENTER CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1452,7 +1449,7 @@ CAST AND CUT
 
 SCHEDULED
 
-5:30 PM—9:00 PM
+Closed—Closed
 
 DEER VALLEY CAFÉ
 
@@ -1462,7 +1459,7 @@ SCHEDULED
 
 EDGAR'S APRÈS
 
-OPEN
+SCHEDULED
 
 11:30 AM—5:30 PM
 
@@ -1483,7 +1480,7 @@ EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1499,7 +1496,7 @@ SILVER LAKE
 
 SIGNATURES AT SILVER LAKE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
@@ -1507,25 +1504,25 @@ SNOW PARK
 
 DEER VALLEY CHALET
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 DEER VALLEY NEXTGEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
 DEER VALLEY STORE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—8:00 PM
 
@@ -1545,7 +1542,7 @@ SCHEDULED
 
 SKIER SERVICES CONTACT CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1565,7 +1562,7 @@ EAST VILLAGE
 
 DEER VALLEY EAST VILLAGE SKIER SERVICES
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1589,7 +1586,7 @@ SNOW PARK
 
 CHAMPION TUNE & REPAIR
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 

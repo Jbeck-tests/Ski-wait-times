@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 6 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,15 +13,15 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-35
+24
 °F
 °C
 
 MOSTLY CLOUDY
 
-H: 40°F / L: 29°F
+H: 27°F / L: 4°F
 
-Wind Chill: 35°F
+Wind Chill: 24°F
 
 Wind: 0mph N
 
@@ -40,29 +40,29 @@ Last 24 Hour: 0"
 Last 48 Hour: 0"
 
 Mid-Mountain Forecast
-MON, DEC 21
-
-H: 27°F / L: 5°F
-
-Wind: 10mph
-
-Skies: Snow and Wind. Mostly Cloudy
-
 TUE, DEC 22
 
-H: 8°F / L: 1°F
+H: 8°F / L: 0°F
 
-Wind: 8mph
+Wind: 9mph
 
-Skies: Snow. Snow
+Skies: Snow. Cloudy
 
 WED, DEC 23
 
-H: 5°F / L: 1°F
+H: 5°F / L: 2°F
 
 Wind: 8mph
 
-Skies: Mostly Cloudy. Clear
+Skies: Partly Cloudy. Mostly Clear
+
+THU, DEC 24
+
+H: 25°F / L: 22°F
+
+Wind: 8mph
+
+Skies: Mostly Sunny. Cloudy
 
 56 / 82
 OPEN TRAILS
@@ -72,7 +72,7 @@ OPEN LIFTS
 GROOMED RUNS
 DAILY MESSAGE
 
-December 20, 2026 at 5:40 a.m. — Clouds move in today as Mother Nature prepares the next snow party. Enjoy the warm before the storm with temperatures reaching 40 degrees and soft snow underfoot. Winds are likely to pick up on ridgelines this afternoon. Snow should start falling around sunrise tomorrow with 8-12 inches expected during daylight hours. Summit Express has been skiing like a dream since its debut on Thursday. Dynamite offers a fun mix of chalky bumps up top and smooth cruising after the initial pitch. Or take a scenic ride on Solbright which just opened. You’ll find great views and a few powder stashes as well. The Earliest Lifts in Utah are back! Link, Moonbeam Express, and Apex Express now load at 8:00 a.m. daily. 12 Days of Holiday Cheer begins today with the Village Tree Lighting at 5:00 p.m.. We’ve got fun holiday events coming your way every day for the rest of the month. Celebrate the season at Solitude!
+December 21, 2026 at 5:20 a.m. — Happy snowy Monday! Kick off the holiday week with major storm riding today. We’re expecting a downright blizzard with 7 to 11 inches of new snow arriving during daylight hours. Like the previous storm, this one will be cold and deliver lots of low density fluff. Powdery conditions should develop quickly as the clouds unload. Zip up your shell and pull up your buff — the skiing and riding should be plenty of fun, especially this afternoon. Holds on some lifts and terrain are possible depending on what the storm does. Traction law is now in effect. Please consider carpooling to reduce the number of cars on the road, or catch the UTA Ski Bus which is free for all Ikon Pass and Solitude season pass holders. The holidays are here and Solitude has fun events coming your way every day for the rest of the month. See our events calendar for details.
 
 MORE RESOURCES
 Buy Lift Tickets

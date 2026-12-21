@@ -46,7 +46,7 @@ Snow 12 Hrs.
 
 Snow 7 Days
 
-23"
+0"
 
 Snow Season Total
 
@@ -54,37 +54,53 @@ Snow Season Total
 
 Base Depth
 
-43"
+41"
 LIFT STATUS
 
-Last updated: Sunday 04:00 PM
+Last updated: Monday 01:00 AM
 
 Lifts Open
-4
+0
 
 of 8
 
 Lifts Closed
 
-4 of 8
+8 of 8
 
 Show legend
 
 Caterpillar
 
+9:00 AM - 4:00 PM
+
 Crest 6
+
+9:00 AM - 9:00 PM
 
 Explorer
 
+9:00 AM - 9:00 PM
+
 Great Western Express
+
+9:00 AM - 4:00 PM
 
 Majestic
 
+9:00 AM - 9:00 PM
+
 Milly Express
+
+9:00 AM - 8:00 PM
 
 Porcupine
 
+9:00 AM - 4:00 PM
+
 Snake Creek
+
+9:00 AM - 8:30 PM
 
 TRAIL STATUS
 
@@ -287,14 +303,14 @@ Bone Zone
 ROAD CONDITIONS
 SR-190 Big Cottonwood Canyon Mouth to Spruces
 
-Last updated: Sunday 01:25 AM
+Last updated: Sunday 11:01 PM
 
 Conditions
 Dry
 Weather
 Fair
 Restriction
-None
+Traction devices required for all vehicles
 Quick Links
 Travel Information & Cams
 Ride the Ski Bus
