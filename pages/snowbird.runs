@@ -3,19 +3,19 @@ group	Gad Valley
 run	Alice Avenue	open	green	
 run	Bananas	open	blue	1
 run	Barry Barry Steep	open	black-2	
-run	Bass Benches	open	black	
+run	Bass Benches	closed	black	
 run	Bass Highway	open	green	1
 run	Bicarbonate Gully	open	blue	
 run	Binx's Bumper	open	black-2	
 run	Black Forest	open	black	
 run	Blue Angel	open	black	
 run	Bluebell	open	blue	
-run	Bonar's Pass	open	black	
+run	Bonar's Pass	closed	black	
 run	Boundary Bowl	closed	black-2	
 run	Bryce's Run	open	blue	1
 run	Carbonate	open	black	
 run	Cat Crew Cutoff	open	blue	
-run	Come From Behind Gully	open	black	
+run	Come From Behind Gully	closed	black	
 run	Creek Road	open	green	1
 run	Defiance Ledge	closed	black-2	
 run	Easy Street	open	green	
@@ -30,13 +30,13 @@ run	Gad Chutes	open	black-2
 run	Gad Gully	open	black	
 run	Gadzooks	open	black	
 run	Get Serious Chutes	closed	black-2	
-run	Goblin Gully	open	black	
+run	Goblin Gully	closed	black	
 run	Harper's Ferry	open	black	
 run	Harper's Ferry East	open	black	
 run	High Saddle	closed	black-2	
-run	Hoop's	open	black	
+run	Hoop's	closed	black	
 run	Jones Avenue	closed	black-2	
-run	Knucklehead Traverse	open	black	
+run	Knucklehead Traverse	closed	black	
 run	Lazy Susan	closed	blue	
 run	Low Saddle	closed	black	
 run	Lower Bassackwards	open	blue	1
@@ -44,7 +44,7 @@ run	Lower Emma	open	green	1
 run	Lower Tiger Tail	open	black	
 run	Lowest Bassackwards	open	blue	1
 run	Madam Annie's	open	blue	1
-run	Mark Malu Fork	open	black	
+run	Mark Malu Fork	closed	black	
 run	Middle Bassackwards	open	blue	1
 run	Middle Emma	open	green	1
 run	Middle Tiger Tail	closed	black	
@@ -53,19 +53,19 @@ run	Mini Miners' Camp	open	green
 run	Mozzarella Bowl	open	black	
 run	Mushroom Land	closed	black-2	
 run	Old Hollywood	open	black-2	
-run	Old Ladies	open	black	
+run	Old Ladies	closed	black	
 run	Old Same Place	open	black	
 run	Organ Grinder	open	black-2	
 run	Pucker Brush	open	black	
-run	Rasta Chutes	open	black-2	
+run	Rasta Chutes	closed	black-2	
 run	Red Lens Line	closed	black	
 run	Regulator Gully	open	blue	
 run	Regulator Johnson	open	black	1
 run	Restaurant Roll	open	black-2	
-run	Road to Provo	open	black	
+run	Road to Provo	closed	black	
 run	Roger's Run	open	blue	1
 run	S.T.H.	open	black	
-run	Shireen	open	black	
+run	Shireen	closed	black	
 run	Sneaky Pete	open	black	
 run	Ted's Bowl	open	black	
 run	Temptation Chutes	closed	black-2	
@@ -75,7 +75,7 @@ run	Thunder Bowl	closed	black-2
 run	Thunder Junction	closed	green	
 run	Tiny Tiger	open	blue	
 run	Tricep	open	black	
-run	Upper Bassackwards	open	blue	
+run	Upper Bassackwards	closed	blue	
 run	Upper Big Emma	open	blue	1
 run	Upper Tiger Tail	closed	black	
 run	W. 2nd Long	open	green	1
