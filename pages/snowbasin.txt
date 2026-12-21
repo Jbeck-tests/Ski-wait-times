@@ -179,7 +179,7 @@ Allen Peak Tram
  
 Tram
 	
-Lift Closed
+Lift Delayed
 	9:00 AM – 3:30 PM
 Needles Gondola	
  
@@ -255,7 +255,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-95 / 115 Trails Open
+92 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -507,9 +507,9 @@ Powderhound Bowl
 Trail Open
 Rainer's Run
 Trail Open
-The Flank
-Trail Open
 Surprise
+Trail Closed
+The Flank
 Trail Closed
 Strawberry
 Toggle accordion
@@ -542,13 +542,9 @@ Smokey's
 Trail Open
 Sow Back
 Trail Open
-Strawberry Fields
-Trail Open
 Sun King
 Trail Open
 The Diamond
-Trail Open
-The Walrus
 Trail Open
 Trappers Trail
 Trail Open
@@ -583,6 +579,10 @@ Trail Closed
 Needles Cirque
 Trail Closed
 Sister's Bowl
+Trail Closed
+Strawberry Fields
+Trail Closed
+The Walrus
 Trail Closed
 Wolverine
 Trail Closed
