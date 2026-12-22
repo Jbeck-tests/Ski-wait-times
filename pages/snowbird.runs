@@ -113,7 +113,7 @@ run	Lupine Loop	open	blue	1
 run	Nash Flora Lode	open	black	
 run	Niagra	open	black-2	
 run	Not Quite Corn	open	black	
-run	Path to Paradise	open	blue	1
+run	Path to Paradise	closed	blue	1
 run	Richie's Run	closed	black-2	
 run	Silver Dipper	open	black	
 run	Ski Patrol Gully	closed	black	
