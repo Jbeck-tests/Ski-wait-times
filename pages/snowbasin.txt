@@ -55,7 +55,7 @@ Season
 Conditions
 Base
 
-12°F
+10°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind 8 mph SW
@@ -64,7 +64,7 @@ Mid Mountain
 12°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 4 mph SE
+Wind 0 mph
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)

@@ -13,44 +13,36 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-8
+4
 °F
 °C
 
-MOSTLY CLOUDY
+SNOW
 
-H: 27°F / L: 4°F
+H: 8°F / L: -1°F
 
-Wind Chill: 8°F
+Wind Chill: 4°F
 
 Wind: 0mph N
 
-36
+38
 IN
 CM
 
 BASE
 
-Conditions: Variable Conditions
+Conditions: Powder
 
-Season Total: 99"
+Season Total: 105"
 
-Last 24 Hour: 0"
+Last 24 Hour: 6"
 
-Last 48 Hour: 0"
+Last 48 Hour: 6"
 
 Mid-Mountain Forecast
-TUE, DEC 22
-
-H: 8°F / L: -2°F
-
-Wind: 9mph
-
-Skies: Snow. Cloudy
-
 WED, DEC 23
 
-H: 5°F / L: 3°F
+H: 5°F / L: 2°F
 
 Wind: 8mph
 
@@ -64,6 +56,28 @@ Wind: 8mph
 
 Skies: Partly Cloudy. Cloudy
 
+FRI, DEC 25
+
+H: 25°F / L: 16°F
+
+Wind: 9mph
+
+Skies: Snow. Snow
+
+--" - --"
+NEW SNOW
+
+Mid-Mountain
+
+6"
+TODAY
+6"
+2-DAY
+6"
+3-DAY
+105"
+SEASON TOTAL
+105"
 56 / 82
 OPEN TRAILS
 7 / 9
@@ -72,7 +86,7 @@ OPEN LIFTS
 GROOMED RUNS
 DAILY MESSAGE
 
-December 21, 2026 at 5:20 a.m. — Happy snowy Monday! Kick off the holiday week with major storm riding today. We’re expecting a downright blizzard with 7 to 11 inches of new snow arriving during daylight hours. Like the previous storm, this one will be cold and deliver lots of low density fluff. Powdery conditions should develop quickly as the clouds unload. Zip up your shell and pull up your buff — the skiing and riding should be plenty of fun, especially this afternoon. Holds and early closures on some lifts and terrain are possible depending on what the storm does. Traction law is now in effect. Please consider carpooling to reduce the number of cars on the road, or catch the UTA Ski Bus which is free for all Ikon Pass and Solitude season pass holders. The holidays are here and Solitude has fun events coming your way every day for the rest of the month. See our events calendar for details.
+December 22, 2026 at 5:45a.m. — The holidays are here and the fun has begun! A new storm arrived Monday, dropping off 6 inches of new snow in the last 24 hours. Another 4 to 8 inches are expected today. It’s going to be an exciting day for skiing and riding powder as lingering clouds continue to refresh trails. Single digit temperatures will keep the snow light and fluffy. Delays on some lifts and terrain are likely this morning as patrol conducts avalanche mitigation work. Be kind this holiday season and do not duck ropes into closed terrain. Entering closed terrain jeopardizes yourself as well as patrol who may be working in the area. 12 Days of Holiday Cheer continues today with a Holiday Treasure Hunt on the lower mountain. Great holiday events are happening every day for the rest of the month — check out our events calendar for details.
 
 MORE RESOURCES
 Buy Lift Tickets
