@@ -64,7 +64,7 @@ Mid Mountain
 11°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 3 mph S
+Wind 4 mph E
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -270,6 +270,8 @@ Trail Name
 Status
 Easter Bowl Gate
 Trail Open
+Lower Demoisy Gate
+Trail Open
 Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
@@ -281,8 +283,6 @@ Trail Open
 Flank Gate
 Trail Closed
 Lone Tree Gate
-Trail Closed
-Lower Demoisy Gate
 Trail Closed
 Lower Mt Ogden Bowl Gate
 Trail Closed
@@ -546,9 +546,13 @@ Smokey's
 Trail Open
 Sow Back
 Trail Open
+Strawberry Fields
+Trail Open
 Sun King
 Trail Open
 The Diamond
+Trail Open
+The Walrus
 Trail Open
 Trappers Trail
 Trail Open
@@ -583,10 +587,6 @@ Trail Closed
 Needles Cirque
 Trail Closed
 Sister's Bowl
-Trail Closed
-Strawberry Fields
-Trail Closed
-The Walrus
 Trail Closed
 Wolverine
 Trail Closed
