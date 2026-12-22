@@ -24,7 +24,7 @@ CLEAR
 
 H: 8°F / L: -1°F
 
-Wind Chill: 12°F
+Wind Chill: 14°F
 
 Wind: 1mph South-southeast
 
@@ -61,11 +61,11 @@ Skies: Partly Cloudy. Mostly Cloudy
 
 FRI, DEC 25
 
-H: 23°F / L: 16°F
+H: 24°F / L: 17°F
 
-Wind: 11mph
+Wind: 12mph
 
-Skies: Mostly Cloudy. Snow
+Skies: Mostly Cloudy. Cloudy
 
 2" - 2"
 NEW SNOW
@@ -1583,7 +1583,7 @@ EMPIRE CANYON
 
 SILVER STRIKE TICKET OFFICE
 
-OPEN
+SCHEDULED
 
 8:30 AM—12:30 PM
 
