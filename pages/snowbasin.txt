@@ -274,6 +274,10 @@ Lower Demoisy Gate
 Trail Open
 Mt Ogden Road Gate
 Trail Open
+No Name Peak Gate
+Trail Open
+The Burn Gate
+Trail Open
 Tram Gate
 Trail Open
 Flank Gate
@@ -288,15 +292,11 @@ Middle Bowl Cirque Gate
 Trail Closed
 Needles Ridge Gate
 Trail Closed
-No Name Peak Gate
-Trail Closed
 Silicone Gate
 Trail Closed
 Sister's Ridge Gate
 Trail Closed
 Surprise Gate
-Trail Closed
-The Burn Gate
 Trail Closed
 The Wallow
 Trail Closed
@@ -605,7 +605,7 @@ Availability
 
 Parking inventory is updated on weekends and holidays during the winter only. During the summer period, parking is abundant and is not expected to reach capacity.
 
-0% Full
+30% Full
 
 Empty
 Filling Up
