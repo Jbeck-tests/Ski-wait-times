@@ -1,5 +1,5 @@
 Skip To Footer Navigation
-7"
+6"
 8°
 Menu
 Traction Law
@@ -77,7 +77,7 @@ Overnight (4 pm - 9 am)
 
 24 Hour
 
-7"
+6"
 
 Base Depth
 
@@ -121,7 +121,7 @@ For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird'
 https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
-118
+120
 /150
 Open Trails
 
@@ -193,7 +193,7 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
 Open Trails
-118
+120
 /150
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's trails, go to
@@ -253,7 +253,7 @@ Peruvian Tunnel
 Wilbere	
 	Quad	9 am - 4:30 pm	
 Gad Valley
-Trail 56 of 87
+Trail 58 of 87
 Mineral Basin
 Trail 22 of 33
 Peruvian Gulch

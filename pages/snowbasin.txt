@@ -7,6 +7,10 @@ Search Site
 Book Now
 Your Account
 Mountain Report
+Webcams
+Trail Maps
+Uphill
+Safety
 2026-27 Season
 Operating Hours: 9am - 4pm
 Christmas Day (12/25): 10am - 4pm
@@ -64,7 +68,7 @@ Mid Mountain
 12°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 1 mph N
+Wind 4 mph W
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -80,7 +84,7 @@ High
 
 Low
 
-9°F
+10°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
@@ -99,7 +103,7 @@ Low
 Sunny
 Wind
 
-11 mph N
+7 mph N
 
 Thursday 24th
 High
@@ -108,7 +112,7 @@ High
 
 Low
 
-7°F
+3°F
 
 Sunny
 Wind
@@ -127,7 +131,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-2 mph E
+2 mph NE
 
 Saturday 26th
 High
@@ -136,12 +140,12 @@ High
 
 Low
 
-19°F
+21°F
 
 Mostly Cloudy
 Wind
 
-4 mph E
+4 mph SE
 
 Sunday 27th
 High
@@ -150,21 +154,21 @@ High
 
 Low
 
-19°F
+18°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-2 mph SE
+1 mph S
 
 Monday 28th
 High
 
-23°F
+21°F
 
 Low
 
-16°F
+12°F
 
 Partly Cloudy
 Wind

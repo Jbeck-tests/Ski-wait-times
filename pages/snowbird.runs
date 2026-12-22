@@ -29,13 +29,13 @@ run	Gad 2 Return	open	black
 run	Gad Chutes	open	black-2	
 run	Gad Gully	open	black	
 run	Gadzooks	open	black	
-run	Get Serious Chutes	closed	black-2	
+run	Get Serious Chutes	open	black-2	
 run	Goblin Gully	closed	black	
 run	Harper's Ferry	open	black	
 run	Harper's Ferry East	open	black	
 run	High Saddle	closed	black-2	
 run	Hoop's	closed	black	
-run	Jones Avenue	closed	black-2	
+run	Jones Avenue	open	black-2	
 run	Knucklehead Traverse	closed	black	
 run	Lazy Susan	closed	blue	
 run	Low Saddle	closed	black	
