@@ -64,7 +64,7 @@ Mid Mountain
 11°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 4 mph S
+Wind 3 mph S
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -259,7 +259,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-87 / 115 Trails Open
+91 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -312,6 +312,8 @@ Trail Name
 Status
 Deane's
 Trail Open
+Easter Bowl
+Trail Open
 Ellison's
 Trail Open
 FTS
@@ -330,11 +332,17 @@ John Paul Face
 Trail Open
 Mt. Ogden Bowl Road
 Trail Open
+No Name
+Trail Open
 Parson's
 Trail Open
 Roy's
 Trail Open
+Shooting Star
+Trail Open
 Snow King
+Trail Open
+The Burn
 Trail Open
 The Jungle
 Trail Open
@@ -344,17 +352,9 @@ Wildflower Finish
 Trail Open
 Wildflower Start
 Trail Open
-Easter Bowl
-Trail Closed
 Lower Pyramid
 Trail Closed
 Mt. Ogden Bowl
-Trail Closed
-No Name
-Trail Closed
-Shooting Star
-Trail Closed
-The Burn
 Trail Closed
 Needles
 Toggle accordion
