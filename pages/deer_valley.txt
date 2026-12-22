@@ -22,13 +22,13 @@ SUMMIT
 
 CLEAR
 
-H: 28°F / L: 6°F
+H: 8°F / L: 0°F
 
-Wind Chill: 17°F
+Wind Chill: 10°F
 
 Wind: 1mph South-southeast
 
-25
+26
 IN
 CM
 
@@ -36,26 +36,18 @@ MID-MOUNTAIN BASE
 
 Conditions: Machine Groomed
 
-Season Total: 59"
+Season Total: 61"
 
-Last 24 Hour: 0"
+Last 24 Hour: 2"
 
-Last 48 Hour: 0"
+Last 48 Hour: 2"
 
 Base Forecast
-TUE, DEC 22
-
-H: 7°F / L: -1°F
-
-Wind: 12mph
-
-Skies: Snow. Mostly Cloudy
-
 WED, DEC 23
 
-H: 6°F / L: 5°F
+H: 5°F / L: 4°F
 
-Wind: 12mph
+Wind: 13mph
 
 Skies: Mostly Sunny. Clear
 
@@ -63,20 +55,41 @@ THU, DEC 24
 
 H: 24°F / L: 22°F
 
-Wind: 10mph
+Wind: 9mph
 
-Skies: Mostly Sunny. Mostly Cloudy
+Skies: Partly Cloudy. Mostly Cloudy
 
-91 / 209
+FRI, DEC 25
+
+H: 23°F / L: 16°F
+
+Wind: 11mph
+
+Skies: Cloudy. Snow Showers
+
+2" - 2"
+NEW SNOW
+
+Mid-Mountain
+
+2"
+TODAY
+2"
+2-DAY
+2"
+3-DAY
+61"
+SEASON TOTAL
+61"
+92 / 209
 OPEN TRAILS
-41 / 209
+44 / 209
 GROOMED RUNS
 21 / 32
 OPEN LIFTS
 DAILY MESSAGE
 
-Snow today, with stong winds out of the northwest. 
-Don’t let weather slow down your day; be in the know by checking the current lift status on the Mountain Report on our website.
+First day skiing at Deer Valley? Get acquainted with the mountain by joining our Mountain Hosts for a complimentary tour. Tours are available for expert skiers at 9:30 a.m. and 1:30 p.m. and for intermediate skiers at 10 a.m. and 1:30 p.m.
 
 MORE RESOURCES
 Chairlift Wait Times
@@ -320,7 +333,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-91/209 OPEN
+92/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -419,7 +432,7 @@ CLOSED
 
 KENO
 
-OPEN
+CLOSED
 
 LEGAL TENDER
 
@@ -427,7 +440,7 @@ OPEN
 
 LITTLE REB
 
-GROOMER'S CHOICE
+OPEN
 
 MAYFLOWER BOWL
 
@@ -459,7 +472,7 @@ CLOSED
 
 NABOB
 
-OPEN
+CLOSED
 
 NARROW GAUGE
 
@@ -795,7 +808,7 @@ PARK PEAK
 
 AGE OF REASON (LOWER)
 
-CLOSED
+OPEN
 
 AGE OF REASON (MID)
 
@@ -1061,11 +1074,11 @@ CLOSED
 
 DEER HOLLOW (LOWER)
 
-OPEN
+GROOMER'S CHOICE
 
 DEER HOLLOW (UPPER)
 
-OPEN
+GROOMER'S CHOICE
 
 DEERTRAIL
 
@@ -1205,7 +1218,7 @@ CLOSED
 
 LAST CHANCE
 
-CLOSED
+OPEN
 
 LITTLE BELL
 
@@ -1253,7 +1266,7 @@ OPEN
 
 SILVER DOLLAR
 
-CLOSED
+OPEN
 
 SILVER LINK
 
@@ -1354,13 +1367,13 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
 CHILDREN'S CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1433,7 +1446,7 @@ SCHEDULED
 
 THE STICKY WICKET
 
-OPEN
+SCHEDULED
 
 11:30 AM—6:00 PM
 
@@ -1441,7 +1454,7 @@ SNOW PARK
 
 CARPENTER CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1459,7 +1472,7 @@ SCHEDULED
 
 EDGAR'S APRÈS
 
-OPEN
+SCHEDULED
 
 11:30 AM—5:30 PM
 
@@ -1480,7 +1493,7 @@ EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1496,7 +1509,7 @@ SILVER LAKE
 
 SIGNATURES AT SILVER LAKE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
@@ -1504,25 +1517,25 @@ SNOW PARK
 
 DEER VALLEY CHALET
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 DEER VALLEY NEXTGEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
 DEER VALLEY STORE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—8:00 PM
 
@@ -1542,7 +1555,7 @@ SCHEDULED
 
 SKIER SERVICES CONTACT CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1562,7 +1575,7 @@ EAST VILLAGE
 
 DEER VALLEY EAST VILLAGE SKIER SERVICES
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1586,7 +1599,7 @@ SNOW PARK
 
 CHAMPION TUNE & REPAIR
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 

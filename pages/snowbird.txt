@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 7"
-12°
+5°
 Menu
 Traction Law
 
@@ -73,7 +73,7 @@ Mountain Report
 > View full mountain report
 Overnight (4 pm - 9 am)
 
-1"
+0"
 
 24 Hour
 
@@ -81,31 +81,29 @@ Overnight (4 pm - 9 am)
 
 Base Depth
 
-55"
+157"
 
 Season Total
 
 146"
 
-December 21, 2026 - 03:00 pm
+December 22, 2026 - 05:30 am
 
-The UDOT Traction Law is currently in effect for SR-210; all vehicles entering the canyon must have either 4WD/AWD or chains.   
+The UDOT Traction Law is currently in effect for SR-210; all vehicles entering the canyon must have either 4WD/AWD or chains.   
 
-Resort Update:   
-
-The Aerial Tram, Little Cloud, Mineral, Baldy, Gadzoom, Gad 2, Mid Gad, Peruvian, Wilbere, and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting.   
+ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting.   
 
 Mountain Report: 
 
-Birders! I am very excited about our weather this week. We didn't receive any new snow overnight but today is primed to be a quintessential storm skiing day at the Bird. Today marks the start of a storm system, and we could receive anywhere between 6 and 11 inches throughout the day. I'm very optimistic that the snow totals will be on the high end of the forecast. The temps today will be around 30 degrees, and we are dealing with some very heavy winds as I am writing this report, but they are supposed to taper off as the day goes on. Windchill values will hover around 7 degrees today.    
+Happy snow day, Birders! Last night while visions of sugarplums danced in our heads, this storm built and blew, preparing to pour more powder on Snowbird's slopes. As an added bonus, Baby Thunder opened yesterday for the first time, so we are officially spinning ALL lifts on the mountain! 
 
-Things could get pretty funky out there with where the wind is blowing snow, especially high up on the mountain. My advice? Stay in the trees or on protected slopes. The trees will fill in beautifully with medium to fluffy snow and will build quickly toward deep powder. Mother Nature will be hitting the refresh button every lap and the skiing and riding will only get better and better and better as the day goes on. Think of it as a crescendo of powder. :)
+Yesterday's 7" combined with today's forecasted snow should make for some wonderfully soft turns all over the mountain. The forecast predicts another 4-6" of snow throughout the day. Today's fresh snow will be lighter and drier than yesterday's, which will round out the base well and smooth out lingering rough patches. 
 
-It's going to be such a great holiday week. Start planning ahead and check out our holiday events happening at the Bird.  
+If you're out riding, prepare for COLD and windy weather. Temperatures will hover near 0° at higher elevations, with windchill values even lower. These are some of the coldest temps we have seen in a long time!  Visibility will continue to be limited, so sticking to trees and protected slopes is the name of the game. 
 
-As always, be patient and respect closures, and thank a ski patrol if you see one. They'll be working extra hard today, getting the mountain open safely for all of us to enjoy! 
+With the solstice yesterday, today is the first official day of winter, which affords us a moment to appreciate some of the best things about this season—the sparkle of powder, the shush of fallen snow, and warmth made sweeter by surrounding cold. We are happy to be here, and grateful that you're sharing your winter with us. Join us for our holiday events! Check out what's happening here. 
 
-GMTB 
+Give me the Bird.  
 
 > View full mountain report
 
@@ -115,7 +113,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-1
+0
 /14
 Open Lifts
 
@@ -133,40 +131,40 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-5°/31°
-Monday
-
-Chance Light Snow
-
-0°/14°
+-1°/15°
 Tuesday
 
-Light Snow
+Snow
 
 0°/11°
 Wednesday
 
-Slight Chance Light Snow then Mostly Sunny
+Mostly Sunny
 
-16°/25°
+17°/26°
 Thursday
 
 Mostly Sunny
 
-14°/28°
+13°/28°
 Friday
 
 Chance Light Snow
 
-19°/32°
+18°/32°
 Saturday
 
-Mostly Sunny then Slight Chance Light Snow
+Partly Sunny
 
-13°/31°
+11°/30°
 Sunday
 
 Chance Light Snow
+
+14°/30°
+Monday
+
+Mostly Sunny
 
 Webcams
 > View all webcams
@@ -187,7 +185,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-1
+0
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -224,7 +222,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-1 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
