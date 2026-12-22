@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-11°F
+12°F
 0
 Search Site
 Book Now
@@ -58,13 +58,13 @@ Base
 14°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 6 mph W
+Wind 8 mph W
 Mid Mountain
 
-11°F
+12°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 4 mph SE
+Wind 1 mph N
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -85,7 +85,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-6 mph W
+8 mph W
 
 Wednesday 23rd
 High
@@ -259,7 +259,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-93 / 115 Trails Open
+94 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -269,6 +269,8 @@ Status
 Trail Name
 Status
 Easter Bowl Gate
+Trail Open
+Lone Tree Gate
 Trail Open
 Lower Demoisy Gate
 Trail Open
@@ -281,8 +283,6 @@ Trail Open
 Tram Gate
 Trail Open
 Flank Gate
-Trail Closed
-Lone Tree Gate
 Trail Closed
 Lower Mt Ogden Bowl Gate
 Trail Closed
@@ -511,9 +511,9 @@ Powderhound Bowl
 Trail Open
 Rainer's Run
 Trail Open
-Surprise
-Trail Closed
 The Flank
+Trail Open
+Surprise
 Trail Closed
 Strawberry
 Toggle accordion
