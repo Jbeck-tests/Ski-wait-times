@@ -1,5 +1,5 @@
 Skip To Footer Navigation
-8"
+7"
 5°
 Menu
 Traction Law
@@ -73,11 +73,11 @@ Mountain Report
 > View full mountain report
 Overnight (4 pm - 9 am)
 
-0"
+2"
 
 24 Hour
 
-8"
+7"
 
 Base Depth
 
@@ -87,7 +87,7 @@ Season Total
 
 148"
 
-December 22, 2026 - 08:00 am
+December 22, 2026 - 09:00 am
 
 The UDOT Traction Law is currently in effect for SR-210; all vehicles entering the canyon must have either 4WD/AWD or chains.   
 
