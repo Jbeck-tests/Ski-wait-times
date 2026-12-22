@@ -1333,7 +1333,7 @@ DINING
 SHOPPING
 RESOURCES
 ACTIVITIES
-39/42 OPEN
+40/42 OPEN
 ADVENTURES
 EAST VILLAGE
 
@@ -1353,13 +1353,13 @@ CLOSED
 
 ROSSIGNOL HIGH PERFORMANCE TEST CENTER
 
-OPEN
+SCHEDULED
 
 9:00 AM—3:30 PM
 
 SKI RACING
 
-CLOSED
+SCHEDULED
 
 11:00 AM—3:00 PM
 
@@ -1428,7 +1428,7 @@ SCHEDULED
 
 ROYAL STREET CAFÉ
 
-OPEN
+SCHEDULED
 
 11:30 AM—3:30 PM
 
@@ -1440,7 +1440,7 @@ OPEN
 
 SNOWSHOE TOMMY'S
 
-OPEN
+SCHEDULED
 
 9:00 AM—3:30 PM
 
@@ -1466,7 +1466,7 @@ Closed—Closed
 
 DEER VALLEY CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—3:30 PM
 
@@ -1673,5 +1673,3 @@ Park City, UT 84060
 Alterra Mountain Company
 Privacy Policy	Terms of Service	Photo Upload Terms of Use	Accessibility	
 Your Privacy Choices
-By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts. Cookie Policy
-Your Privacy Choices Reject All Except Strictly Necessary Accept All Cookies

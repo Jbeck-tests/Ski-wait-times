@@ -1,7 +1,7 @@
 SKI
 STAY
 SHOP
-Road: 4x4 or Chains Req|Parking: Reservation Req
+Road: 4x4 or Chains Req|Parking: Available
 MOUNTAIN OPERATIONS
 LIFT AND
 TERRAIN STATUS
@@ -24,11 +24,11 @@ Open
 Trail & Grooming Status
 SUPREME
 
-Closes daily
-@ 03:30 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 SUGARLOAF
 
