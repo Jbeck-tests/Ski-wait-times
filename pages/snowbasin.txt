@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-12°F
+11°F
 0
 Search Site
 Book Now
@@ -55,16 +55,16 @@ Season
 Conditions
 Base
 
-12°F
+14°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind 6 mph W
 Mid Mountain
 
-12°F
+11°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 2 mph E
+Wind 4 mph S
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -270,8 +270,6 @@ Trail Name
 Status
 Easter Bowl Gate
 Trail Open
-Lower Demoisy Gate
-Trail Open
 Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
@@ -283,6 +281,8 @@ Trail Open
 Flank Gate
 Trail Closed
 Lone Tree Gate
+Trail Closed
+Lower Demoisy Gate
 Trail Closed
 Lower Mt Ogden Bowl Gate
 Trail Closed
