@@ -59,7 +59,7 @@ Season
 Conditions
 Base
 
-12°F
+10°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind 9 mph W
@@ -68,7 +68,7 @@ Mid Mountain
 8°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 0 mph
+Wind 11 mph N
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -182,7 +182,7 @@ High
 
 Low
 
-16°F
+14°F
 
 Lifts
 
@@ -281,20 +281,14 @@ Trail Name
 Status
 Trail Name
 Status
-Easter Bowl Gate
-Trail Open
 Lone Tree Gate
 Trail Open
 Lower Sister's Gate
 Trail Open
 Mt Ogden Road Gate
 Trail Open
-No Name Peak Gate
-Trail Open
-The Burn Gate
-Trail Open
-Tram Gate
-Trail Open
+Easter Bowl Gate
+Trail Closed
 Flank Gate
 Trail Closed
 Lower Demoisy Gate
@@ -305,13 +299,19 @@ Middle Bowl Cirque Gate
 Trail Closed
 Needles Ridge Gate
 Trail Closed
+No Name Peak Gate
+Trail Closed
 Silicone Gate
 Trail Closed
 Sister's Ridge Gate
 Trail Closed
 Surprise Gate
 Trail Closed
+The Burn Gate
+Trail Closed
 The Wallow
+Trail Closed
+Tram Gate
 Trail Closed
 Upper Mt Ogden Bowl Gate
 Trail Closed
