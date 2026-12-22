@@ -30,15 +30,15 @@ run	Gad Chutes	open	black-2
 run	Gad Gully	open	black	
 run	Gadzooks	open	black	
 run	Get Serious Chutes	open	black-2	
-run	Goblin Gully	closed	black	
+run	Goblin Gully	open	black	
 run	Harper's Ferry	open	black	
 run	Harper's Ferry East	open	black	
 run	High Saddle	closed	black-2	
 run	Hoop's	closed	black	
 run	Jones Avenue	open	black-2	
 run	Knucklehead Traverse	closed	black	
-run	Lazy Susan	closed	blue	
-run	Low Saddle	closed	black	
+run	Lazy Susan	open	blue	
+run	Low Saddle	open	black	
 run	Lower Bassackwards	open	blue	1
 run	Lower Emma	open	green	1
 run	Lower Tiger Tail	open	black	
@@ -47,7 +47,7 @@ run	Madam Annie's	open	blue	1
 run	Mark Malu Fork	closed	black	
 run	Middle Bassackwards	open	blue	1
 run	Middle Emma	open	green	1
-run	Middle Tiger Tail	closed	black	
+run	Middle Tiger Tail	open	black	
 run	Miner's Road	open	green	1
 run	Mini Miners' Camp	open	green	
 run	Mozzarella Bowl	open	black	
@@ -70,9 +70,9 @@ run	Sneaky Pete	open	black
 run	Ted's Bowl	open	black	
 run	Temptation Chutes	closed	black-2	
 run	The Fin	closed	black-2	
-run	Thunder Alley	closed	black	
-run	Thunder Bowl	closed	black-2	
-run	Thunder Junction	closed	green	
+run	Thunder Alley	open	black	
+run	Thunder Bowl	open	black-2	
+run	Thunder Junction	open	green	
 run	Tiny Tiger	open	blue	
 run	Tricep	open	black	
 run	Upper Bassackwards	closed	blue	

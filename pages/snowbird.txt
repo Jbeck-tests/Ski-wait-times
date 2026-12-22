@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 6"
-8°
+7°
 Menu
 Traction Law
 
@@ -121,7 +121,7 @@ For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird'
 https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
-120
+126
 /150
 Open Trails
 
@@ -131,12 +131,12 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
--1°/15°
+0°/15°
 Tuesday
 
 Snow
 
-0°/11°
+-1°/12°
 Wednesday
 
 Mostly Sunny
@@ -149,19 +149,19 @@ Mostly Sunny
 13°/28°
 Friday
 
-Chance Light Snow
+Light Snow Likely
 
-18°/32°
+18°/31°
 Saturday
 
-Partly Sunny
+Slight Chance Light Snow then Partly Sunny
 
-11°/30°
+9°/29°
 Sunday
 
 Chance Light Snow
 
-14°/30°
+13°/29°
 Monday
 
 Mostly Sunny
@@ -193,7 +193,7 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
 Open Trails
-120
+126
 /150
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's trails, go to
@@ -253,7 +253,7 @@ Peruvian Tunnel
 Wilbere	
 	Quad	9 am - 4:30 pm	
 Gad Valley
-Trail 58 of 87
+Trail 65 of 87
 Mineral Basin
 Trail 22 of 33
 Peruvian Gulch

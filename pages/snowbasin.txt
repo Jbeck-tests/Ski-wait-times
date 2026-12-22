@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-12°F
+11°F
 0
 Search Site
 Book Now
@@ -65,10 +65,10 @@ Cloudy with Moderate/Heavy Snowfall
 Wind 8 mph W
 Mid Mountain
 
-12°F
+11°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 4 mph W
+Wind 1 mph E
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -274,6 +274,8 @@ Trail Name
 Status
 Easter Bowl Gate
 Trail Open
+Flank Gate
+Trail Open
 Lone Tree Gate
 Trail Open
 Lower Demoisy Gate
@@ -286,8 +288,6 @@ The Burn Gate
 Trail Open
 Tram Gate
 Trail Open
-Flank Gate
-Trail Closed
 Lower Mt Ogden Bowl Gate
 Trail Closed
 Lower Sister's Gate
