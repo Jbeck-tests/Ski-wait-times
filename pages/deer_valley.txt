@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 1 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -24,7 +24,7 @@ CLEAR
 
 H: 8°F / L: -1°F
 
-Wind Chill: 16°F
+Wind Chill: 17°F
 
 Wind: 1mph South-southeast
 
@@ -65,7 +65,7 @@ H: 24°F / L: 17°F
 
 Wind: 12mph
 
-Skies: Mostly Cloudy. Cloudy
+Skies: Mostly Cloudy. Snow
 
 2" - 2"
 NEW SNOW
@@ -85,7 +85,7 @@ SEASON TOTAL
 OPEN TRAILS
 44 / 209
 GROOMED RUNS
-22 / 32
+21 / 32
 OPEN LIFTS
 DAILY MESSAGE
 
@@ -112,7 +112,7 @@ BIG DUTCH PEAK
 BALD EAGLE MOUNTAIN
 HAIL PEAK
 LIFTS
-22/32 OPEN
+21/32 OPEN
 SHOW CLOSED
 BALD MOUNTAIN
 
@@ -186,7 +186,7 @@ NORTHSIDE EXPRESS
 
 9:00 AM—3:45 PM
 
-MECHANICAL HOLD
+MECHANICAL CLOSURE
 
 QUINCY EXPRESS
 
@@ -1605,7 +1605,7 @@ OPEN
 
 JORDANELLE TICKET OFFICE
 
-OPEN
+SCHEDULED
 
 8:30 AM—2:00 PM
 

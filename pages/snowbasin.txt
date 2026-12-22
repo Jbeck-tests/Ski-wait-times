@@ -175,6 +175,15 @@ Wind
 
 4 mph E
 
+Tuesday 29th
+High
+
+16°F
+
+Low
+
+16°F
+
 Lifts
 
 13 / 13 Lifts Open
@@ -274,11 +283,11 @@ Trail Name
 Status
 Easter Bowl Gate
 Trail Open
-Flank Gate
-Trail Open
 Lone Tree Gate
 Trail Open
 Lower Demoisy Gate
+Trail Open
+Lower Sister's Gate
 Trail Open
 Mt Ogden Road Gate
 Trail Open
@@ -288,9 +297,9 @@ The Burn Gate
 Trail Open
 Tram Gate
 Trail Open
-Lower Mt Ogden Bowl Gate
+Flank Gate
 Trail Closed
-Lower Sister's Gate
+Lower Mt Ogden Bowl Gate
 Trail Closed
 Middle Bowl Cirque Gate
 Trail Closed
