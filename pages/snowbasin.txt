@@ -272,7 +272,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-95 / 115 Trails Open
+96 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -492,6 +492,8 @@ Wildcat Bowl
 Trail Open
 Wildcat Ridge
 Trail Open
+Wildcat Traverse
+Trail Open
 Women's GS
 Trail Open
 Becker Face
@@ -503,8 +505,6 @@ Trail Closed
 Stein's
 Trail Closed
 The Wallow
-Trail Closed
-Wildcat Traverse
 Trail Closed
 Willow
 Trail Closed
