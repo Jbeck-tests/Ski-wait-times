@@ -68,7 +68,7 @@ Mid Mountain
 5°F
 
 Sunny
-Wind 4 mph E
+Wind 3 mph W
 Lens Recommendation
 
 LS Blue Chrome (React)
@@ -274,6 +274,8 @@ Trail Name
 Status
 Easter Bowl Gate
 Trail Open
+Lower Demoisy Gate
+Trail Open
 Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
@@ -285,8 +287,6 @@ Trail Open
 Flank Gate
 Trail Closed
 Lone Tree Gate
-Trail Closed
-Lower Demoisy Gate
 Trail Closed
 Lower Mt Ogden Bowl Gate
 Trail Closed
