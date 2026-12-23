@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 7 minutes ago
+Updated 4 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,7 +16,7 @@ WEATHER
 2 inches of new snow since lifts closed
 
 MID-MOUNTAIN
-2
+1
 °F
 °C
 
@@ -24,7 +24,7 @@ CLEAR
 
 H: 4°F / L: 1°F
 
-Wind Chill: 2°F
+Wind Chill: 1°F
 
 Wind: 0mph N
 

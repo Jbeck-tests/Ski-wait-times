@@ -68,7 +68,7 @@ Mid Mountain
 5°F
 
 Sunny
-Wind 3 mph W
+Wind 3 mph S
 Lens Recommendation
 
 LS Blue Chrome (React)
@@ -263,7 +263,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-92 / 115 Trails Open
+93 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -274,7 +274,11 @@ Trail Name
 Status
 Easter Bowl Gate
 Trail Open
+Lone Tree Gate
+Trail Open
 Lower Demoisy Gate
+Trail Open
+Middle Bowl Cirque Gate
 Trail Open
 Mt Ogden Road Gate
 Trail Open
@@ -286,13 +290,9 @@ Tram Gate
 Trail Open
 Flank Gate
 Trail Closed
-Lone Tree Gate
-Trail Closed
 Lower Mt Ogden Bowl Gate
 Trail Closed
 Lower Sister's Gate
-Trail Closed
-Middle Bowl Cirque Gate
 Trail Closed
 Needles Ridge Gate
 Trail Closed
@@ -544,6 +544,8 @@ Trail Open
 Mid Main Street
 Trail Open
 Groomed
+Middle Bowl Cirque
+Trail Open
 Moonshine Bowl
 Trail Open
 Smokey's
@@ -586,8 +588,6 @@ Lone Tree
 Trail Closed
 Lower Elk Ridge
 Trail Closed
-Middle Bowl Cirque
-Trail Closed
 Needles Cirque
 Trail Closed
 Sister's Bowl
@@ -609,7 +609,7 @@ Availability
 
 Parking inventory is updated on weekends and holidays during the winter only. During the summer period, parking is abundant and is not expected to reach capacity.
 
-30% Full
+60% Full
 
 Empty
 Filling Up
