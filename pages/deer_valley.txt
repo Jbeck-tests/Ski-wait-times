@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 8 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -22,74 +22,74 @@ SUMMIT
 
 CLEAR
 
-H: 8°F / L: -1°F
+H: 5°F / L: 4°F
 
-Wind Chill: 6°F
+Wind Chill: 4°F
 
 Wind: 1mph South-southeast
 
-26
+29
 IN
 CM
 
 MID-MOUNTAIN BASE
 
-Conditions: Machine Groomed
+Conditions: New natural snow
 
-Season Total: 61"
+Season Total: 65"
 
-Last 24 Hour: 2"
+Last 24 Hour: 4"
 
-Last 48 Hour: 2"
+Last 48 Hour: 6"
 
 Base Forecast
-WED, DEC 23
-
-H: 5°F / L: 4°F
-
-Wind: 13mph
-
-Skies: Mostly Sunny. Clear
-
 THU, DEC 24
 
 H: 23°F / L: 22°F
 
-Wind: 9mph
+Wind: 10mph
 
-Skies: Partly Cloudy. Mostly Cloudy
+Skies: Mostly Sunny. Cloudy
 
 FRI, DEC 25
 
-H: 24°F / L: 17°F
+H: 24°F / L: 14°F
 
-Wind: 12mph
+Wind: 11mph
 
-Skies: Mostly Cloudy. Cloudy
+Skies: Cloudy. Snow
 
-2" - 2"
+SAT, DEC 26
+
+H: 27°F / L: 23°F
+
+Wind: 9mph
+
+Skies: Partly Cloudy. Windy
+
+4" - 4"
 NEW SNOW
 
 Mid-Mountain
 
-2"
+4"
 TODAY
-2"
+6"
 2-DAY
-2"
+6"
 3-DAY
-61"
+65"
 SEASON TOTAL
-61"
+65"
 93 / 209
 OPEN TRAILS
 44 / 209
 GROOMED RUNS
-21 / 32
+22 / 32
 OPEN LIFTS
 DAILY MESSAGE
 
-First day skiing at Deer Valley? Get acquainted with the mountain by joining our Mountain Hosts for a complimentary tour. Tours are available for expert skiers at 9:30 a.m. and 1:30 p.m. and for intermediate skiers at 10 a.m. and 1:30 p.m.
+Deer Valley has received 4” of snow in the last 24 hours. For real-time updates including terrain and chairlift openings, we encourage guests to download the Ikon Pass App or explore the Mountain Report on our website.
 
 MORE RESOURCES
 Chairlift Wait Times
@@ -112,7 +112,7 @@ BIG DUTCH PEAK
 BALD EAGLE MOUNTAIN
 HAIL PEAK
 LIFTS
-21/32 OPEN
+22/32 OPEN
 SHOW CLOSED
 BALD MOUNTAIN
 
@@ -186,7 +186,7 @@ NORTHSIDE EXPRESS
 
 9:00 AM—3:45 PM
 
-MECHANICAL CLOSURE
+SCHEDULED
 
 QUINCY EXPRESS
 
@@ -1367,13 +1367,13 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
 CHILDREN'S CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1398,7 +1398,7 @@ CHUTE ELEVEN
 
 SCHEDULED
 
-Closed—Closed
+11:00 AM—6:00 PM
 
 CUSHING'S CABIN
 
@@ -1416,7 +1416,7 @@ FIRESIDE DINING
 
 SCHEDULED
 
-Closed—Closed
+5:30 PM—10:00 PM
 
 SILVER LAKE
 
@@ -1446,7 +1446,7 @@ SCHEDULED
 
 THE STICKY WICKET
 
-OPEN
+SCHEDULED
 
 11:30 AM—6:00 PM
 
@@ -1454,7 +1454,7 @@ SNOW PARK
 
 CARPENTER CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1472,7 +1472,7 @@ SCHEDULED
 
 EDGAR'S APRÈS
 
-OPEN
+SCHEDULED
 
 11:30 AM—5:30 PM
 
@@ -1493,7 +1493,7 @@ EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1509,7 +1509,7 @@ SILVER LAKE
 
 SIGNATURES AT SILVER LAKE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
@@ -1517,25 +1517,25 @@ SNOW PARK
 
 DEER VALLEY CHALET
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 DEER VALLEY NEXTGEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
 DEER VALLEY STORE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—8:00 PM
 
@@ -1555,7 +1555,7 @@ SCHEDULED
 
 SKIER SERVICES CONTACT CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1575,7 +1575,7 @@ EAST VILLAGE
 
 DEER VALLEY EAST VILLAGE SKIER SERVICES
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1599,7 +1599,7 @@ SNOW PARK
 
 CHAMPION TUNE & REPAIR
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 

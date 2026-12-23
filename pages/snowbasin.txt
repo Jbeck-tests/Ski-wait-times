@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-7°F
+2°F
 0
 Search Site
 Book Now
@@ -17,7 +17,7 @@ Christmas Day (12/25): 10am - 4pm
 
 Good morning!
 
-The storm delivered! 10" of fresh snow, along with temps so chilly Jack Frost came by to see what's going on. The turns are good and the team is working hard to open more terrain for the holidays!
+Wednesday, Dec. 23, and we're skiing wall to wall! The storm delivered with over a foot of fresh snow, and the cold temps are keeping it light and fluffy. Everything is skiing great, so grab your crew, bundle up, and come get some turns in!
 
 Ski smart, shred happy! Respect closures and stick to open terrain.
 
@@ -31,9 +31,9 @@ Christmas Eve Celebration | December 24
 
 Check the lift and trail key below for what's open and closed.
 
-Last Updated Dec 21, 10:46 PM MT
+Last Updated Dec 22, 11:31 PM MT
 
-Last Updated: Dec 22 5:36 AM MT
+Last Updated: Dec 23 5:21 AM MT
 
 Snow Report
 Overnight
@@ -42,56 +42,42 @@ Overnight
 
 Base
 
-38”
+42”
 
 24 hours
 
-11”
+6”
 
 Season
 
-85”
+91”
 
 7 days
 
-13”
+17”
 
 Conditions
 Base
 
-10°F
+5°F
 
-Cloudy with Moderate/Heavy Snowfall
-Wind 9 mph W
+Sunny
+Wind 7 mph W
 Mid Mountain
 
-7°F
+2°F
 
-Cloudy with Moderate/Heavy Snowfall
-Wind 4 mph NE
+Sunny
+Wind 0 mph
 Lens Recommendation
 
-AMP Aurora Green Chrome (Ambit)
+LS Blue Chrome (React)
 
 Forecast 
 Previous Day
 Next Day
 Extended Forecast (NOAA)
 Today
-High
-
-16°F
-
-Low
-
-10°F
-
-Cloudy with Moderate/Heavy Snowfall
-Wind
-
-8 mph W
-
-Wednesday 23rd
 High
 
 12°F
@@ -103,7 +89,7 @@ Low
 Sunny
 Wind
 
-7 mph N
+7 mph W
 
 Thursday 24th
 High
@@ -117,7 +103,7 @@ Low
 Sunny
 Wind
 
-7 mph SE
+7 mph W
 
 Friday 25th
 High
@@ -131,7 +117,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-2 mph NE
+4 mph N
 
 Saturday 26th
 High
@@ -140,12 +126,12 @@ High
 
 Low
 
-21°F
+19°F
 
 Mostly Cloudy
 Wind
 
-4 mph SE
+6 mph SE
 
 Sunday 27th
 High
@@ -154,12 +140,12 @@ High
 
 Low
 
-18°F
+19°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-1 mph S
+0 mph
 
 Monday 28th
 High
@@ -168,7 +154,7 @@ High
 
 Low
 
-12°F
+14°F
 
 Partly Cloudy
 Wind
@@ -178,11 +164,16 @@ Wind
 Tuesday 29th
 High
 
-16°F
+27°F
 
 Low
 
-14°F
+18°F
+
+Mostly Cloudy
+Wind
+
+6 mph E
 
 Lifts
 

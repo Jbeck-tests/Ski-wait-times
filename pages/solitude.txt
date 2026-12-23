@@ -5,27 +5,30 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 1 minutes ago
 
 WEATHER
 LIFTS & TRAILS
 AREAS & PARKS
 MAPS
 WEATHER
+
+2 inches of new snow since lifts closed
+
 MID-MOUNTAIN
-0
+-4
 °F
 °C
 
-MOSTLY CLOUDY
+PARTLY CLOUDY
 
-H: 8°F / L: -2°F
+H: 4°F / L: 1°F
 
-Wind Chill: 0°F
+Wind Chill: -4°F
 
 Wind: 0mph N
 
-38
+43
 IN
 CM
 
@@ -33,61 +36,60 @@ BASE
 
 Conditions: Powder
 
-Season Total: 105"
+Season Total: 114"
 
-Last 24 Hour: 6"
+Last 24 Hour: 9"
 
-Last 48 Hour: 6"
+Last 48 Hour: 15"
 
 Mid-Mountain Forecast
-WED, DEC 23
-
-H: 5°F / L: 2°F
-
-Wind: 8mph
-
-Skies: Mostly Sunny. Clear
-
 THU, DEC 24
 
-H: 26°F / L: 22°F
+H: 25°F / L: 21°F
 
 Wind: 8mph
 
-Skies: Partly Cloudy. Cloudy
+Skies: Mostly Sunny. Cloudy
 
 FRI, DEC 25
 
-H: 25°F / L: 16°F
+H: 25°F / L: 14°F
 
-Wind: 10mph
+Wind: 9mph
 
-Skies: Cloudy. Snow
+Skies: Snow. Snow
+
+SAT, DEC 26
+
+H: 29°F / L: 24°F
+
+Wind: 7mph
+
+Skies: Partly Cloudy. Cloudy
 
 --" - --"
 NEW SNOW
 
 Mid-Mountain
 
-6"
+9"
 TODAY
-6"
+15"
 2-DAY
-6"
+15"
 3-DAY
-105"
+114"
 SEASON TOTAL
-105"
-55 / 82
+114"
+39 / 82
 OPEN TRAILS
-7 / 9
+5 / 9
 OPEN LIFTS
-11 / 82
+8 / 82
 GROOMED RUNS
 DAILY MESSAGE
-
-December 22, 2026 at 5:45a.m. — The holidays are here and the fun has begun! A new storm arrived Monday, dropping off 6 inches of new snow in the last 24 hours. Another 4 to 8 inches are expected today. It’s going to be an exciting day for skiing and riding powder as lingering clouds continue to refresh trails. Single digit temperatures will keep the snow light and fluffy. Delays on some lifts and terrain are likely this morning as patrol conducts avalanche mitigation work. Be kind this holiday season and do not duck ropes into closed terrain. Entering closed terrain jeopardizes yourself as well as patrol who may be working in the area. 12 Days of Holiday Cheer continues today with a Holiday Treasure Hunt on the lower mountain. Great holiday events are happening every day for the rest of the month — check out our events calendar for details.
-
+December 23, 2026 at 5:25 a.m. — Christmas is still a couple days away but we’ve been getting presents all month as winter storms pound the Wasatch. The most recent storm has wrapped, leaving us with 15 inches of new snow since Monday, including 9 inches in the last 24 hours.  Our December snowfall now stands at 51 inches and counting. Additional storms are expected around Christmas Day and New Years Eve, promising great skiing and riding through the holidays! Conditions on the mountain are fun and fluffy right now with packed powder groomers and lots of pow stashes to be found. Delays are possible on some lifts and terrain this morning as patrol conducts avalanche mitigation work. The sun returns today but temperatures will remain in single digits. Warm up with some holiday fun by popping into The Thirsty Squirrel for Holiday Paint Night or the Inn Library for Christmas Ornament Making. See our events calendar for details on holiday activities.
+read more
 MORE RESOURCES
 Buy Lift Tickets
 First Time Visitor Guide
@@ -106,7 +108,7 @@ HIGHWAY TO HEAVEN
 FANTASY RIDGE
 NORDIC
 LIFTS
-7/9 OPEN
+5/9 OPEN
 SHOW CLOSED
 MOONBEAM AREA
 
@@ -146,7 +148,7 @@ POWDERHORN II
 
 9:00 AM—4:00 PM
 
-SCHEDULED
+PENDING AVALANCHE MITIGATION
 
 SOLITUDE CANYON
 
@@ -166,7 +168,7 @@ SUMMIT EXPRESS
 
 9:00 AM—3:30 PM
 
-SCHEDULED
+PENDING AVALANCHE MITIGATION
 
 HONEYCOMB CANYON
 
@@ -177,7 +179,7 @@ HONEYCOMB RETURN
 CLOSED
 
 TRAILS
-55/82 OPEN
+39/82 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -254,11 +256,11 @@ OPEN
 
 CONCORD
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 DIAMOND LANE
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 EAGLE RIDGE
 
@@ -274,7 +276,7 @@ OPEN
 
 GARY'S GLADE
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 GRUMBLE LOWER
 
@@ -388,11 +390,11 @@ OPEN
 
 BACK DOOR
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 BROADWAY
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 CATHEDRAL CIRQUE
 
@@ -400,23 +402,23 @@ CLOSED
 
 CORNER CHUTE
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 DYNAMITE
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 FRONT DOOR
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 HEADWALL FOREST
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 LIBERTY
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 MIDDLE SLOPE
 
@@ -428,7 +430,7 @@ CLOSED
 
 MINE
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 NORTH STAR
 
@@ -452,7 +454,7 @@ OPEN
 
 SCREE SLOPE
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 SENSATION
 
@@ -460,7 +462,7 @@ OPEN
 
 SHAFT
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 SOLBRIGHT
 
@@ -472,11 +474,11 @@ OPEN
 
 SUMMIT ACCESS EAST
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 SUMMIT ACCESS WEST
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 TIMBERLINE
 
@@ -484,7 +486,7 @@ OPEN
 
 ZIP-A-DEE
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 HONEYCOMB CANYON
 
@@ -653,7 +655,7 @@ AREAS & PARKS
 TERRAIN AREAS
 TERRAIN PARKS
 AREAS & PARKS
-4/9 OPEN
+3/9 OPEN
 TERRAIN AREAS
 
 EAGLE RIDGE

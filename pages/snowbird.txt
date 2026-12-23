@@ -1,6 +1,6 @@
 Skip To Footer Navigation
-2"
-4°
+12"
+-1°
 Menu
 Traction Law
 
@@ -73,21 +73,23 @@ Mountain Report
 > View full mountain report
 Overnight (4 pm - 9 am)
 
-2"
+4"
 
 24 Hour
 
-2"
+12"
 
 Base Depth
 
-59"
+62"
 
 Season Total
 
-148"
+158"
 
-December 22, 2026 - 09:00 am
+December 23, 2026 - 06:00 am
+
+Mountain Report: 
 
 The UDOT Traction Law is currently in effect for SR-210; all vehicles entering the canyon must have either 4WD/AWD or chains.   
 
@@ -95,15 +97,15 @@ ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting.  �
 
 Mountain Report: 
 
-Happy snow day, Birders! Last night while visions of sugarplums danced in our heads, this storm built and blew, preparing to pour more powder on Snowbird's slopes. As an added bonus, Baby Thunder opened yesterday for the first time, so we are officially spinning ALL lifts on the mountain! 
+Happy birthday, Snowbird! On this day in 1971, Snowbird ski resort opened for the very first time, and we have been spinning lifts and shredding turns every year since. Today we will be serving more of that Utah white gold, just like we have for the past 55 years. 
 
-Yesterday's 7" combined with today's forecasted snow should make for some wonderfully soft turns all over the mountain. The forecast predicts another 4-6" of snow throughout the day. Today's fresh snow will be lighter and drier than yesterday's, which will round out the base well and smooth out lingering rough patches. 
+After a cruisy Tuesday of almost constant snowfall, we received another few inches of snow since closing yesterday. There is no significant snowfall predicted today, just some morning flurries and blustery winds throughout the day. Skies should clear into the afternoon with the potential for sunshine in the later in the day. We are at the tail end of this storm, and the slopes are perfectly primed for the holidays. It's soft and silky out there, and the wind has created some interesting drifts to play with in the margins. These are the kinds of days we dream about! 
 
-If you're out riding, prepare for COLD and windy weather. Temperatures will hover near 0° at higher elevations, with windchill values even lower. These are some of the coldest temps we have seen in a long time!  Visibility will continue to be limited, so sticking to trees and protected slopes is the name of the game. 
+The weather today will be cold—even colder than yesterday!—with temperatures near 11° and windchill values into the negatives. Definitely don't forget the hot chocolate and hand warmers. 
 
-With the solstice yesterday, today is the first official day of winter, which affords us a moment to appreciate some of the best things about this season—the sparkle of powder, the shush of fallen snow, and warmth made sweeter by surrounding cold. We are happy to be here, and grateful that you're sharing your winter with us. Join us for our holiday events! Check out what's happening here. 
+Join us for our holiday events, and come take a picture with Santa today in the Cliff Lodge! Check out what's happening here. 
 
-Give me the Bird.  
+GMTB 
 
 > View full mountain report
 
@@ -113,7 +115,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-1
+0
 /14
 Open Lifts
 
@@ -131,12 +133,7 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-0°/15°
-Tuesday
-
-Snow
-
--1°/12°
+0°/11°
 Wednesday
 
 Mostly Sunny
@@ -146,25 +143,30 @@ Thursday
 
 Mostly Sunny
 
-13°/28°
+14°/28°
 Friday
 
 Light Snow Likely
 
-18°/31°
+19°/30°
 Saturday
 
-Slight Chance Light Snow then Partly Sunny
+Mostly Sunny
 
-9°/29°
+10°/28°
 Sunday
 
-Chance Light Snow
+Light Snow Likely
 
-13°/29°
+15°/30°
 Monday
 
 Mostly Sunny
+
+20°/32°
+Tuesday
+
+Partly Sunny then Slight Chance Light Snow
 
 Webcams
 > View all webcams
@@ -185,7 +187,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-1
+0
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -222,7 +224,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-1 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	

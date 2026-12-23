@@ -10,7 +10,7 @@ Things To Do
 Plan & Discover
 Host An Event
 Open conditions trails menu
-5"
+10"
 Snow
 Home
 Conditions
@@ -32,63 +32,79 @@ WINTER PARKING & RESERVATIONS
 
 SNOW CONDITIONS
 Brighton
-5"
+10"
 
 Snow 24 Hrs.
 
 Snow Overnight
 
-0"
+2"
 
 Snow 12 Hrs.
 
-0"
+2"
 
 Snow 7 Days
 
-5"
+15"
 
 Snow Season Total
 
-140"
+150"
 
 Base Depth
 
-44"
+50"
 LIFT STATUS
 
-Last updated: Tuesday 04:00 PM
+Last updated: Wednesday 05:05 AM
 
 Lifts Open
-4
+0
 
 of 8
 
 Lifts Closed
 
-3 of 8
+8 of 8
 
 Show legend
 
 Caterpillar
 
+9:00 AM - 4:00 PM
+
 Crest 6
+
+9:00 AM - 9:00 PM
 
 Explorer
 
+9:00 AM - 9:00 PM
+
 Great Western Express
+
+9:00 AM - 4:00 PM
 
 Majestic
 
+9:00 AM - 9:00 PM
+
 Milly Express
+
+9:00 AM - 8:00 PM
 
 Porcupine
 
+9:00 AM - 4:00 PM
+
 Snake Creek
+
+9:00 AM - 8:30 PM
 
 TRAIL STATUS
 
-Last updated: Tuesday 10:14 AM
+Last updated: Wednesday 05:05 AM
 
 Trails Open
 64
@@ -306,7 +322,7 @@ Bottom of Milly Lift
 
 UPHILL TRAVEL
 
-Last updated: Tuesday 10:14 AM
+Last updated: Wednesday 05:05 AM
 
 Uphill Travel Status
 
