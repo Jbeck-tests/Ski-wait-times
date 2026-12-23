@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-4°F
+5°F
 0
 Search Site
 Book Now
@@ -65,10 +65,10 @@ Sunny
 Wind 8 mph W
 Mid Mountain
 
-4°F
+5°F
 
 Sunny
-Wind 7 mph S
+Wind 4 mph NE
 Lens Recommendation
 
 LS Blue Chrome (React)
@@ -177,7 +177,7 @@ Wind
 
 Lifts
 
-11 / 13 Lifts Open
+10 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -259,7 +259,7 @@ Wildcat Handle Tow
  
 Rope Tow
 	
-Lift Open
+Lift On Hold
 	9:00 AM – 4:00 PM
 Trails
 
