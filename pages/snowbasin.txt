@@ -272,7 +272,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-94 / 115 Trails Open
+95 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -282,6 +282,8 @@ Status
 Trail Name
 Status
 Easter Bowl Gate
+Trail Open
+Flank Gate
 Trail Open
 Lone Tree Gate
 Trail Open
@@ -301,8 +303,6 @@ The Burn Gate
 Trail Open
 Tram Gate
 Trail Open
-Flank Gate
-Trail Closed
 Needles Ridge Gate
 Trail Closed
 Silicone Gate
@@ -524,9 +524,9 @@ Powderhound Bowl
 Trail Open
 Rainer's Run
 Trail Open
-Surprise
-Trail Closed
 The Flank
+Trail Open
+Surprise
 Trail Closed
 Strawberry
 Toggle accordion

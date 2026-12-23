@@ -104,7 +104,7 @@ run	Double Down	open	black
 run	Fossil Chutes	open	black-2	
 run	Gheen Gully	open	black-2	
 run	High Stakes	open	black	
-run	Junior's Powder Paradise	closed	blue	1
+run	Junior's Powder Paradise	open	blue	1
 run	Limber Pines	open	black-2	
 run	Lone Star	open	black	
 run	Lower White Diamonds	closed	blue	
@@ -113,9 +113,9 @@ run	Lupine Loop	open	blue	1
 run	Nash Flora Lode	open	black	
 run	Niagra	open	black-2	
 run	Not Quite Corn	open	black	
-run	Path to Paradise	closed	blue	1
+run	Path to Paradise	open	blue	1
 run	Richie's Run	closed	black-2	
-run	Silver Dipper	closed	black	
+run	Silver Dipper	open	black	
 run	Ski Patrol Gully	closed	black	
 run	Split Rock Gully	open	black	
 run	Tail Feathers	closed	black	
