@@ -59,10 +59,10 @@ Season
 Conditions
 Base
 
-5°F
+3°F
 
 Sunny
-Wind 7 mph W
+Wind 7 mph NW
 Mid Mountain
 
 2°F
@@ -89,7 +89,7 @@ Low
 Sunny
 Wind
 
-7 mph W
+7 mph NW
 
 Thursday 24th
 High
@@ -263,7 +263,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-94 / 115 Trails Open
+90 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -336,17 +336,11 @@ John Paul Face
 Trail Open
 Mt. Ogden Bowl Road
 Trail Open
-No Name
-Trail Open
 Parson's
 Trail Open
 Roy's
 Trail Open
-Shooting Star
-Trail Open
 Snow King
-Trail Open
-The Burn
 Trail Open
 The Jungle
 Trail Open
@@ -359,6 +353,12 @@ Trail Open
 Lower Pyramid
 Trail Closed
 Mt. Ogden Bowl
+Trail Closed
+No Name
+Trail Closed
+Shooting Star
+Trail Closed
+The Burn
 Trail Closed
 Needles
 Toggle accordion
@@ -515,9 +515,9 @@ Powderhound Bowl
 Trail Open
 Rainer's Run
 Trail Open
-The Flank
-Trail Open
 Surprise
+Trail Closed
+The Flank
 Trail Closed
 Strawberry
 Toggle accordion
