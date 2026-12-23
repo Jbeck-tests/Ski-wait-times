@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-4°F
+5°F
 0
 Search Site
 Book Now
@@ -59,16 +59,16 @@ Season
 Conditions
 Base
 
-5°F
+7°F
 
 Sunny
 Wind 7 mph NW
 Mid Mountain
 
-4°F
+5°F
 
 Sunny
-Wind 3 mph S
+Wind 0 mph
 Lens Recommendation
 
 LS Blue Chrome (React)
@@ -263,7 +263,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-91 / 115 Trails Open
+92 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -275,6 +275,8 @@ Status
 Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
+Trail Open
+The Burn Gate
 Trail Open
 Tram Gate
 Trail Open
@@ -299,8 +301,6 @@ Trail Closed
 Sister's Ridge Gate
 Trail Closed
 Surprise Gate
-Trail Closed
-The Burn Gate
 Trail Closed
 The Wallow
 Trail Closed
@@ -344,6 +344,8 @@ Roy's
 Trail Open
 Snow King
 Trail Open
+The Burn
+Trail Open
 The Jungle
 Trail Open
 Wildflower Downhill
@@ -357,8 +359,6 @@ Trail Closed
 Mt. Ogden Bowl
 Trail Closed
 Shooting Star
-Trail Closed
-The Burn
 Trail Closed
 Needles
 Toggle accordion
