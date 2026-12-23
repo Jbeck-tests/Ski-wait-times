@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-5°F
+4°F
 0
 Search Site
 Book Now
@@ -65,10 +65,10 @@ Sunny
 Wind 8 mph W
 Mid Mountain
 
-5°F
+4°F
 
 Sunny
-Wind 3 mph S
+Wind 7 mph S
 Lens Recommendation
 
 LS Blue Chrome (React)
@@ -263,7 +263,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-93 / 115 Trails Open
+94 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -411,6 +411,8 @@ Fro Zone
 Trail Open
 Grizz
 Trail Open
+Harold's
+Trail Open
 Herbert's
 Trail Open
 Groomed
@@ -486,8 +488,6 @@ Trail Open
 Becker Face
 Trail Closed
 Bobcat Ridge
-Trail Closed
-Harold's
 Trail Closed
 Squirrel
 Trail Closed
