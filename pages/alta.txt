@@ -1,7 +1,7 @@
 SKI
 STAY
 SHOP
-Road: 4x4 or Chains Req|Parking: Reservation Req
+Road: Open|Parking: Reservation Req
 MOUNTAIN OPERATIONS
 LIFT AND
 TERRAIN STATUS
@@ -24,11 +24,11 @@ Open
 Trail & Grooming Status
 SUPREME
 
-Opens daily
-@ 09:15 am
+Closes daily
+@ 03:30 pm
 
-Closed
-Closed
+Open
+Open
 Trail & Grooming Status
 SUGARLOAF
 
@@ -110,7 +110,7 @@ MOUNT BALDY
 via Sugarloaf
 	
 
-Closed
+Open
 	
 ROCK N' ROLL
 via Supreme

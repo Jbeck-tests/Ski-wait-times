@@ -133,7 +133,7 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-0°/11°
+0°/12°
 Wednesday
 
 Mostly Sunny
@@ -143,12 +143,12 @@ Thursday
 
 Mostly Sunny
 
-14°/28°
+13°/27°
 Friday
 
-Light Snow Likely
+Chance Light Snow
 
-19°/30°
+20°/31°
 Saturday
 
 Mostly Sunny
