@@ -68,7 +68,7 @@ Mid Mountain
 2°F
 
 Sunny
-Wind 0 mph
+Wind 3 mph S
 Lens Recommendation
 
 LS Blue Chrome (React)
@@ -274,6 +274,8 @@ Trail Name
 Status
 Mt Ogden Road Gate
 Trail Open
+Tram Gate
+Trail Open
 Easter Bowl Gate
 Trail Closed
 Flank Gate
@@ -301,8 +303,6 @@ Trail Closed
 The Burn Gate
 Trail Closed
 The Wallow
-Trail Closed
-Tram Gate
 Trail Closed
 Upper Mt Ogden Bowl Gate
 Trail Closed
