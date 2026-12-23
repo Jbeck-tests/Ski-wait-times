@@ -38,7 +38,7 @@ run	Hoop's	open	black
 run	Jones Avenue	open	black-2	
 run	Knucklehead Traverse	open	black	
 run	Lazy Susan	open	blue	
-run	Low Saddle	open	black	
+run	Low Saddle	closed	black	
 run	Lower Bassackwards	open	blue	1
 run	Lower Emma	open	green	1
 run	Lower Tiger Tail	open	black	
@@ -71,7 +71,7 @@ run	Ted's Bowl	open	black
 run	Temptation Chutes	closed	black-2	
 run	The Fin	closed	black-2	
 run	Thunder Alley	open	black	
-run	Thunder Bowl	open	black-2	
+run	Thunder Bowl	closed	black-2	
 run	Thunder Junction	open	green	
 run	Tiny Tiger	open	blue	
 run	Tricep	open	black	

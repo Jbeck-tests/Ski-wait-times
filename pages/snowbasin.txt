@@ -59,7 +59,7 @@ Season
 Conditions
 Base
 
-10°F
+9°F
 
 Sunny
 Wind 9 mph W
@@ -68,7 +68,7 @@ Mid Mountain
 4°F
 
 Sunny
-Wind 1 mph SW
+Wind 2 mph NW
 Lens Recommendation
 
 LS Blue Chrome (React)

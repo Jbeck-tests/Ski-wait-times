@@ -1,6 +1,6 @@
 Skip To Footer Navigation
-16"
--1°
+9"
+-3°
 Menu
 Resort Status Update:
 
@@ -77,17 +77,17 @@ Overnight (4 pm - 9 am)
 
 24 Hour
 
-16"
+9"
 
 Base Depth
 
-62"
+61"
 
 Season Total
 
-166"
+158"
 
-December 23, 2026 - 06:00 am
+December 23, 2026 - 04:00 pm
 
 Mountain Report: 
 
@@ -113,7 +113,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-11
+2
 /14
 Open Lifts
 
@@ -121,7 +121,7 @@ For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird'
 https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
-136
+135
 /150
 Open Trails
 
@@ -185,7 +185,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-11
+2
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -193,7 +193,7 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
 Open Trails
-136
+135
 /150
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's trails, go to
@@ -222,7 +222,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-11 of 14
+2 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
@@ -253,7 +253,7 @@ Peruvian Tunnel
 Wilbere	
 	Quad	9 am - 4:30 pm	
 Gad Valley
-Trail 76 of 87
+Trail 74 of 87
 Mineral Basin
 Trail 21 of 33
 Peruvian Gulch
