@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-5°F
+4°F
 0
 Search Site
 Book Now
@@ -62,13 +62,13 @@ Base
 9°F
 
 Sunny
-Wind 8 mph W
+Wind 9 mph W
 Mid Mountain
 
-5°F
+4°F
 
 Sunny
-Wind 4 mph NE
+Wind 3 mph NW
 Lens Recommendation
 
 LS Blue Chrome (React)
@@ -175,9 +175,18 @@ Wind
 
 4 mph E
 
+Wednesday 30th
+High
+
+25°F
+
+Low
+
+25°F
+
 Lifts
 
-10 / 13 Lifts Open
+11 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -259,7 +268,7 @@ Wildcat Handle Tow
  
 Rope Tow
 	
-Lift On Hold
+Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
@@ -278,6 +287,10 @@ Lone Tree Gate
 Trail Open
 Lower Demoisy Gate
 Trail Open
+Lower Mt Ogden Bowl Gate
+Trail Open
+Lower Sister's Gate
+Trail Open
 Middle Bowl Cirque Gate
 Trail Open
 Mt Ogden Road Gate
@@ -289,10 +302,6 @@ Trail Open
 Tram Gate
 Trail Open
 Flank Gate
-Trail Closed
-Lower Mt Ogden Bowl Gate
-Trail Closed
-Lower Sister's Gate
 Trail Closed
 Needles Ridge Gate
 Trail Closed
