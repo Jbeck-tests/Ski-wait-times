@@ -301,6 +301,8 @@ No Name Peak Gate
 Trail Open
 The Burn Gate
 Trail Open
+Tram Gate
+Trail Open
 Needles Ridge Gate
 Trail Closed
 Silicone Gate
@@ -310,8 +312,6 @@ Trail Closed
 Surprise Gate
 Trail Closed
 The Wallow
-Trail Closed
-Tram Gate
 Trail Closed
 Upper Mt Ogden Bowl Gate
 Trail Closed
