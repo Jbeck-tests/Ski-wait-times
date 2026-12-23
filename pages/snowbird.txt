@@ -1,5 +1,5 @@
 Skip To Footer Navigation
-12"
+10"
 -2°
 Menu
 Traction Law
@@ -77,7 +77,7 @@ Overnight (4 pm - 9 am)
 
 24 Hour
 
-12"
+10"
 
 Base Depth
 
@@ -115,7 +115,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-0
+11
 /14
 Open Lifts
 
@@ -187,7 +187,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-0
+11
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -224,7 +224,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-0 of 14
+11 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
@@ -273,7 +273,7 @@ Open
 Gad 2 Boundary
 Closed
 High Baldy
-Open
+Closed
 Mineral Basin
 On Hold
 Road to Provo
