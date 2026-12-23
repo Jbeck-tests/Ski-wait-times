@@ -134,7 +134,7 @@ Forecast
 0°/12°
 Wednesday
 
-Mostly Sunny
+Sunny
 
 17°/26°
 Thursday
@@ -151,20 +151,20 @@ Saturday
 
 Mostly Sunny
 
-10°/28°
+11°/28°
 Sunday
 
 Light Snow Likely
 
-15°/30°
+16°/32°
 Monday
 
 Mostly Sunny
 
-20°/32°
+18°/31°
 Tuesday
 
-Partly Sunny then Slight Chance Light Snow
+Partly Sunny
 
 Webcams
 > View all webcams

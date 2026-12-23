@@ -59,7 +59,7 @@ Season
 Conditions
 Base
 
-10°F
+9°F
 
 Sunny
 Wind 8 mph W
@@ -80,7 +80,7 @@ Extended Forecast (NOAA)
 Today
 High
 
-12°F
+10°F
 
 Low
 
@@ -98,12 +98,12 @@ High
 
 Low
 
-3°F
+5°F
 
 Sunny
 Wind
 
-7 mph W
+9 mph W
 
 Friday 25th
 High
@@ -112,35 +112,35 @@ High
 
 Low
 
-19°F
-
-Cloudy with Moderate/Heavy Snowfall
-Wind
-
-4 mph N
-
-Saturday 26th
-High
-
-27°F
-
-Low
-
-19°F
+21°F
 
 Mostly Cloudy
 Wind
 
-6 mph SE
+4 mph NE
 
-Sunday 27th
+Saturday 26th
 High
 
-27°F
+28°F
 
 Low
 
 19°F
+
+Partly Cloudy
+Wind
+
+7 mph SE
+
+Sunday 27th
+High
+
+28°F
+
+Low
+
+18°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
@@ -150,7 +150,7 @@ Wind
 Monday 28th
 High
 
-21°F
+25°F
 
 Low
 
@@ -159,7 +159,7 @@ Low
 Partly Cloudy
 Wind
 
-4 mph E
+7 mph E
 
 Tuesday 29th
 High
@@ -173,7 +173,7 @@ Low
 Mostly Cloudy
 Wind
 
-6 mph E
+4 mph E
 
 Lifts
 
