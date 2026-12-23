@@ -263,7 +263,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-90 / 115 Trails Open
+91 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -273,6 +273,8 @@ Status
 Trail Name
 Status
 Mt Ogden Road Gate
+Trail Open
+No Name Peak Gate
 Trail Open
 Tram Gate
 Trail Open
@@ -291,8 +293,6 @@ Trail Closed
 Middle Bowl Cirque Gate
 Trail Closed
 Needles Ridge Gate
-Trail Closed
-No Name Peak Gate
 Trail Closed
 Silicone Gate
 Trail Closed
@@ -336,6 +336,8 @@ John Paul Face
 Trail Open
 Mt. Ogden Bowl Road
 Trail Open
+No Name
+Trail Open
 Parson's
 Trail Open
 Roy's
@@ -353,8 +355,6 @@ Trail Open
 Lower Pyramid
 Trail Closed
 Mt. Ogden Bowl
-Trail Closed
-No Name
 Trail Closed
 Shooting Star
 Trail Closed
