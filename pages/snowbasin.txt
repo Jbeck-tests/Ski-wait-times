@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-5°F
+6°F
 0
 Search Site
 Book Now
@@ -65,10 +65,10 @@ Sunny
 Wind 7 mph NW
 Mid Mountain
 
-5°F
+6°F
 
 Sunny
-Wind 0 mph
+Wind 0 mph S
 Lens Recommendation
 
 LS Blue Chrome (React)
@@ -272,6 +272,8 @@ Trail Name
 Status
 Trail Name
 Status
+Easter Bowl Gate
+Trail Open
 Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
@@ -280,8 +282,6 @@ The Burn Gate
 Trail Open
 Tram Gate
 Trail Open
-Easter Bowl Gate
-Trail Closed
 Flank Gate
 Trail Closed
 Lone Tree Gate
