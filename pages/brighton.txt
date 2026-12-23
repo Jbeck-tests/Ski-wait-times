@@ -57,50 +57,34 @@ Base Depth
 50"
 LIFT STATUS
 
-Last updated: Wednesday 09:55 AM
+Last updated: Wednesday 04:00 PM
 
 Lifts Open
-8
+4
 
 of 8
 
 Lifts Closed
 
-0 of 8
+3 of 8
 
 Show legend
 
 Caterpillar
 
-9:00 AM - 4:00 PM
-
 Crest 6
-
-9:00 AM - 9:00 PM
 
 Explorer
 
-9:00 AM - 9:00 PM
-
 Great Western Express
-
-9:00 AM - 4:00 PM
 
 Majestic
 
-9:00 AM - 9:00 PM
-
 Milly Express
-
-9:00 AM - 8:00 PM
 
 Porcupine
 
-9:00 AM - 4:00 PM
-
 Snake Creek
-
-9:00 AM - 8:30 PM
 
 TRAIL STATUS
 
