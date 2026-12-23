@@ -81,14 +81,14 @@ TODAY
 114"
 SEASON TOTAL
 114"
-39 / 82
+36 / 82
 OPEN TRAILS
 5 / 9
 OPEN LIFTS
 8 / 82
 GROOMED RUNS
 DAILY MESSAGE
-December 23, 2026 at 5:25 a.m. — Christmas is still a couple days away but we’ve been getting presents all month as winter storms pound the Wasatch. The most recent storm has wrapped, leaving us with 15 inches of new snow since Monday, including 9 inches in the last 24 hours.  Our December snowfall now stands at 51 inches and counting. Additional storms are expected around Christmas Day and New Years Eve, promising great skiing and riding through the holidays! Conditions on the mountain are fun and fluffy right now with packed powder groomers and lots of pow stashes to be found. Delays are possible on some lifts and terrain this morning as patrol conducts avalanche mitigation work. The sun returns today but temperatures will remain in single digits. Warm up with some holiday fun by popping into The Thirsty Squirrel for Holiday Paint Night or the Inn Library for Christmas Ornament Making. See our events calendar for details on holiday activities.
+December 23, 2026 at 5:25 a.m. — Christmas is still a couple days away but we’ve been getting presents all month as winter storms pound the Wasatch. The most recent storm has mostly wrapped, leaving us with 15 inches of new snow since Monday, including 9 inches in the last 24 hours.  Our December snowfall now stands at 51 inches and counting. Additional storms are expected around Christmas Day and New Years Eve, promising great skiing and riding through the holidays! Conditions on the mountain are fun and fluffy right now with packed powder groomers and lots of pow stashes to be found. Delays are possible on some lifts and terrain this morning as patrol conducts avalanche mitigation work. The sun returns today but temperatures will remain in single digits. Warm up with some holiday fun by popping into The Thirsty Squirrel for Holiday Paint Night or the Inn Library for Christmas Ornament Making. See our events calendar for details on holiday activities.
 read more
 MORE RESOURCES
 Buy Lift Tickets
@@ -179,7 +179,7 @@ HONEYCOMB RETURN
 CLOSED
 
 TRAILS
-39/82 OPEN
+36/82 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -276,7 +276,7 @@ OPEN
 
 GARY'S GLADE
 
-PENDING AVALANCHE MITIGATION
+OPEN
 
 GRUMBLE LOWER
 
@@ -312,11 +312,11 @@ OPEN
 
 PARADISE
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 PARADISE LOST
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 POST CARD
 
@@ -324,7 +324,7 @@ OPEN
 
 RHAPSODY
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 RUMBLE LOWER
 
@@ -372,7 +372,7 @@ OPEN
 
 VERTIGO
 
-OPEN
+PENDING AVALANCHE MITIGATION
 
 WALL STREET
 
