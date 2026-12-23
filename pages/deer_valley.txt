@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -24,7 +24,7 @@ CLEAR
 
 H: 5°F / L: 4°F
 
-Wind Chill: 6°F
+Wind Chill: 3°F
 
 Wind: 1mph South-southeast
 
@@ -49,7 +49,7 @@ H: 23°F / L: 21°F
 
 Wind: 10mph
 
-Skies: Partly Cloudy. Windy
+Skies: Partly Cloudy. Mostly Cloudy
 
 FRI, DEC 25
 
@@ -61,7 +61,7 @@ Skies: Cloudy. Mostly Cloudy
 
 SAT, DEC 26
 
-H: 27°F / L: 22°F
+H: 28°F / L: 23°F
 
 Wind: 10mph
 
@@ -1408,7 +1408,7 @@ OPEN
 
 EMPIRE CANYON GRILL
 
-OPEN
+SCHEDULED
 
 10:30 AM—2:30 PM
 
@@ -1422,7 +1422,7 @@ SILVER LAKE
 
 DALY LIFT
 
-OPEN
+SCHEDULED
 
 8:30 AM—2:30 PM
 
@@ -1478,7 +1478,7 @@ OPEN
 
 SNOW PARK RESTAURANT
 
-OPEN
+SCHEDULED
 
 8:00 AM—2:30 PM
 
