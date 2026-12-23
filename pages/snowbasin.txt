@@ -59,7 +59,7 @@ Season
 Conditions
 Base
 
-9°F
+10°F
 
 Sunny
 Wind 9 mph W
@@ -68,7 +68,7 @@ Mid Mountain
 4°F
 
 Sunny
-Wind 4 mph SW
+Wind 1 mph SW
 Lens Recommendation
 
 LS Blue Chrome (React)
@@ -345,6 +345,7 @@ John Paul Face
 Trail Open
 Mt. Ogden Bowl Road
 Trail Open
+Groomed
 No Name
 Trail Open
 Parson's

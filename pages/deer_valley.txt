@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -22,9 +22,9 @@ SUMMIT
 
 CLEAR
 
-H: 5°F / L: 4°F
+H: 5°F / L: 3°F
 
-Wind Chill: 9°F
+Wind Chill: 6°F
 
 Wind: 1mph South-southeast
 
@@ -57,7 +57,7 @@ H: 24°F / L: 14°F
 
 Wind: 12mph
 
-Skies: Cloudy. Mostly Cloudy
+Skies: Cloudy. Cloudy
 
 SAT, DEC 26
 
@@ -1353,7 +1353,7 @@ CLOSED
 
 ROSSIGNOL HIGH PERFORMANCE TEST CENTER
 
-OPEN
+SCHEDULED
 
 9:00 AM—3:30 PM
 
@@ -1428,7 +1428,7 @@ SCHEDULED
 
 ROYAL STREET CAFÉ
 
-OPEN
+SCHEDULED
 
 11:30 AM—3:30 PM
 
@@ -1440,7 +1440,7 @@ OPEN
 
 SNOWSHOE TOMMY'S
 
-OPEN
+SCHEDULED
 
 9:00 AM—3:30 PM
 
@@ -1466,7 +1466,7 @@ Closed—Closed
 
 DEER VALLEY CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—3:30 PM
 

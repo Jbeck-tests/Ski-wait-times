@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 1 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -53,7 +53,7 @@ Skies: Partly Cloudy. Cloudy
 
 FRI, DEC 25
 
-H: 24°F / L: 13°F
+H: 25°F / L: 13°F
 
 Wind: 10mph
 
@@ -63,7 +63,7 @@ SAT, DEC 26
 
 H: 30°F / L: 23°F
 
-Wind: 9mph
+Wind: 8mph
 
 Skies: Partly Cloudy. Windy
 
@@ -168,7 +168,7 @@ SUMMIT EXPRESS
 
 9:00 AM—3:30 PM
 
-OPEN
+SCHEDULED
 
 HONEYCOMB CANYON
 
@@ -696,7 +696,7 @@ OPEN
 
 SOLITUDE CANYON
 
-OPEN
+SCHEDULED
 
 9:00 AM—3:30 PM
 
@@ -710,7 +710,7 @@ CLOSED
 
 UPPER TUDE DUDES TERRAIN PARK
 
-OPEN
+SCHEDULED
 
 9:00 AM—3:30 PM
 
