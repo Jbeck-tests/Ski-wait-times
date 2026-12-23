@@ -16,7 +16,7 @@ WEATHER
 2 inches of new snow since lifts closed
 
 MID-MOUNTAIN
--2
+-1
 °F
 °C
 
@@ -24,7 +24,7 @@ CLEAR
 
 H: 4°F / L: 1°F
 
-Wind Chill: -2°F
+Wind Chill: -1°F
 
 Wind: 0mph N
 
@@ -55,7 +55,7 @@ FRI, DEC 25
 
 H: 25°F / L: 14°F
 
-Wind: 9mph
+Wind: 10mph
 
 Skies: Snow. Snow
 
@@ -63,9 +63,9 @@ SAT, DEC 26
 
 H: 29°F / L: 24°F
 
-Wind: 7mph
+Wind: 8mph
 
-Skies: Partly Cloudy. Cloudy
+Skies: Partly Cloudy. Windy
 
 --" - --"
 NEW SNOW

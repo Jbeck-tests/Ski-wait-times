@@ -115,7 +115,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-11
+14
 /14
 Open Lifts
 
@@ -123,7 +123,7 @@ For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird'
 https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
-106
+122
 /150
 Open Trails
 
@@ -187,7 +187,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-11
+14
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -195,7 +195,7 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 .
 
 Open Trails
-106
+122
 /150
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's trails, go to
@@ -203,7 +203,7 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 .
 
 Is Mineral Open?
-On Hold
+Open
 Cirque Traverse
 Open
 
@@ -224,7 +224,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-11 of 14
+14 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
@@ -257,7 +257,7 @@ Wilbere
 Gad Valley
 Trail 65 of 87
 Mineral Basin
-Trail 0 of 33
+Trail 18 of 33
 Peruvian Gulch
 Trail 53 of 55
 
@@ -273,15 +273,15 @@ Open
 Gad 2 Boundary
 Closed
 High Baldy
-Closed
+Open
 Mineral Basin
-On Hold
+Open
 Road to Provo
 Closed
 Peruvian Gulch
 Open
 Snowbird/Alta Connection
-On Hold
+Open
 More About Us
 Accessibility
 About Snowbird

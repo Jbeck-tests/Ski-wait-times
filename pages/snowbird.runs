@@ -88,36 +88,36 @@ run	Wilbere Cutoff	open	blue
 run	Wilbere Ridge	open	blue	1
 run	Wilma's	open	black-2	
 group	Mineral Basin
-run	49er Gully	closed	black	
+run	49er Gully	open	black	
 run	Alimony Chutes	closed	black-2	
 run	Altar Bowl	closed	black-2	
-run	Bassanova	closed	blue	1
-run	Bird's Nest	closed	blue	1
-run	Blue By You	closed	black	
+run	Bassanova	open	blue	1
+run	Bird's Nest	open	blue	1
+run	Blue By You	open	black	
 run	Bookends Bowl	closed	black-2	
 run	Bookends Traverse	closed	black	
 run	Bookmark Gully	closed	black-2	
-run	Chamonix Bowl	closed	black	
+run	Chamonix Bowl	open	black	
 run	Chamonix Chutes	closed	black-2	
-run	Claim Jumper	closed	blue	
-run	Double Down	closed	black	
-run	Fossil Chutes	closed	black-2	
-run	Gheen Gully	closed	black-2	
-run	High Stakes	closed	black	
+run	Claim Jumper	open	blue	
+run	Double Down	open	black	
+run	Fossil Chutes	open	black-2	
+run	Gheen Gully	open	black-2	
+run	High Stakes	open	black	
 run	Junior's Powder Paradise	closed	blue	1
-run	Limber Pines	closed	black-2	
-run	Lone Star	closed	black	
+run	Limber Pines	open	black-2	
+run	Lone Star	open	black	
 run	Lower White Diamonds	closed	blue	
-run	Luckey Boy	closed	blue	
-run	Lupine Loop	closed	blue	1
-run	Nash Flora Lode	closed	black	
-run	Niagra	closed	black-2	
-run	Not Quite Corn	closed	black	
+run	Luckey Boy	open	blue	
+run	Lupine Loop	open	blue	1
+run	Nash Flora Lode	open	black	
+run	Niagra	open	black-2	
+run	Not Quite Corn	open	black	
 run	Path to Paradise	closed	blue	1
 run	Richie's Run	closed	black-2	
 run	Silver Dipper	closed	black	
 run	Ski Patrol Gully	closed	black	
-run	Split Rock Gully	closed	black	
+run	Split Rock Gully	open	black	
 run	Tail Feathers	closed	black	
 run	The Endoras	closed	black-2	
 run	Upper White Diamonds	closed	black	
