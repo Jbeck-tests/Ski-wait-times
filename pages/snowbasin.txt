@@ -61,7 +61,7 @@ Season
 Conditions
 Base
 
-18°F
+19°F
 
 Partly Cloudy
 Wind 9 mph SW
@@ -70,7 +70,7 @@ Mid Mountain
 19°F
 
 Partly Cloudy
-Wind 0 mph SW
+Wind 8 mph S
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
