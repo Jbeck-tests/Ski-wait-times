@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 1 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -22,25 +22,25 @@ SUMMIT
 
 CLEAR
 
-H: 23°F / L: 21°F
+H: 22°F / L: 21°F
 
-Wind Chill: 8°F
+Wind Chill: 5°F
 
 Wind: 1mph South-southeast
 
-29
+28
 IN
 CM
 
 MID-MOUNTAIN BASE
 
-Conditions: New natural snow
+Conditions: Machine Groomed
 
 Season Total: 65"
 
-Last 24 Hour: 4"
+Last 24 Hour: 0"
 
-Last 48 Hour: 6"
+Last 48 Hour: 4"
 
 Base Forecast
 FRI, DEC 25
@@ -67,14 +67,14 @@ Wind: 8mph
 
 Skies: Snow. Clear
 
-4" - 4"
+0" - 0"
 NEW SNOW
 
 Mid-Mountain
 
-4"
+0"
 TODAY
-6"
+4"
 2-DAY
 6"
 3-DAY
@@ -89,7 +89,8 @@ GROOMED RUNS
 OPEN LIFTS
 DAILY MESSAGE
 
-Deer Valley has received 4” of snow in the last 24 hours. For real-time updates including terrain and chairlift openings, we encourage guests to download the Ikon Pass App or explore the Mountain Report on our website.
+Mostly sunny, with a high near 23. Wind chill values as low as -7. West wind around 7 mph.
+Santa Claus visits today! Catch him at the Snow Park Lodge base area from 9:00-11:00 AM and Silver Lake Lodge from 12:00-1:30 PM
 
 MORE RESOURCES
 Chairlift Wait Times
