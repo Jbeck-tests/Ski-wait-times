@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-14°F
+15°F
 0
 Search Site
 Book Now
@@ -61,16 +61,16 @@ Season
 Conditions
 Base
 
-7°F
+10°F
 
 Sunny
 Wind 8 mph W
 Mid Mountain
 
-14°F
+15°F
 
 Sunny
-Wind 3 mph E
+Wind 5 mph SW
 Lens Recommendation
 
 LS Blue Chrome (React)
@@ -276,8 +276,6 @@ Trail Name
 Status
 Easter Bowl Gate
 Trail Open
-Flank Gate
-Trail Open
 Lone Tree Gate
 Trail Open
 Lower Demoisy Gate
@@ -296,6 +294,8 @@ The Burn Gate
 Trail Open
 Tram Gate
 Trail Open
+Flank Gate
+Trail Closed
 Needles Ridge Gate
 Trail Closed
 Silicone Gate
