@@ -2,9 +2,9 @@ Skip To Footer Navigation
 1"
 12°
 Menu
-Phone System Down
+Resort Status Update:
 
-Snowbird's phone system is currently down. Please reach out to individual departments via email. For on-hill emergencies, locate patrol, a host or gate/lift staff. 
+All Uphill travel is CLOSED for snowmaking and winter 2026/27 on-mountain preparation. Snowbird is scheduled to open for lift-serviced operations on November 25.
 
 Book Lodging
 Passes & Tickets
@@ -88,10 +88,6 @@ Season Total
 158"
 
 December 24, 2026 - 06:00 am
-
-Phone System Down:
-
-Snowbird's phone system is currently undergoing maintenance. Please reach out via email to the department you are trying to reach. View the Contact Us page for more information. For on-hill emergencies, locate patrol, a host or gate/lift staff to notify them of the problem. 
 
 Resort Update: 
 
@@ -218,6 +214,11 @@ For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird'
 https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 .
 
+Is Mineral Open?
+Open
+Cirque Traverse
+Open
+
 > View All Terrain & Gates
 
 Hide Filters
@@ -279,6 +280,20 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/lifts
 for lift data.
 
 Terrain & Gates
+Cirque Traverse
+Open
+Gad 2 Boundary
+Closed
+High Baldy
+Open
+Mineral Basin
+Open
+Road to Provo
+Open
+Peruvian Gulch
+Open
+Snowbird/Alta Connection
+Open
 More About Us
 Accessibility
 About Snowbird
