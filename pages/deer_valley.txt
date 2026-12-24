@@ -24,7 +24,7 @@ CLEAR
 
 H: 22°F / L: 21°F
 
-Wind Chill: 5°F
+Wind Chill: 3°F
 
 Wind: 1mph South-southeast
 
