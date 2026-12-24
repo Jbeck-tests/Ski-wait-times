@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-4°F
+12°F
 0
 Search Site
 Book Now
@@ -17,7 +17,9 @@ Christmas Day (12/25): 10am - 4pm
 
 Good morning!
 
-Wednesday, Dec. 23, and we're skiing wall to wall! The storm delivered with over a foot of fresh snow, and the cold temps are keeping it light and fluffy. Everything is skiing great, so grab your crew, bundle up, and come get some turns in!
+Thursday, Dec. 24, it's Christmas Eve and we're skiing wall to wall! It's cold out there, so bundle up. The snow is riding great, still light and fluffy after the storm, and it's a perfect day to grab your crew and get some turns in.
+
+Stick around for our Christmas Eve Celebration tonight, featuring a fireworks display and torchlight parade. A fun way to wrap up the day with the family.
 
 Ski smart, shred happy! Respect closures and stick to open terrain.
 
@@ -31,14 +33,14 @@ Christmas Eve Celebration | December 24
 
 Check the lift and trail key below for what's open and closed.
 
-Last Updated Dec 22, 11:31 PM MT
+Last Updated Dec 23, 11:46 PM MT
 
-Last Updated: Dec 23 5:21 AM MT
+Last Updated: Dec 24 5:41 AM MT
 
 Snow Report
 Overnight
 
-1”
+0”
 
 Base
 
@@ -46,7 +48,7 @@ Base
 
 24 hours
 
-6”
+0”
 
 Season
 
@@ -59,16 +61,16 @@ Season
 Conditions
 Base
 
-9°F
+7°F
 
 Sunny
-Wind 9 mph W
+Wind 8 mph W
 Mid Mountain
 
-4°F
+12°F
 
 Sunny
-Wind 2 mph NW
+Wind 2 mph SW
 Lens Recommendation
 
 LS Blue Chrome (React)
@@ -80,20 +82,6 @@ Extended Forecast (NOAA)
 Today
 High
 
-10°F
-
-Low
-
-3°F
-
-Sunny
-Wind
-
-8 mph W
-
-Thursday 24th
-High
-
 21°F
 
 Low
@@ -103,7 +91,7 @@ Low
 Sunny
 Wind
 
-9 mph W
+8 mph W
 
 Friday 25th
 High
@@ -114,10 +102,10 @@ Low
 
 21°F
 
-Mostly Cloudy
+Cloudy
 Wind
 
-4 mph NE
+12 mph SW
 
 Saturday 26th
 High
@@ -131,12 +119,12 @@ Low
 Partly Cloudy
 Wind
 
-7 mph SE
+8 mph E
 
 Sunday 27th
 High
 
-28°F
+30°F
 
 Low
 
@@ -145,30 +133,30 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-0 mph
+2 mph SW
 
 Monday 28th
-High
-
-25°F
-
-Low
-
-14°F
-
-Partly Cloudy
-Wind
-
-7 mph E
-
-Tuesday 29th
 High
 
 27°F
 
 Low
 
-18°F
+16°F
+
+Partly Cloudy
+Wind
+
+6 mph E
+
+Tuesday 29th
+High
+
+28°F
+
+Low
+
+21°F
 
 Mostly Cloudy
 Wind
@@ -178,11 +166,16 @@ Wind
 Wednesday 30th
 High
 
-25°F
+34°F
 
 Low
 
 25°F
+
+Cloudy with Moderate/Heavy Snowfall
+Wind
+
+7 mph E
 
 Lifts
 

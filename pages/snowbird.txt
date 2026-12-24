@@ -1,6 +1,6 @@
 Skip To Footer Navigation
-9"
--3°
+1"
+10°
 Menu
 Resort Status Update:
 
@@ -73,37 +73,51 @@ Mountain Report
 > View full mountain report
 Overnight (4 pm - 9 am)
 
-4"
+0"
 
 24 Hour
 
-9"
+1"
 
 Base Depth
 
-61"
+59"
 
 Season Total
 
 158"
 
-December 23, 2026 - 04:00 pm
+December 24, 2026 - 06:00 am
+
+Resort Update: 
+
+ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting. 
 
 Mountain Report: 
 
-ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting.   
+'Twas the day before Christmas, and all across the Bird 
 
-Mountain Report: 
+Pillowy snow coated the slopes and chutes; our conditions preferred. 
 
-Happy birthday, Snowbird! On this day in 1971, Snowbird ski resort opened for the very first time, and we have been spinning lifts and shredding turns every year since. Today we will be serving more of that Utah white gold, just like we have for the past 55 years. 
+Powder had been stacking up the past few days, cold temps keeping it deep. 
 
-After a cruisy Tuesday of almost constant snowfall, we received another few inches since closing yesterday. There is no significant snowfall predicted today, just some morning flurries and blustery winds throughout. Skies should clear into the afternoon with the potential for sunshine later in the day. We are at the tail end of this storm, and the slopes are perfectly primed for the holidays. It's soft and silky out there, and the wind has created some interesting drifts to play with in the margins. These are the kinds of days we dream about! 
+It was the prime day to ski that line you had been scheming, be it bumpy, forested, or steep. 
 
-The weather today will be cold—even colder than yesterday!—with temperatures near 11° and windchill values into the negatives. Definitely don't forget the hot chocolate and hand warmers. 
+Terrain and lifts remained wide OPEN, from the window to the Cirque headwall; 
 
-Join us for our holiday events, and come take a picture with Santa today in the Cliff Lodge! Check out what's happening here. 
+Ensuring dreamy skiing for everyone on this Christmas eve, soft turns for each and all. 
 
-GMTB 
+ 
+
+I had time to take a few laps off the tram yesterday, and I must say that this storm was the perfect Christmas gift. The snow was light and plentiful, and I had a hoot skiing the steeps and flying between soft bumps. This storm is building on an already cohesive snowpack, which will provide a dependable backbone for future storms. Boy is it a good day to ski the Bird.  
+
+Today will be a beautiful, bright day, slightly warmer than the past few days. There will be some consistent winds on the peak today, but nothing we haven't seen before! 
+
+Stick around this evening to witness the gamut of holiday activities we have going on. Join us for pictures with Santa, our holiday sweater party, the Torchlight Parade with fireworks, and more! For detailed information about our Christmas Eve events, see here. 
+
+See you on the slopes, happy holidays! 
+
+GMTB
 
 > View full mountain report
 
@@ -113,7 +127,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-2
+0
 /14
 Open Lifts
 
@@ -131,40 +145,40 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-0°/12°
-Wednesday
-
-Sunny
-
-17°/26°
+18°/25°
 Thursday
 
 Mostly Sunny
 
-13°/27°
+14°/27°
 Friday
 
-Chance Light Snow
+Light Snow Likely
 
-20°/31°
+21°/31°
 Saturday
 
 Mostly Sunny
 
-11°/28°
+14°/28°
 Sunday
 
-Light Snow Likely
+Chance Light Snow then Partly Sunny
 
-16°/32°
+20°/34°
 Monday
 
 Mostly Sunny
 
-18°/31°
+21°/33°
 Tuesday
 
 Partly Sunny
+
+28°/34°
+Wednesday
+
+Chance Light Snow
 
 Webcams
 > View all webcams
@@ -185,7 +199,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-2
+0
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -222,7 +236,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-2 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
