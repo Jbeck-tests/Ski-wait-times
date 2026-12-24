@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-13°F
+14°F
 0
 Search Site
 Book Now
@@ -67,10 +67,10 @@ Sunny
 Wind 8 mph W
 Mid Mountain
 
-13°F
+14°F
 
 Sunny
-Wind 2 mph NW
+Wind 3 mph E
 Lens Recommendation
 
 LS Blue Chrome (React)
@@ -166,7 +166,7 @@ Wind
 Wednesday 30th
 High
 
-34°F
+36°F
 
 Low
 
@@ -179,7 +179,7 @@ Wind
 
 Lifts
 
-11 / 13 Lifts Open
+13 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -249,13 +249,13 @@ Grizzly Carpet
  
 Conveyor Lift
 	
-Lift On Hold
+Lift Open
 	9:00 AM – 3:00 PM
 Wildflower Carpet	
  
 Conveyor Lift
 	
-Lift On Hold
+Lift Open
 	9:00 AM – 3:00 PM
 Wildcat Handle Tow	
  

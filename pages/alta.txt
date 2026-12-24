@@ -80,7 +80,7 @@ Scheduled for A.M.
 MAIN STREET
 	
 
-Scheduled for A.M.
+Route in Progress
 	
 BALLROOM
 via Collins
@@ -92,7 +92,7 @@ BACKSIDE
 via Collins
 	
 
-Scheduled for A.M.
+Open
 	
 EBT/EAST BALDY TRAVERSE
 via Sugarloaf
@@ -110,19 +110,19 @@ MOUNT BALDY
 via Sugarloaf
 	
 
-Scheduled for A.M.
+Open
 	
 ROCK N' ROLL
 via Supreme
 	
 
-Scheduled for A.M.
+Open
 	
 CATHERINE'S AREA
 via Supreme
 	
 
-Scheduled for A.M.
+Open
 	
 SUPREME BOWL
 via Supreme
@@ -134,7 +134,7 @@ EAST CASTLE
 via Supreme
 	
 
-Scheduled for A.M.
+Open
 	
 SUMMER ROAD
 via Sunnyside
