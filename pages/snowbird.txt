@@ -1,10 +1,10 @@
 Skip To Footer Navigation
 0"
---°
+13°
 Menu
-Resort Status Update:
+Phone System Down
 
-All Uphill travel is CLOSED for snowmaking and winter 2026/27 on-mountain preparation. Snowbird is scheduled to open for lift-serviced operations on November 25.
+The Snowbird Phone system is temporarily down. If you experience an emergency, please call the Public Safety cell phone at 385.395.6772.
 
 Book Lodging
 Passes & Tickets
@@ -91,6 +91,9 @@ December 24, 2026 - 06:00 am
 
 Resort Update: 
 
+The Snowbird Phone system is temporarily down. If you experience an emergency, please call the Public Safety cell phone at 385.395.6772. 
+For all other questions and inquiries, please contact Snowbird via email. You can find a full list of contacts on the Contact Us page. 
+
 ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting. 
 
 Mountain Report: 
@@ -145,6 +148,41 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
+18°/25°
+Thursday
+
+Mostly Sunny
+
+14°/27°
+Friday
+
+Light Snow Likely
+
+21°/31°
+Saturday
+
+Mostly Sunny
+
+14°/28°
+Sunday
+
+Chance Light Snow then Partly Sunny
+
+20°/34°
+Monday
+
+Mostly Sunny
+
+21°/33°
+Tuesday
+
+Partly Sunny
+
+28°/34°
+Wednesday
+
+Chance Light Snow
+
 Webcams
 > View all webcams
 
