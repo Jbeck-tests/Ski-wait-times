@@ -91,7 +91,7 @@ December 24, 2026 - 06:00 am
 
 Resort Update: 
 
-The Snowbird Phone system is temporarily down. If you experience an emergency, please call the Public Safety cell phone at 385.395.6772. 
+The Snowbird Phone system is temporarily down. If you experience an emergency on-hill or in the Snowbird Village, please call the Public Safety cell phone at 385.395.6772. 
 For all other questions and inquiries, please contact Snowbird via email. You can find a full list of contacts on the Contact Us page. 
 
 ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting. 
@@ -153,7 +153,7 @@ Thursday
 
 Mostly Sunny
 
-14°/27°
+14°/28°
 Friday
 
 Light Snow Likely
@@ -161,14 +161,14 @@ Light Snow Likely
 21°/31°
 Saturday
 
-Mostly Sunny
+Mostly Sunny then Chance Light Snow
 
-14°/28°
+15°/29°
 Sunday
 
 Chance Light Snow then Partly Sunny
 
-20°/34°
+21°/35°
 Monday
 
 Mostly Sunny
@@ -178,7 +178,7 @@ Tuesday
 
 Partly Sunny
 
-28°/34°
+27°/34°
 Wednesday
 
 Chance Light Snow

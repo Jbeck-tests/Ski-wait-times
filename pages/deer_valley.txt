@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 8 minutes ago
+Updated 4 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -26,7 +26,7 @@ H: 22°F / L: 21°F
 
 Wind Chill: 18°F
 
-Wind: 0mph WSW
+Wind: 0mph N
 
 28
 IN
