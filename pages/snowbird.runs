@@ -21,7 +21,7 @@ run	Defiance Ledge	closed	black-2
 run	Easy Street	open	green	
 run	Elbow Proper	open	blue	1
 run	Election	open	blue	1
-run	Exit Gully	closed	black-2	
+run	Exit Gully	open	black-2	
 run	Fields Cutoff	open	blue	1
 run	Figure 8 Bowl	closed	black-2	
 run	Fluffy Bunny	open	black	1
@@ -33,12 +33,12 @@ run	Get Serious Chutes	open	black-2
 run	Goblin Gully	open	black	
 run	Harper's Ferry	open	black	
 run	Harper's Ferry East	open	black	
-run	High Saddle	closed	black-2	
+run	High Saddle	open	black-2	
 run	Hoop's	open	black	
 run	Jones Avenue	open	black-2	
 run	Knucklehead Traverse	open	black	
 run	Lazy Susan	open	blue	
-run	Low Saddle	closed	black	
+run	Low Saddle	open	black	
 run	Lower Bassackwards	open	blue	1
 run	Lower Emma	open	green	1
 run	Lower Tiger Tail	open	black	
@@ -51,14 +51,14 @@ run	Middle Tiger Tail	open	black
 run	Miner's Road	open	green	1
 run	Mini Miners' Camp	open	green	
 run	Mozzarella Bowl	open	black	
-run	Mushroom Land	closed	black-2	
+run	Mushroom Land	open	black-2	
 run	Old Hollywood	open	black-2	
 run	Old Ladies	open	black	
 run	Old Same Place	open	black	
 run	Organ Grinder	open	black-2	
 run	Pucker Brush	open	black	
 run	Rasta Chutes	open	black-2	
-run	Red Lens Line	closed	black	
+run	Red Lens Line	open	black	
 run	Regulator Gully	open	blue	
 run	Regulator Johnson	open	black	1
 run	Restaurant Roll	open	black-2	
@@ -69,20 +69,20 @@ run	Shireen	open	black
 run	Sneaky Pete	open	black	
 run	Ted's Bowl	open	black	
 run	Temptation Chutes	closed	black-2	
-run	The Fin	closed	black-2	
+run	The Fin	open	black-2	
 run	Thunder Alley	open	black	
-run	Thunder Bowl	closed	black-2	
+run	Thunder Bowl	open	black-2	
 run	Thunder Junction	open	green	
 run	Tiny Tiger	open	blue	
 run	Tricep	open	black	
 run	Upper Bassackwards	open	blue	
 run	Upper Big Emma	open	blue	1
-run	Upper Tiger Tail	closed	black	
+run	Upper Tiger Tail	open	black	
 run	W. 2nd Long	open	green	1
 run	W. 2nd S. On-Ramp	open	blue	1
 run	W. 2nd Short	open	green	
 run	West 2nd South	open	green	1
-run	White Rabbit	closed	black-2	
+run	White Rabbit	open	black-2	
 run	Wilbere Bowl	open	black-2	
 run	Wilbere Cutoff	open	blue	
 run	Wilbere Ridge	open	blue	1
