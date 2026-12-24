@@ -1,6 +1,6 @@
 Skip To Footer Navigation
-1"
-12°
+0"
+--°
 Menu
 Resort Status Update:
 
@@ -77,7 +77,7 @@ Overnight (4 pm - 9 am)
 
 24 Hour
 
-1"
+0"
 
 Base Depth
 
@@ -145,41 +145,6 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-18°/25°
-Thursday
-
-Mostly Sunny
-
-14°/27°
-Friday
-
-Light Snow Likely
-
-21°/31°
-Saturday
-
-Mostly Sunny
-
-14°/28°
-Sunday
-
-Chance Light Snow then Partly Sunny
-
-20°/34°
-Monday
-
-Mostly Sunny
-
-21°/33°
-Tuesday
-
-Partly Sunny
-
-28°/34°
-Wednesday
-
-Chance Light Snow
-
 Webcams
 > View all webcams
 

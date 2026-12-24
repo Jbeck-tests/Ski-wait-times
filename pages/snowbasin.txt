@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-15°F
+16°F
 0
 Search Site
 Book Now
@@ -61,19 +61,19 @@ Season
 Conditions
 Base
 
-10°F
+12°F
 
-Sunny
-Wind 8 mph W
+Partly Cloudy
+Wind 9 mph SW
 Mid Mountain
 
-15°F
+16°F
 
-Sunny
-Wind 5 mph SW
+Partly Cloudy
+Wind 2 mph SE
 Lens Recommendation
 
-LS Blue Chrome (React)
+AMP LS Red Chrome (Ambit)
 
 Forecast 
 Previous Day
@@ -88,10 +88,10 @@ Low
 
 5°F
 
-Sunny
+Partly Cloudy
 Wind
 
-8 mph W
+9 mph SW
 
 Friday 25th
 High
@@ -276,6 +276,8 @@ Trail Name
 Status
 Easter Bowl Gate
 Trail Open
+Flank Gate
+Trail Open
 Lone Tree Gate
 Trail Open
 Lower Demoisy Gate
@@ -294,8 +296,8 @@ The Burn Gate
 Trail Open
 Tram Gate
 Trail Open
-Flank Gate
-Trail Closed
+Upper Mt Ogden Bowl Gate
+Trail Open
 Needles Ridge Gate
 Trail Closed
 Silicone Gate
@@ -305,8 +307,6 @@ Trail Closed
 Surprise Gate
 Trail Closed
 The Wallow
-Trail Closed
-Upper Mt Ogden Bowl Gate
 Trail Closed
 Upper Sister's Gate
 Trail Closed
