@@ -13,7 +13,7 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-12
+14
 °F
 °C
 
@@ -21,7 +21,7 @@ PARTLY CLOUDY
 
 H: 24°F / L: 21°F
 
-Wind Chill: 12°F
+Wind Chill: 14°F
 
 Wind: 0mph N
 
