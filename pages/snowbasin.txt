@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-19°F
+21°F
 0
 Search Site
 Book Now
@@ -67,10 +67,10 @@ Partly Cloudy
 Wind 9 mph SW
 Mid Mountain
 
-19°F
+21°F
 
 Partly Cloudy
-Wind 8 mph S
+Wind 3 mph NW
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -303,8 +303,6 @@ No Name Peak Gate
 Trail Open
 The Burn Gate
 Trail Open
-Tram Gate
-Trail Open
 Upper Mt Ogden Bowl Gate
 Trail Open
 Upper Sister's Gate
@@ -318,6 +316,8 @@ Trail Closed
 Surprise Gate
 Trail Closed
 The Wallow
+Trail Closed
+Tram Gate
 Trail Closed
 John Paul
 Toggle accordion
