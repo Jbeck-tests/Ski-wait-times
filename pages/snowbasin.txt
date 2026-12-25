@@ -328,6 +328,8 @@ Janis'
 Trail Open
 John Paul Face
 Trail Open
+Lower Pyramid
+Trail Open
 Mt. Ogden Bowl Road
 Trail Open
 Groomed
@@ -351,8 +353,6 @@ Wildflower Finish
 Trail Open
 Wildflower Start
 Trail Open
-Lower Pyramid
-Trail Closed
 Mt. Ogden Bowl
 Trail Closed
 Needles
