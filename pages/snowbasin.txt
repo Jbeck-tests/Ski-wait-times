@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-26°F
+25°F
 0
 Search Site
 Book Now
@@ -59,10 +59,10 @@ Mostly Cloudy
 Wind 12 mph W
 Mid Mountain
 
-26°F
+25°F
 
 Mostly Cloudy
-Wind 4 mph SE
+Wind 2 mph S
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -171,7 +171,7 @@ Wind
 
 Lifts
 
-12 / 13 Lifts Open
+13 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -193,7 +193,7 @@ Strawberry Gondola
  
 Gondola
 	
-Lift Delayed
+Lift Open
 	9:00 AM – 3:30 PM
 DeMoisy Express	
  
