@@ -61,16 +61,16 @@ Base Depth
 48"
 LIFT STATUS
 
-Last updated: Friday 08:36 AM
+Last updated: Friday 09:00 AM
 
 Lifts Open
-0
+8
 
 of 8
 
 Lifts Closed
 
-8 of 8
+0 of 8
 
 Show legend
 
