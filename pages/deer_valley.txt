@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 1 minutes ago
+Updated 4 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -20,13 +20,13 @@ SUMMIT
 °F
 °C
 
-PARTLY CLOUDY
+CLEAR
 
 H: 24°F / L: 14°F
 
-Wind Chill: 18°F
+Wind Chill: 19°F
 
-Wind: 12mph SSW
+Wind: 10mph SW
 
 28
 IN
@@ -49,21 +49,21 @@ H: 27°F / L: 22°F
 
 Wind: 11mph
 
-Skies: Windy. Snow and Wind
+Skies: Mostly Sunny. Windy
 
 SUN, DEC 27
 
 H: 24°F / L: 20°F
 
-Wind: 9mph
+Wind: 8mph
 
-Skies: Snow. Clear
+Skies: Partly Cloudy. Clear
 
 MON, DEC 28
 
 H: 34°F / L: 26°F
 
-Wind: 9mph
+Wind: 10mph
 
 Skies: Partly Cloudy. Cloudy
 
@@ -1381,7 +1381,7 @@ OPEN
 
 MOUNTAIN HOST TOURS
 
-OPEN
+SCHEDULED
 
 9:30 AM—10:00 AM
 
@@ -1503,7 +1503,7 @@ EMPIRE CANYON
 
 DEER VALLEY MERCANTILE AT EMPIRE
 
-SCHEDULED
+OPEN
 
 10:00 AM—3:00 PM
 
@@ -1537,7 +1537,7 @@ OPEN
 
 SIGNATURES ON MAIN STREET
 
-SCHEDULED
+OPEN
 
 10:00 AM—8:00 PM
 

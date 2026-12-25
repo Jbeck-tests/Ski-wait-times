@@ -171,7 +171,7 @@ Wind
 
 Lifts
 
-13 / 13 Lifts Open
+12 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -268,8 +268,6 @@ Trail Name
 Status
 Easter Bowl Gate
 Trail Open
-Flank Gate
-Trail Open
 Lone Tree Gate
 Trail Open
 Lower Demoisy Gate
@@ -288,6 +286,8 @@ Upper Mt Ogden Bowl Gate
 Trail Open
 Upper Sister's Gate
 Trail Open
+Flank Gate
+Trail Closed
 Lower Mt Ogden Bowl Gate
 Trail Closed
 Needles Ridge Gate
