@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-23°F
+22°F
 0
 Search Site
 Book Now
@@ -53,16 +53,16 @@ Season
 Conditions
 Base
 
-25°F
+21°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 11 mph SW
+Wind 9 mph SW
 Mid Mountain
 
-23°F
+22°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 3 mph NE
+Wind 1 mph SW
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -88,21 +88,21 @@ Wind
 Saturday 26th
 High
 
-30°F
+27°F
 
 Low
 
-19°F
+18°F
 
-Partly Cloudy
+Mostly Sunny
 Wind
 
-6 mph SW
+9 mph W
 
 Sunday 27th
 High
 
-30°F
+28°F
 
 Low
 
@@ -111,7 +111,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-2 mph S
+1 mph S
 
 Monday 28th
 High
@@ -120,7 +120,7 @@ High
 
 Low
 
-16°F
+14°F
 
 Partly Cloudy
 Wind
@@ -130,16 +130,16 @@ Wind
 Tuesday 29th
 High
 
-30°F
+28°F
 
 Low
 
-19°F
+21°F
 
 Mostly Cloudy
 Wind
 
-6 mph E
+4 mph E
 
 Wednesday 30th
 High
@@ -148,12 +148,12 @@ High
 
 Low
 
-25°F
+23°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-7 mph E
+9 mph E
 
 Thursday 31st
 High
@@ -162,12 +162,21 @@ High
 
 Low
 
-32°F
+34°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-8 mph SE
+9 mph SE
+
+Friday 1st
+High
+
+34°F
+
+Low
+
+34°F
 
 Lifts
 
@@ -274,6 +283,8 @@ Lone Tree Gate
 Trail Open
 Lower Demoisy Gate
 Trail Open
+Lower Mt Ogden Bowl Gate
+Trail Open
 Lower Sister's Gate
 Trail Open
 Mt Ogden Road Gate
@@ -284,8 +295,8 @@ The Burn Gate
 Trail Open
 Tram Gate
 Trail Open
-Lower Mt Ogden Bowl Gate
-Trail Closed
+Upper Sister's Gate
+Trail Open
 Middle Bowl Cirque Gate
 Trail Closed
 Needles Ridge Gate
@@ -299,8 +310,6 @@ Trail Closed
 The Wallow
 Trail Closed
 Upper Mt Ogden Bowl Gate
-Trail Closed
-Upper Sister's Gate
 Trail Closed
 John Paul
 Toggle accordion
