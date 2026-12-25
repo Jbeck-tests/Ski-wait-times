@@ -62,7 +62,7 @@ Mid Mountain
 22°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 2 mph SE
+Wind 0 mph E
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -266,7 +266,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-101 / 115 Trails Open
+100 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -275,8 +275,6 @@ Trail Name
 Status
 Trail Name
 Status
-Flank Gate
-Trail Open
 Lone Tree Gate
 Trail Open
 Lower Demoisy Gate
@@ -287,9 +285,13 @@ Lower Sister's Gate
 Trail Open
 Mt Ogden Road Gate
 Trail Open
+Tram Gate
+Trail Open
 Upper Sister's Gate
 Trail Open
 Easter Bowl Gate
+Trail Closed
+Flank Gate
 Trail Closed
 Middle Bowl Cirque Gate
 Trail Closed
@@ -306,8 +308,6 @@ Trail Closed
 The Burn Gate
 Trail Closed
 The Wallow
-Trail Closed
-Tram Gate
 Trail Closed
 Upper Mt Ogden Bowl Gate
 Trail Closed
@@ -523,9 +523,9 @@ Trail Open
 Rainer's Run
 Trail Open
 Groomed
-The Flank
-Trail Open
 Surprise
+Trail Closed
+The Flank
 Trail Closed
 Strawberry
 Toggle accordion
