@@ -62,7 +62,7 @@ Mid Mountain
 26°F
 
 Mostly Cloudy
-Wind 2 mph E
+Wind 4 mph SE
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -193,7 +193,7 @@ Strawberry Gondola
  
 Gondola
 	
-Lift Open
+Lift Delayed
 	9:00 AM – 3:30 PM
 DeMoisy Express	
  
@@ -268,13 +268,7 @@ Trail Name
 Status
 Easter Bowl Gate
 Trail Open
-Lone Tree Gate
-Trail Open
-Lower Demoisy Gate
-Trail Open
 Lower Sister's Gate
-Trail Open
-Middle Bowl Cirque Gate
 Trail Open
 Mt Ogden Road Gate
 Trail Open
@@ -282,13 +276,17 @@ No Name Peak Gate
 Trail Open
 The Burn Gate
 Trail Open
-Upper Mt Ogden Bowl Gate
-Trail Open
-Upper Sister's Gate
+Tram Gate
 Trail Open
 Flank Gate
 Trail Closed
+Lone Tree Gate
+Trail Closed
+Lower Demoisy Gate
+Trail Closed
 Lower Mt Ogden Bowl Gate
+Trail Closed
+Middle Bowl Cirque Gate
 Trail Closed
 Needles Ridge Gate
 Trail Closed
@@ -300,7 +298,9 @@ Surprise Gate
 Trail Closed
 The Wallow
 Trail Closed
-Tram Gate
+Upper Mt Ogden Bowl Gate
+Trail Closed
+Upper Sister's Gate
 Trail Closed
 John Paul
 Toggle accordion
