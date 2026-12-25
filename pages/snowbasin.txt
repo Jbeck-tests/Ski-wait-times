@@ -62,7 +62,7 @@ Mid Mountain
 24°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 1 mph NW
+Wind 7 mph E
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -257,7 +257,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-96 / 115 Trails Open
+100 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -267,6 +267,8 @@ Status
 Trail Name
 Status
 Easter Bowl Gate
+Trail Open
+Lone Tree Gate
 Trail Open
 Lower Demoisy Gate
 Trail Open
@@ -281,8 +283,6 @@ Trail Open
 Tram Gate
 Trail Open
 Flank Gate
-Trail Closed
-Lone Tree Gate
 Trail Closed
 Lower Mt Ogden Bowl Gate
 Trail Closed
@@ -337,6 +337,8 @@ Parson's
 Trail Open
 Roy's
 Trail Open
+Shooting Star
+Trail Open
 Snow King
 Trail Open
 The Burn
@@ -352,8 +354,6 @@ Trail Open
 Lower Pyramid
 Trail Closed
 Mt. Ogden Bowl
-Trail Closed
-Shooting Star
 Trail Closed
 Needles
 Toggle accordion
@@ -482,6 +482,9 @@ Wildcat Ridge
 Trail Open
 Wildcat Traverse
 Trail Open
+Willow
+Trail Open
+Groomed
 Women's GS
 Trail Open
 Becker Face
@@ -494,9 +497,6 @@ Stein's
 Trail Closed
 The Wallow
 Trail Closed
-Willow
-Trail Closed
-Groomed
 Porcupine
 Toggle accordion
 Trail Name
@@ -514,9 +514,9 @@ Trail Open
 Rainer's Run
 Trail Open
 Groomed
-The Flank
-Trail Open
 Surprise
+Trail Closed
+The Flank
 Trail Closed
 Strawberry
 Toggle accordion
@@ -524,6 +524,8 @@ Trail Name
 Status
 Trail Name
 Status
+Coyote Bowl
+Trail Open
 Gordon's
 Trail Open
 Gordon's Gully
@@ -531,6 +533,8 @@ Trail Open
 Gun Tower
 Trail Open
 Last Chance
+Trail Open
+Lone Tree
 Trail Open
 Lower Bear Springs
 Trail Open
@@ -580,11 +584,7 @@ White Room
 Trail Open
 Carnahan's
 Trail Closed
-Coyote Bowl
-Trail Closed
 Hohmann's
-Trail Closed
-Lone Tree
 Trail Closed
 Lower Elk Ridge
 Trail Closed
