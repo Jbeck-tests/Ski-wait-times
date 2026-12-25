@@ -363,6 +363,7 @@ Trail Name
 Status
 119
 Trail Open
+Groomed
 25th St.
 Trail Open
 3 Skis
@@ -416,6 +417,7 @@ Trail Open
 Groomed
 Lo Fro Zone
 Trail Open
+Groomed
 Lower Moose Mound
 Trail Open
 Moose Mound
@@ -506,10 +508,12 @@ Trail Open
 Groomed
 Porky Face
 Trail Open
+Groomed
 Powderhound Bowl
 Trail Open
 Rainer's Run
 Trail Open
+Groomed
 The Flank
 Trail Open
 Surprise
@@ -562,6 +566,7 @@ Twist & Shout
 Trail Open
 Upper Bear Springs
 Trail Open
+Groomed
 Upper Elk Ridge
 Trail Open
 Groomed
