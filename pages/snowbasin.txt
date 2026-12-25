@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-27°F
+26°F
 0
 Search Site
 Book Now
@@ -55,17 +55,17 @@ Base
 
 25°F
 
-Cloudy
-Wind 12 mph SW
+Mostly Cloudy
+Wind 12 mph W
 Mid Mountain
 
-27°F
+26°F
 
-Cloudy
-Wind 5 mph NE
+Mostly Cloudy
+Wind 6 mph SE
 Lens Recommendation
 
-AMP Ice Chrome (React)
+AMP LS Bronze Chrome (Shield)
 
 Forecast 
 Previous Day
@@ -80,10 +80,10 @@ Low
 
 19°F
 
-Cloudy
+Mostly Cloudy
 Wind
 
-12 mph SW
+12 mph W
 
 Saturday 26th
 High
