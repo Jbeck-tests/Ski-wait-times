@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 1 minutes ago
+Updated 6 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,17 +16,17 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-23
+28
 °F
 °C
 
 CLOUDY
 
-H: 22°F / L: 21°F
+H: 24°F / L: 14°F
 
-Wind Chill: 23°F
+Wind Chill: 21°F
 
-Wind: 0mph SSE
+Wind: 7mph SW
 
 28
 IN
@@ -40,32 +40,32 @@ Season Total: 65"
 
 Last 24 Hour: 0"
 
-Last 48 Hour: 4"
+Last 48 Hour: 0"
 
 Base Forecast
-FRI, DEC 25
-
-H: 24°F / L: 14°F
-
-Wind: 14mph
-
-Skies: Windy. Partly Cloudy
-
 SAT, DEC 26
 
 H: 27°F / L: 22°F
 
-Wind: 10mph
+Wind: 12mph
 
-Skies: Windy. Snow and Wind
+Skies: Windy. Windy
 
 SUN, DEC 27
 
-H: 23°F / L: 19°F
+H: 24°F / L: 20°F
 
-Wind: 10mph
+Wind: 9mph
 
-Skies: Snow. Clear
+Skies: Partly Cloudy. Clear
+
+MON, DEC 28
+
+H: 34°F / L: 26°F
+
+Wind: 9mph
+
+Skies: Partly Cloudy. Cloudy
 
 0" - 0"
 NEW SNOW
@@ -74,23 +74,22 @@ Mid-Mountain
 
 0"
 TODAY
-4"
+0"
 2-DAY
-6"
+4"
 3-DAY
 65"
 SEASON TOTAL
 65"
-103 / 209
+106 / 209
 OPEN TRAILS
-50 / 209
+53 / 209
 GROOMED RUNS
-24 / 32
+25 / 32
 OPEN LIFTS
 DAILY MESSAGE
 
-Mostly sunny, with a high near 23. Wind chill values as low as -7. West wind around 7 mph.
-Santa Claus visits today! Catch him at the Snow Park Lodge base area from 9:00-11:00 AM and Silver Lake Lodge from 12:00-1:30 PM
+Mostly cloudy, with a high near 25 today. Be the first to know! Sign up for text alerts to get the most up-to-date mountain information. Download the Ikon Pass App to receive fresh powder alerts, weather updates, parking area alerts, and skier capacity updates!
 
 MORE RESOURCES
 Chairlift Wait Times
@@ -113,7 +112,7 @@ BIG DUTCH PEAK
 BALD EAGLE MOUNTAIN
 HAIL PEAK
 LIFTS
-24/32 OPEN
+25/32 OPEN
 SHOW CLOSED
 BALD MOUNTAIN
 
@@ -305,7 +304,7 @@ CROWN POINT
 
 9:00 AM—4:00 PM
 
-CLOSED
+SCHEDULED
 
 HOMESTAKE EXPRESS
 
@@ -334,7 +333,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-103/209 OPEN
+106/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -583,7 +582,7 @@ OPEN
 
 CORNER STONE
 
-CLOSED
+OPEN
 
 DART
 
@@ -1165,7 +1164,7 @@ CLOSED
 
 SURE THING
 
-CLOSED
+LOWER OPEN
 
 TO THE MAX
 
@@ -1211,7 +1210,7 @@ CLOSED
 
 KIMBERLY
 
-CLOSED
+OPEN
 
 KNOW YOU DON'T
 
@@ -1368,13 +1367,13 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
 CHILDREN'S CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1397,7 +1396,7 @@ EMPIRE CANYON
 
 CHUTE ELEVEN
 
-OPEN
+SCHEDULED
 
 11:00 AM—6:00 PM
 
@@ -1447,7 +1446,7 @@ SCHEDULED
 
 THE STICKY WICKET
 
-OPEN
+SCHEDULED
 
 11:30 AM—6:00 PM
 
@@ -1455,7 +1454,7 @@ SNOW PARK
 
 CARPENTER CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1473,13 +1472,13 @@ SCHEDULED
 
 EDGAR'S APRÈS
 
-OPEN
+SCHEDULED
 
 11:30 AM—5:30 PM
 
 SNOW PARK RESTAURANT
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:30 PM
 
@@ -1494,7 +1493,7 @@ EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1510,7 +1509,7 @@ SILVER LAKE
 
 SIGNATURES AT SILVER LAKE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
@@ -1518,25 +1517,25 @@ SNOW PARK
 
 DEER VALLEY CHALET
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 DEER VALLEY NEXTGEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
 DEER VALLEY STORE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—8:00 PM
 
@@ -1556,7 +1555,7 @@ SCHEDULED
 
 SKIER SERVICES CONTACT CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1576,7 +1575,7 @@ EAST VILLAGE
 
 DEER VALLEY EAST VILLAGE SKIER SERVICES
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1600,7 +1599,7 @@ SNOW PARK
 
 CHAMPION TUNE & REPAIR
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 

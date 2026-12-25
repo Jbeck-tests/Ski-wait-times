@@ -61,34 +61,50 @@ Base Depth
 48"
 LIFT STATUS
 
-Last updated: Thursday 04:00 PM
+Last updated: Friday 01:00 AM
 
 Lifts Open
-4
+0
 
 of 8
 
 Lifts Closed
 
-3 of 8
+8 of 8
 
 Show legend
 
 Caterpillar
 
+9:00 AM - 4:00 PM
+
 Crest 6
+
+9:00 AM - 9:00 PM
 
 Explorer
 
+9:00 AM - 9:00 PM
+
 Great Western Express
+
+9:00 AM - 4:00 PM
 
 Majestic
 
+9:00 AM - 9:00 PM
+
 Milly Express
+
+9:00 AM - 8:00 PM
 
 Porcupine
 
+9:00 AM - 4:00 PM
+
 Snake Creek
+
+9:00 AM - 8:30 PM
 
 TRAIL STATUS
 
@@ -291,7 +307,7 @@ Bone Zone
 ROAD CONDITIONS
 SR-190 (Cardiff Fork to Brighton) (EB)
 
-Last updated: Thursday 04:10 PM
+Last updated: Friday 05:17 AM
 
 Conditions
 Dry
