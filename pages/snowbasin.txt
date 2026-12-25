@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-24°F
+22°F
 0
 Search Site
 Book Now
@@ -59,10 +59,10 @@ Cloudy with Moderate/Heavy Snowfall
 Wind 11 mph SW
 Mid Mountain
 
-24°F
+22°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 7 mph E
+Wind 7 mph W
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -257,7 +257,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-100 / 115 Trails Open
+101 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -267,6 +267,8 @@ Status
 Trail Name
 Status
 Easter Bowl Gate
+Trail Open
+Flank Gate
 Trail Open
 Lone Tree Gate
 Trail Open
@@ -282,8 +284,6 @@ The Burn Gate
 Trail Open
 Tram Gate
 Trail Open
-Flank Gate
-Trail Closed
 Lower Mt Ogden Bowl Gate
 Trail Closed
 Middle Bowl Cirque Gate
@@ -514,9 +514,9 @@ Trail Open
 Rainer's Run
 Trail Open
 Groomed
-Surprise
-Trail Closed
 The Flank
+Trail Open
+Surprise
 Trail Closed
 Strawberry
 Toggle accordion
