@@ -61,7 +61,7 @@ Base Depth
 48"
 LIFT STATUS
 
-Last updated: Friday 01:00 AM
+Last updated: Friday 08:36 AM
 
 Lifts Open
 0
@@ -108,7 +108,7 @@ Snake Creek
 
 TRAIL STATUS
 
-Last updated: Thursday 11:23 AM
+Last updated: Friday 08:36 AM
 
 Trails Open
 64
@@ -335,7 +335,7 @@ Bottom of Milly Lift
 
 UPHILL TRAVEL
 
-Last updated: Thursday 11:23 AM
+Last updated: Friday 08:36 AM
 
 Uphill Travel Status
 
