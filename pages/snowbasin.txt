@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-27°F
+26°F
 0
 Search Site
 Book Now
@@ -59,10 +59,10 @@ Mostly Cloudy
 Wind 12 mph W
 Mid Mountain
 
-27°F
+26°F
 
 Mostly Cloudy
-Wind 4 mph SE
+Wind 2 mph E
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -274,8 +274,6 @@ Lone Tree Gate
 Trail Open
 Lower Demoisy Gate
 Trail Open
-Lower Mt Ogden Bowl Gate
-Trail Open
 Lower Sister's Gate
 Trail Open
 Middle Bowl Cirque Gate
@@ -290,6 +288,8 @@ Upper Mt Ogden Bowl Gate
 Trail Open
 Upper Sister's Gate
 Trail Open
+Lower Mt Ogden Bowl Gate
+Trail Closed
 Needles Ridge Gate
 Trail Closed
 Silicone Gate
