@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-28°F
+25°F
 0
 Search Site
 Book Now
@@ -53,16 +53,16 @@ Season
 Conditions
 Base
 
-23°F
+25°F
 
 Cloudy
 Wind 12 mph SW
 Mid Mountain
 
-28°F
+25°F
 
 Cloudy
-Wind 11 mph S
+Wind 3 mph S
 Lens Recommendation
 
 AMP Ice Chrome (React)
