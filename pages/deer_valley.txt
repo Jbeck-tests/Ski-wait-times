@@ -24,9 +24,9 @@ MOSTLY CLOUDY
 
 H: 24°F / L: 14°F
 
-Wind Chill: 20°F
+Wind Chill: 18°F
 
-Wind: 8mph SSW
+Wind: 11mph SSW
 
 28
 IN
@@ -248,7 +248,7 @@ VULCAN EXPRESS
 
 9:15 AM—3:45 PM
 
-SCHEDULED
+OPEN
 
 PIOCHE POINT
 
