@@ -129,37 +129,37 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-14°/28°
+13°/28°
 Friday
 
 Light Snow Likely
 
-22°/31°
+22°/29°
 Saturday
 
-Partly Sunny
+Mostly Sunny
 
-15°/28°
+14°/26°
 Sunday
 
 Chance Light Snow then Partly Sunny
 
-21°/35°
+22°/35°
 Monday
 
 Mostly Sunny
 
-21°/34°
+23°/32°
 Tuesday
 
 Partly Sunny
 
-27°/33°
+28°/33°
 Wednesday
 
-Light Snow
+Light Snow Likely
 
-27°/35°
+26°/34°
 Thursday
 
 Snow Likely
