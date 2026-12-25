@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-25°F
+27°F
 0
 Search Site
 Book Now
@@ -59,10 +59,10 @@ Cloudy
 Wind 12 mph SW
 Mid Mountain
 
-25°F
+27°F
 
 Cloudy
-Wind 3 mph S
+Wind 5 mph NE
 Lens Recommendation
 
 AMP Ice Chrome (React)

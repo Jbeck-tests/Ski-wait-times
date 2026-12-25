@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -47,9 +47,9 @@ SAT, DEC 26
 
 H: 27°F / L: 22°F
 
-Wind: 12mph
+Wind: 11mph
 
-Skies: Windy. Windy
+Skies: Windy. Snow and Wind
 
 SUN, DEC 27
 
@@ -57,7 +57,7 @@ H: 24°F / L: 20°F
 
 Wind: 9mph
 
-Skies: Partly Cloudy. Clear
+Skies: Snow. Clear
 
 MON, DEC 28
 
