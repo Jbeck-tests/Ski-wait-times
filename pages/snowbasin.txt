@@ -53,17 +53,17 @@ Base
 
 19°F
 
-Partly Cloudy
+Mostly Cloudy
 Wind 11 mph SW
 Mid Mountain
 
 23°F
 
-Partly Cloudy
+Mostly Cloudy
 Wind 1 mph S
 Lens Recommendation
 
-AMP LS Red Chrome (Ambit)
+AMP LS Bronze Chrome (Shield)
 
 Forecast 
 Previous Day
@@ -72,13 +72,13 @@ Extended Forecast (NOAA)
 Today
 High
 
-27°F
+28°F
 
 Low
 
 18°F
 
-Partly Cloudy
+Mostly Cloudy
 Wind
 
 11 mph SW
@@ -86,25 +86,25 @@ Wind
 Sunday 27th
 High
 
-28°F
+30°F
 
 Low
 
-16°F
+18°F
 
 Mostly Cloudy
 Wind
 
-8 mph W
+7 mph W
 
 Monday 28th
 High
 
-28°F
+30°F
 
 Low
 
-16°F
+18°F
 
 Partly Cloudy
 Wind
@@ -114,11 +114,11 @@ Wind
 Tuesday 29th
 High
 
-30°F
+28°F
 
 Low
 
-19°F
+21°F
 
 Mostly Cloudy
 Wind
@@ -132,12 +132,12 @@ High
 
 Low
 
-23°F
+21°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-9 mph E
+8 mph E
 
 Thursday 31st
 High
@@ -151,12 +151,12 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-12 mph SE
+11 mph SE
 
 Friday 1st
 High
 
-34°F
+36°F
 
 Low
 
@@ -165,7 +165,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-4 mph E
+7 mph E
 
 Lifts
 
@@ -608,7 +608,7 @@ Availability
 
 Parking inventory is updated on weekends and holidays during the winter only. During the summer period, parking is abundant and is not expected to reach capacity.
 
-50% Full
+60% Full
 
 Empty
 Filling Up
