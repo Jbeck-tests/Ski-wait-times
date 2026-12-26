@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 1 minutes ago
+Updated 4 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,7 +16,7 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-28
+27
 °F
 °C
 
@@ -24,9 +24,9 @@ SUNNY
 
 H: 27°F / L: 23°F
 
-Wind Chill: 16°F
+Wind Chill: 14°F
 
-Wind: 17mph SSE
+Wind: 19mph SSE
 
 28
 IN
@@ -47,13 +47,13 @@ SUN, DEC 27
 
 H: 25°F / L: 21°F
 
-Wind: 8mph
+Wind: 9mph
 
 Skies: Partly Cloudy. Clear
 
 MON, DEC 28
 
-H: 33°F / L: 25°F
+H: 33°F / L: 24°F
 
 Wind: 10mph
 
@@ -65,7 +65,7 @@ H: 26°F / L: 22°F
 
 Wind: 13mph
 
-Skies: Cloudy. Windy
+Skies: Mostly Cloudy. Windy
 
 1" - 1"
 NEW SNOW
@@ -271,7 +271,7 @@ EMPIRE EXPRESS
 
 9:00 AM—3:00 PM
 
-OPEN
+SCHEDULED
 
 LITTLE BALDY PEAK
 
@@ -279,7 +279,7 @@ JORDANELLE EXPRESS GONDOLA
 
 9:00 AM—4:15 PM
 
-OPEN
+WEATHER HOLD
 
 MOUNTAINEER EXPRESS
 
@@ -1362,7 +1362,7 @@ OPEN
 
 SKI RACING
 
-OPEN
+SCHEDULED
 
 11:00 AM—3:00 PM
 
@@ -1405,7 +1405,7 @@ OPEN
 
 CUSHING'S CABIN
 
-OPEN
+SCHEDULED
 
 9:00 AM—3:00 PM
 
@@ -1504,7 +1504,7 @@ EMPIRE CANYON
 
 DEER VALLEY MERCANTILE AT EMPIRE
 
-OPEN
+SCHEDULED
 
 10:00 AM—3:00 PM
 
