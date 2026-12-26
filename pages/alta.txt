@@ -1,7 +1,7 @@
 SKI
 STAY
 SHOP
-Road: Open|Parking: Reservation Req
+Road: Open|Parking: Available
 MOUNTAIN OPERATIONS
 LIFT AND
 TERRAIN STATUS
@@ -75,7 +75,7 @@ HIGH TRAVERSE
 via Collins
 	
 
-Open
+Closed
 	
 MAIN STREET
 	
@@ -92,7 +92,7 @@ BACKSIDE
 via Collins
 	
 
-Open
+Closed
 	
 EBT/EAST BALDY TRAVERSE
 via Sugarloaf
