@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,17 +16,17 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-27
+28
 °F
 °C
 
 SUNNY
 
-H: 27°F / L: 22°F
+H: 27°F / L: 23°F
 
-Wind Chill: 14°F
+Wind Chill: 16°F
 
-Wind: 19mph S
+Wind: 16mph SSE
 
 28
 IN
@@ -47,7 +47,7 @@ SUN, DEC 27
 
 H: 25°F / L: 21°F
 
-Wind: 9mph
+Wind: 8mph
 
 Skies: Partly Cloudy. Clear
 
@@ -55,7 +55,7 @@ MON, DEC 28
 
 H: 33°F / L: 25°F
 
-Wind: 9mph
+Wind: 10mph
 
 Skies: Partly Cloudy. Cloudy
 
@@ -1608,7 +1608,7 @@ OPEN
 
 JORDANELLE TICKET OFFICE
 
-OPEN
+SCHEDULED
 
 8:30 AM—2:00 PM
 
