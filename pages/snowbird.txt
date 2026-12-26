@@ -1,6 +1,6 @@
 Skip To Footer Navigation
-0"
-18°
+3"
+11°
 Menu
 Resort Status Update:
 
@@ -73,35 +73,35 @@ Mountain Report
 > View full mountain report
 Overnight (4 pm - 9 am)
 
-0"
+3"
 
 24 Hour
 
-0"
+3"
 
 Base Depth
 
-59"
+62"
 
 Season Total
 
-158"
+161"
 
-December 25, 2026 - 04:03 pm
+December 26, 2026 - 05:55 am
 
 Resort Update: 
 
-ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting. 
+ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting.   
 
 Mountain Report: 
 
-Merry Christmas Birders, and happy Friday! What do you know; Santa skipped his visit to the Bird this last night (unsure if the GTMB energy really aligns with him). Luckily, we have good old El Nino to rely on. We're expecting a nice refresh of 2-6" through the afternoon and into tonight. You heard it here first; the Bird freakin' ROCKED the naughty list. Disrespectfully steep, notoriously difficult, generally ungroomed? Check, check, and check. 
+Good morning Birders! I hope you all enjoyed your holidays. It's stacking up to be a magnificent Saturday at the Bird. Just as scheduled, clouds came in late yesterday and delivered a nice 3 inches after we closed. Santa was a little late delivering us some fresh snow on Christmas but I'm pretty sure he was busy skiing yesterday. Better late than never. To top it off, we're expecting mostly sunny skies, gentle wind, and a high of 34 degrees today. It's going to be an exquisite bluebird day with a cruisy layer of fresh snow to enjoy. 
 
-Speaking of naughty lists, the mountain was skiing offensively well yesterday. I spent my day skiing soft bumps and drifted snow through the trees; eyes peeled for elusive powder patches. Groomers are notably silky and take an edge great after our last few snowfalls. We will see growing cloud cover and temperatures dropping this afternoon as snow begins to fly. 
+True talk: Is 3 inches really enough? It all comes down to where and how you ride it. This fresh dusting is sitting on a smooth wind-buff base I've been riding all week, which makes for some ultra surfy skiing today. We're talking widespread bouncy turns all over the mountain and, if you pick your lines well, even some face shots. Hunt around the right stashes and it may feel even deeper than it is. 
 
-If you haven't had your holiday photos taken yet, Santa will be in the Cliff Lodge again today from 1-4 pm. We're anticipating having quite a bit of company on headed into this weekend, so be sure to carpool or hop on the ski bus for the smoothest LCC travel experience. Check the Snowbird app for carpool rewards and prizes.
+We're anticipating having a bit of company headed into this weekend, so be sure to carpool or hop on the ski bus for the smoothest LCC travel experience. Check the Snowbird app for carpool rewards and prizes. 
 
-GMTB
+Give. Me. The. Bird. 
 
 > View full mountain report
 
@@ -111,7 +111,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-1
+0
 /14
 Open Lifts
 
@@ -129,40 +129,40 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-13°/28°
-Friday
-
-Light Snow Likely
-
-22°/29°
+21°/30°
 Saturday
 
 Mostly Sunny
 
-14°/26°
+14°/27°
 Sunday
 
-Chance Light Snow then Partly Sunny
+Chance Light Snow then Mostly Sunny
 
-22°/35°
+20°/35°
 Monday
 
 Mostly Sunny
 
-23°/32°
+21°/32°
 Tuesday
 
 Partly Sunny
 
-28°/33°
+28°/34°
 Wednesday
 
 Light Snow Likely
 
-26°/34°
+26°/35°
 Thursday
 
 Snow Likely
+
+23°/34°
+Friday
+
+Light Snow Likely
 
 Webcams
 > View all webcams
@@ -183,7 +183,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-1
+0
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -220,7 +220,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-1 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	

@@ -4,17 +4,13 @@ Accept All Cookies
 Reject All But Strictly Necessary Cookies
 Manage Cookie Settings
 Skip to main content
-NIGHT OPERATIONS UPDATE
-
-Night Riding will not operate on December 24 or 25 as our team takes time to celebrate the holidays. We'll welcome you back under the lights on December 26, with Night Riding resuming as scheduled.
-
 Brighton Resort
 Ski & Ride
 Things To Do
 Plan & Discover
 Host An Event
 Open conditions trails menu
-0"
+5"
 Snow
 Home
 Conditions
@@ -36,32 +32,32 @@ WINTER PARKING & RESERVATIONS
 
 SNOW CONDITIONS
 Brighton
-0"
+5"
 
 Snow 24 Hrs.
 
 Snow Overnight
 
-0"
+5"
 
 Snow 12 Hrs.
 
-0"
+5"
 
 Snow 7 Days
 
-15"
+20"
 
 Snow Season Total
 
-150"
+155"
 
 Base Depth
 
-48"
+49"
 LIFT STATUS
 
-Last updated: Friday 04:00 PM
+Last updated: Saturday 01:00 AM
 
 Lifts Open
 0
@@ -70,25 +66,41 @@ of 8
 
 Lifts Closed
 
-7 of 8
+8 of 8
 
 Show legend
 
 Caterpillar
 
+9:00 AM - 4:00 PM
+
 Crest 6
+
+9:00 AM - 9:00 PM
 
 Explorer
 
+9:00 AM - 9:00 PM
+
 Great Western Express
+
+9:00 AM - 4:00 PM
 
 Majestic
 
+9:00 AM - 9:00 PM
+
 Milly Express
+
+9:00 AM - 8:00 PM
 
 Porcupine
 
+9:00 AM - 4:00 PM
+
 Snake Creek
+
+9:00 AM - 8:30 PM
 
 TRAIL STATUS
 
@@ -291,10 +303,10 @@ Bone Zone
 ROAD CONDITIONS
 SR-190 (Cardiff Fork to Brighton) (EB)
 
-Last updated: Friday 05:17 AM
+Last updated: Saturday 02:57 AM
 
 Conditions
-Dry
+Snow Covered
 Weather
 Fair
 Restriction

@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-22°F
+15°F
 0
 Search Site
 Book Now
@@ -15,19 +15,17 @@ Safety
 Operating Hours: 9am - 4pm
 Christmas Day (12/25): 10am - 4pm
 
-Merry Christmas and Happy Holidays!
+Today, Saturday, Dec. 26, we're skiing wall to wall for the holiday weekend! We are back to our normal operating hours and lifts will start loading at 9 AM. It remains cold up here, so bundle up. The low temps continue to keep the snow light and fluffy and perfect for some holiday weekend runs with your crew.
 
-Friday, Dec. 25, it's Christmas Day and we're skiing wall to wall! Lifts will open at 10 a.m. today to give our staff and guests a little extra time with their loved ones. It’s cold up here, so bundle up. The low temps have kept the snow light and fluffy and perfect for some holiday runs with your crew.
-
-We're expecting some light snow starting later in the afternoon and continuing on and off through the weekend. This paired with cool temps will keep conditions great throughout the holiday weekend.
+We anticipate continued light snow on and off through the weekend. This paired with the cool temps will keep conditions great, so come up and enjoy the mountain.
 
 Ski smart, shred happy! Respect closures and stick to open terrain.
 
 Check the lift and trail key below for what's open and closed.
 
-Last Updated Dec 24, 10:01 PM MT
+Last Updated Dec 25, 7:46 PM MT
 
-Last Updated: Dec 25 5:12 AM MT
+Last Updated: Dec 26 5:46 AM MT
 
 Snow Report
 Overnight
@@ -53,19 +51,19 @@ Season
 Conditions
 Base
 
-21°F
+18°F
 
-Cloudy with Moderate/Heavy Snowfall
-Wind 9 mph SW
+Partly Cloudy
+Wind 8 mph W
 Mid Mountain
 
-22°F
+15°F
 
-Cloudy with Moderate/Heavy Snowfall
-Wind 0 mph E
+Partly Cloudy
+Wind 1 mph SW
 Lens Recommendation
 
-AMP Aurora Green Chrome (Ambit)
+AMP LS Red Chrome (Ambit)
 
 Forecast 
 Previous Day
@@ -78,26 +76,12 @@ High
 
 Low
 
-19°F
-
-Cloudy with Moderate/Heavy Snowfall
-Wind
-
-11 mph SW
-
-Saturday 26th
-High
-
-27°F
-
-Low
-
 18°F
 
-Mostly Sunny
+Partly Cloudy
 Wind
 
-9 mph W
+8 mph W
 
 Sunday 27th
 High
@@ -108,10 +92,10 @@ Low
 
 16°F
 
-Cloudy with Moderate/Heavy Snowfall
+Mostly Cloudy
 Wind
 
-1 mph S
+8 mph W
 
 Monday 28th
 High
@@ -120,7 +104,7 @@ High
 
 Low
 
-14°F
+16°F
 
 Partly Cloudy
 Wind
@@ -130,16 +114,16 @@ Wind
 Tuesday 29th
 High
 
-28°F
+30°F
 
 Low
 
-21°F
+19°F
 
 Mostly Cloudy
 Wind
 
-4 mph E
+7 mph E
 
 Wednesday 30th
 High
@@ -167,7 +151,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-9 mph SE
+12 mph SE
 
 Friday 1st
 High
@@ -176,7 +160,12 @@ High
 
 Low
 
-34°F
+32°F
+
+Cloudy with Moderate/Heavy Snowfall
+Wind
+
+4 mph E
 
 Lifts
 
@@ -535,6 +524,7 @@ Trail Name
 Status
 Coyote Bowl
 Trail Open
+Groomed
 Gordon's
 Trail Open
 Gordon's Gully
