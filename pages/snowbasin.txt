@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-17°F
+18°F
 0
 Search Site
 Book Now
@@ -57,10 +57,10 @@ Partly Cloudy
 Wind 12 mph SW
 Mid Mountain
 
-17°F
+18°F
 
 Partly Cloudy
-Wind 0 mph
+Wind 1 mph SW
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -255,7 +255,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-100 / 115 Trails Open
+102 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -264,6 +264,8 @@ Trail Name
 Status
 Trail Name
 Status
+Easter Bowl Gate
+Trail Open
 Lone Tree Gate
 Trail Open
 Lower Demoisy Gate
@@ -274,27 +276,25 @@ Lower Sister's Gate
 Trail Open
 Mt Ogden Road Gate
 Trail Open
+No Name Peak Gate
+Trail Open
+The Burn Gate
+Trail Open
 Tram Gate
 Trail Open
 Upper Sister's Gate
 Trail Open
-Easter Bowl Gate
-Trail Closed
 Flank Gate
 Trail Closed
 Middle Bowl Cirque Gate
 Trail Closed
 Needles Ridge Gate
 Trail Closed
-No Name Peak Gate
-Trail Closed
 Silicone Gate
 Trail Closed
 Sister's Ridge Gate
 Trail Closed
 Surprise Gate
-Trail Closed
-The Burn Gate
 Trail Closed
 The Wallow
 Trail Closed
@@ -380,6 +380,8 @@ Trail Open
 Boardwalk
 Trail Open
 Groomed
+Bobcat Ridge
+Trail Open
 Bullwinkle
 Trail Open
 Groomed
@@ -486,8 +488,6 @@ Groomed
 Women's GS
 Trail Open
 Becker Face
-Trail Closed
-Bobcat Ridge
 Trail Closed
 Squirrel
 Trail Closed
@@ -597,18 +597,18 @@ Terrain Parks
 Toggle accordion
 Trail Name
 Status
-Orson's
-Trail Open
 Blue Grouse
-Trail Closed
+Trail Open
 Littlecat Terrain Park
+Trail Open
+Orson's
 Trail Closed
 Parking
 Availability
 
 Parking inventory is updated on weekends and holidays during the winter only. During the summer period, parking is abundant and is not expected to reach capacity.
 
-40% Full
+50% Full
 
 Empty
 Filling Up

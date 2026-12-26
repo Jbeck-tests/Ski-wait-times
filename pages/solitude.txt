@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,7 +16,7 @@ WEATHER
 4 inches of new snow since lifts closed
 
 MID-MOUNTAIN
-22
+26
 °F
 °C
 
@@ -24,7 +24,7 @@ CLEAR
 
 H: 30°F / L: 22°F
 
-Wind Chill: 22°F
+Wind Chill: 26°F
 
 Wind: 0mph N
 
@@ -65,7 +65,7 @@ H: 27°F / L: 23°F
 
 Wind: 12mph
 
-Skies: Cloudy. Cloudy
+Skies: Cloudy. Mostly Cloudy
 
 --" - --"
 NEW SNOW
