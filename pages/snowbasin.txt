@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-31°F
+30°F
 0
 Search Site
 Book Now
@@ -57,10 +57,10 @@ Mostly Cloudy
 Wind 12 mph SW
 Mid Mountain
 
-31°F
+30°F
 
 Mostly Cloudy
-Wind 6 mph E
+Wind 6 mph SE
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -626,7 +626,7 @@ Uphill Status
 
 When indicated as open, the Morning Route is open from 4am to 8am and the Daytime Route is open from 9am to 3pm.
 
-Morning Route	CLOSED
+Morning Route	LIMITED
 Daytime Route	CLOSED
 Access Gates Safety Information
 Toggle accordion
