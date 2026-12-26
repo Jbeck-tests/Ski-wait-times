@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-30°F
+29°F
 0
 Search Site
 Book Now
@@ -57,10 +57,10 @@ Mostly Cloudy
 Wind 12 mph SW
 Mid Mountain
 
-30°F
+29°F
 
 Mostly Cloudy
-Wind 6 mph SE
+Wind 3 mph SW
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -178,7 +178,7 @@ Low
 
 Lifts
 
-13 / 13 Lifts Open
+12 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -188,7 +188,7 @@ Allen Peak Tram
  
 Tram
 	
-Lift Open
+Lift Closed
 	9:00 AM – 3:30 PM
 Needles Gondola	
  
@@ -297,8 +297,6 @@ The Wallow
 Trail Open
 Tram Gate
 Trail Open
-Upper Sister's Gate
-Trail Open
 Needles Ridge Gate
 Trail Closed
 Silicone Gate
@@ -308,6 +306,8 @@ Trail Closed
 Surprise Gate
 Trail Closed
 Upper Mt Ogden Bowl Gate
+Trail Closed
+Upper Sister's Gate
 Trail Closed
 John Paul
 Toggle accordion
