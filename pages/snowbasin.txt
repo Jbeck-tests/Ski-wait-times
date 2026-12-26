@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-22°F
+23°F
 0
 Search Site
 Book Now
@@ -51,16 +51,16 @@ Season
 Conditions
 Base
 
-18°F
+19°F
 
 Partly Cloudy
-Wind 12 mph SW
+Wind 11 mph SW
 Mid Mountain
 
-22°F
+23°F
 
 Partly Cloudy
-Wind 1 mph N
+Wind 1 mph SE
 Lens Recommendation
 
 AMP LS Red Chrome (Ambit)
@@ -81,7 +81,7 @@ Low
 Partly Cloudy
 Wind
 
-12 mph SW
+11 mph SW
 
 Sunday 27th
 High
@@ -284,6 +284,8 @@ No Name Peak Gate
 Trail Open
 The Burn Gate
 Trail Open
+The Wallow
+Trail Open
 Tram Gate
 Trail Open
 Upper Sister's Gate
@@ -295,8 +297,6 @@ Trail Closed
 Sister's Ridge Gate
 Trail Closed
 Surprise Gate
-Trail Closed
-The Wallow
 Trail Closed
 Upper Mt Ogden Bowl Gate
 Trail Closed
