@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 1 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,7 +16,7 @@ WEATHER
 4 inches of new snow since lifts closed
 
 MID-MOUNTAIN
-26
+25
 °F
 °C
 
@@ -24,7 +24,7 @@ CLEAR
 
 H: 30°F / L: 22°F
 
-Wind Chill: 26°F
+Wind Chill: 25°F
 
 Wind: 0mph N
 
@@ -81,7 +81,7 @@ TODAY
 119"
 SEASON TOTAL
 119"
-63 / 82
+66 / 82
 OPEN TRAILS
 8 / 9
 OPEN LIFTS
@@ -180,7 +180,7 @@ HONEYCOMB RETURN
 OPEN
 
 TRAILS
-63/82 OPEN
+66/82 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -501,7 +501,7 @@ OPEN
 
 BOUNDARY CHUTES
 
-CLOSED
+OPEN
 
 BUCKEYE JUNIOR
 
@@ -509,7 +509,7 @@ OPEN
 
 CRYSTAL POINT
 
-CLOSED
+OPEN
 
 HERE BE DRAGONS
 
@@ -529,7 +529,7 @@ CLOSED
 
 NO MAN'S LAND
 
-CLOSED
+OPEN
 
 PRINCE OF WALES
 

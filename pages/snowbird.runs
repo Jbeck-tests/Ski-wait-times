@@ -17,13 +17,13 @@ run	Carbonate	open	black
 run	Cat Crew Cutoff	open	blue	
 run	Come From Behind Gully	open	black	
 run	Creek Road	open	green	1
-run	Defiance Ledge	closed	black-2	
+run	Defiance Ledge	open	black-2	
 run	Easy Street	open	green	
 run	Elbow Proper	open	blue	1
 run	Election	open	blue	1
 run	Exit Gully	open	black-2	
 run	Fields Cutoff	open	blue	1
-run	Figure 8 Bowl	closed	black-2	
+run	Figure 8 Bowl	open	black-2	
 run	Fluffy Bunny	open	black	1
 run	Gad 2 Return	open	black	
 run	Gad Chutes	open	black-2	
@@ -68,7 +68,7 @@ run	S.T.H.	open	black
 run	Shireen	open	black	
 run	Sneaky Pete	open	black	
 run	Ted's Bowl	open	black	
-run	Temptation Chutes	closed	black-2	
+run	Temptation Chutes	open	black-2	
 run	The Fin	open	black-2	
 run	Thunder Alley	open	black	
 run	Thunder Bowl	open	black-2	
