@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,15 +16,15 @@ WEATHER
 4 inches of new snow since lifts closed
 
 MID-MOUNTAIN
-27
+26
 °F
 °C
 
-CLEAR
+PARTLY CLOUDY
 
 H: 30°F / L: 22°F
 
-Wind Chill: 27°F
+Wind Chill: 26°F
 
 Wind: 0mph N
 
@@ -45,7 +45,7 @@ Last 48 Hour: 5"
 Mid-Mountain Forecast
 SUN, DEC 27
 
-H: 24°F / L: 18°F
+H: 25°F / L: 18°F
 
 Wind: 7mph
 
@@ -61,9 +61,9 @@ Skies: Partly Cloudy. Cloudy
 
 TUE, DEC 29
 
-H: 27°F / L: 23°F
+H: 26°F / L: 23°F
 
-Wind: 12mph
+Wind: 11mph
 
 Skies: Cloudy. Mostly Cloudy
 

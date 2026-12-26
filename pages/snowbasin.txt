@@ -255,7 +255,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-102 / 115 Trails Open
+104 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -265,6 +265,8 @@ Status
 Trail Name
 Status
 Easter Bowl Gate
+Trail Open
+Flank Gate
 Trail Open
 Lone Tree Gate
 Trail Open
@@ -286,8 +288,6 @@ Tram Gate
 Trail Open
 Upper Sister's Gate
 Trail Open
-Flank Gate
-Trail Closed
 Needles Ridge Gate
 Trail Closed
 Silicone Gate
@@ -512,9 +512,9 @@ Trail Open
 Rainer's Run
 Trail Open
 Groomed
-Surprise
-Trail Closed
 The Flank
+Trail Open
+Surprise
 Trail Closed
 Strawberry
 Toggle accordion
@@ -549,6 +549,8 @@ Groomed
 Middle Bowl Cirque
 Trail Open
 Moonshine Bowl
+Trail Open
+Sister's Bowl
 Trail Open
 Smokey's
 Trail Open
@@ -588,8 +590,6 @@ Trail Closed
 Lower Elk Ridge
 Trail Closed
 Needles Cirque
-Trail Closed
-Sister's Bowl
 Trail Closed
 Wolverine
 Trail Closed
