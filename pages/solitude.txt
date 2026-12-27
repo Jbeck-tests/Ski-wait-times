@@ -42,9 +42,9 @@ Last 48 Hour: 4"
 Mid-Mountain Forecast
 MON, DEC 28
 
-H: 36°F / L: 25°F
+H: 36°F / L: 24°F
 
-Wind: 10mph
+Wind: 9mph
 
 Skies: Mostly Cloudy. Cloudy
 
@@ -114,19 +114,19 @@ LINK
 
 8:00 AM—4:00 PM
 
-SCHEDULED
+OPEN
 
 MOONBEAM EXPRESS
 
 8:00 AM—4:00 PM
 
-SCHEDULED
+OPEN
 
 MAGIC CARPET
 
 8:00 AM—4:00 PM
 
-SCHEDULED
+OPEN
 
 SOLI PARKS TOW
 
@@ -154,7 +154,7 @@ APEX EXPRESS
 
 8:00 AM—4:00 PM
 
-SCHEDULED
+OPEN
 
 SUNRISE
 
