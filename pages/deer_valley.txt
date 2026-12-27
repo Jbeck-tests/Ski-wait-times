@@ -55,7 +55,7 @@ TUE, DEC 29
 
 H: 27°F / L: 22°F
 
-Wind: 13mph
+Wind: 14mph
 
 Skies: Mostly Cloudy. Windy
 
@@ -1614,7 +1614,7 @@ OPEN
 
 JORDANELLE TICKET OFFICE
 
-OPEN
+SCHEDULED
 
 8:00 AM—2:00 PM
 
@@ -1687,4 +1687,4 @@ Park City, UT 84060
 ©2026 Deer Valley Resort
 Alterra Mountain Company
 Privacy Policy	Terms of Service	Photo Upload Terms of Use	Accessibility	
-Cookie Settings
+Your Privacy Choices

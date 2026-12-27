@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,7 +13,7 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-20
+22
 °F
 °C
 
@@ -21,7 +21,7 @@ SUNNY
 
 H: 25°F / L: 18°F
 
-Wind Chill: 20°F
+Wind Chill: 22°F
 
 Wind: 0mph N
 
@@ -46,15 +46,15 @@ H: 36°F / L: 24°F
 
 Wind: 9mph
 
-Skies: Partly Cloudy. Cloudy
+Skies: Mostly Cloudy. Cloudy
 
 TUE, DEC 29
 
 H: 28°F / L: 23°F
 
-Wind: 12mph
+Wind: 13mph
 
-Skies: Cloudy. Mostly Cloudy
+Skies: Mostly Cloudy. Mostly Cloudy
 
 WED, DEC 30
 
@@ -742,4 +742,4 @@ Solitude, Utah 84121
 ©2026 Solitude Mountain Resort
 Alterra Mountain Company
 Privacy Policy	Terms of Service	Photo Upload Terms of Use	Accessibility	
-Cookie Preferences
+Your Privacy Choices
