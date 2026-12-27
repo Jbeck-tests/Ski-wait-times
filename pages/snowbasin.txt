@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-26°F
+25°F
 0
 Search Site
 Book Now
@@ -51,19 +51,19 @@ Season
 Conditions
 Base
 
-27°F
+28°F
 
-Partly Cloudy
-Wind 7 mph W
+Mostly Sunny
+Wind 8 mph SW
 Mid Mountain
 
-26°F
+25°F
 
-Partly Cloudy
-Wind 4 mph N
+Mostly Sunny
+Wind 3 mph N
 Lens Recommendation
 
-AMP LS Red Chrome (Ambit)
+AMP Black Chrome (Ambit)
 
 Forecast 
 Previous Day
@@ -78,10 +78,10 @@ Low
 
 19°F
 
-Partly Cloudy
+Mostly Sunny
 Wind
 
-7 mph W
+8 mph SW
 
 Monday 28th
 High
@@ -276,9 +276,13 @@ Lower Mt Ogden Bowl Gate
 Trail Open
 Lower Sister's Gate
 Trail Open
+Middle Bowl Cirque Gate
+Trail Open
 Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
+Trail Open
+Sister's Ridge Gate
 Trail Open
 Surprise Gate
 Trail Open
@@ -288,17 +292,13 @@ The Wallow
 Trail Open
 Tram Gate
 Trail Open
-Middle Bowl Cirque Gate
-Trail Closed
+Upper Sister's Gate
+Trail Open
 Needles Ridge Gate
 Trail Closed
 Silicone Gate
 Trail Closed
-Sister's Ridge Gate
-Trail Closed
 Upper Mt Ogden Bowl Gate
-Trail Closed
-Upper Sister's Gate
 Trail Closed
 John Paul
 Toggle accordion
