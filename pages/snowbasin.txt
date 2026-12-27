@@ -53,17 +53,17 @@ Base
 
 28°F
 
-Mostly Sunny
-Wind 8 mph SW
+Sunny
+Wind 7 mph W
 Mid Mountain
 
 25°F
 
-Mostly Sunny
-Wind 3 mph N
+Sunny
+Wind 2 mph N
 Lens Recommendation
 
-AMP Black Chrome (Ambit)
+LS Blue Chrome (React)
 
 Forecast 
 Previous Day
@@ -78,10 +78,10 @@ Low
 
 19°F
 
-Mostly Sunny
+Sunny
 Wind
 
-8 mph SW
+7 mph W
 
 Monday 28th
 High
@@ -90,31 +90,17 @@ High
 
 Low
 
-16°F
+18°F
 
 Partly Cloudy
 Wind
 
-11 mph S
+12 mph SW
 
 Tuesday 29th
 High
 
-28°F
-
-Low
-
-21°F
-
-Mostly Cloudy
-Wind
-
-8 mph E
-
-Wednesday 30th
-High
-
-36°F
+30°F
 
 Low
 
@@ -125,7 +111,35 @@ Wind
 
 9 mph E
 
+Wednesday 30th
+High
+
+36°F
+
+Low
+
+25°F
+
+Cloudy with Moderate/Heavy Snowfall
+Wind
+
+11 mph E
+
 Thursday 31st
+High
+
+37°F
+
+Low
+
+36°F
+
+Cloudy with Moderate/Heavy Snowfall
+Wind
+
+12 mph SE
+
+Friday 1st
 High
 
 36°F
@@ -137,26 +151,12 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-9 mph SE
-
-Friday 1st
-High
-
-36°F
-
-Low
-
-30°F
-
-Cloudy with Moderate/Heavy Snowfall
-Wind
-
-6 mph E
+9 mph E
 
 Saturday 2nd
 High
 
-30°F
+36°F
 
 Low
 
@@ -165,7 +165,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-1 mph E
+4 mph SE
 
 Lifts
 
