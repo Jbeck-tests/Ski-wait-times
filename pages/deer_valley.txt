@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 7 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,17 +16,17 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-27
+28
 °F
 °C
 
-SUNNY
+CLEAR
 
 H: 25°F / L: 20°F
 
-Wind Chill: 25°F
+Wind Chill: 28°F
 
-Wind: 2mph NNW
+Wind: 1mph NW
 
 27
 IN
@@ -1586,7 +1586,7 @@ EMPIRE CANYON
 
 SILVER STRIKE TICKET OFFICE
 
-OPEN
+SCHEDULED
 
 8:00 AM—12:30 PM
 
