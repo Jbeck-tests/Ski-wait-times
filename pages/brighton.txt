@@ -57,22 +57,20 @@ Base Depth
 46"
 LIFT STATUS
 
-Last updated: Sunday 11:22 AM
+Last updated: Sunday 04:00 PM
 
 Lifts Open
-8
+6
 
 of 8
 
 Lifts Closed
 
-0 of 8
+2 of 8
 
 Show legend
 
 Caterpillar
-
-9:00 AM - 4:00 PM
 
 Crest 6
 
@@ -83,8 +81,6 @@ Explorer
 9:00 AM - 9:00 PM
 
 Great Western Express
-
-9:00 AM - 4:00 PM
 
 Majestic
 
