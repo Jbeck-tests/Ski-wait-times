@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-25°F
+24°F
 0
 Search Site
 Book Now
@@ -57,10 +57,10 @@ Sunny
 Wind 6 mph W
 Mid Mountain
 
-25°F
+24°F
 
 Sunny
-Wind 5 mph W
+Wind 3 mph NW
 Lens Recommendation
 
 LS Blue Chrome (React)
