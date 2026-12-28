@@ -608,7 +608,7 @@ Availability
 
 Parking inventory is updated on weekends and holidays during the winter only. During the summer period, parking is abundant and is not expected to reach capacity.
 
-70% Full
+50% Full
 
 Empty
 Filling Up
