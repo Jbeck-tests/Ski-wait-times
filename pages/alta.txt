@@ -1,14 +1,6 @@
-SKI
-STAY
-SHOP
-Road: Open|Parking: Available
-MOUNTAIN OPERATIONS
-LIFT AND
-TERRAIN STATUS
+Road: Open|Parking: Reservation Req
 
 Alta's winter mountain environment is dynamic and conditions can change quickly. This page provides the latest updates on lift, run and terrain openings.
-
-LIFT, RUN, GROOMING AND GATE UPDATES.
 
 Alta's Mountain Operations keeps this page up to date so you can find the freshest corduroy or the latest rope drop.
 
@@ -16,11 +8,11 @@ Mountain environments change daily. Stay in the know with these latest mountain 
 
 SUNNYSIDE
 
-Closes daily
-@ 04:30 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 SUPREME
 
@@ -40,11 +32,11 @@ Closed
 Trail & Grooming Status
 COLLINS
 
-Closes daily
-@ 04:30 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 WILDCAT
 
@@ -54,8 +46,6 @@ Opens daily
 Closed
 Closed
 Trail & Grooming Status
-TERRAIN
-STATUS
 
 Alta's terrain status dashboard allows you to plan a day of off-piste skiing.
 
@@ -69,13 +59,13 @@ Scheduled for A.M.
 Scheduled for A.M.
 Status	Area	Comments
 
-Open
+Scheduled for A.M.
 	
 HIGH TRAVERSE
 via Collins
 	
 
-Open
+Scheduled for A.M.
 	
 MAIN STREET
 	
@@ -86,13 +76,13 @@ BALLROOM
 via Collins
 	
 
-Closed
+Scheduled for A.M.
 	
 BACKSIDE
 via Collins
 	
 
-Closed
+Scheduled for A.M.
 	
 EBT/EAST BALDY TRAVERSE
 via Sugarloaf
@@ -110,19 +100,19 @@ MOUNT BALDY
 via Sugarloaf
 	
 
-Closed
+Scheduled for A.M.
 	
 ROCK N' ROLL
 via Supreme
 	
 
-Closed
+Scheduled for A.M.
 	
 CATHERINE'S AREA
 via Supreme
 	
 
-Closed
+Scheduled for A.M.
 	
 SUPREME BOWL
 via Supreme
@@ -134,13 +124,11 @@ EAST CASTLE
 via Supreme
 	
 
-Open
+Scheduled for A.M.
 	
 SUMMER ROAD
 via Sunnyside
 	
-GATES TO
-SNOWBIRD
 
 These four gates allows you to access Snowbird's 2,500 skiable acres.
 
@@ -168,7 +156,6 @@ Closed
 	
 BLACKJACK TRAVERSE
 via Wildcat
-JOIN OUR POWDER FAMILY
 
 Subscribe to our email newsletters.
 
