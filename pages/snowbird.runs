@@ -44,7 +44,7 @@ run	Lower Emma	open	green	1
 run	Lower Tiger Tail	open	black	
 run	Lowest Bassackwards	open	blue	1
 run	Madam Annie's	open	blue	1
-run	Mark Malu Fork	closed	black	
+run	Mark Malu Fork	open	black	
 run	Middle Bassackwards	open	blue	1
 run	Middle Emma	open	green	1
 run	Middle Tiger Tail	open	black	
@@ -65,7 +65,7 @@ run	Restaurant Roll	open	black-2
 run	Road to Provo	closed	black	
 run	Roger's Run	open	blue	1
 run	S.T.H.	open	black	
-run	Shireen	closed	black	
+run	Shireen	open	black	
 run	Sneaky Pete	open	black	
 run	Ted's Bowl	open	black	
 run	Temptation Chutes	open	black-2	
