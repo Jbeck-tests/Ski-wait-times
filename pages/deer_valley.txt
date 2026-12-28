@@ -24,9 +24,9 @@ SUNNY
 
 H: 33°F / L: 24°F
 
-Wind Chill: 31°F
+Wind Chill: 32°F
 
-Wind: 2mph SE
+Wind: 0mph NW
 
 27
 IN
@@ -1405,7 +1405,7 @@ OPEN
 
 EMPIRE CANYON GRILL
 
-SCHEDULED
+OPEN
 
 10:30 AM—2:30 PM
 
