@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-27°F
+24°F
 0
 Search Site
 Book Now
@@ -51,16 +51,16 @@ Season
 Conditions
 Base
 
-19°F
+18°F
 
 Sunny
 Wind 8 mph W
 Mid Mountain
 
-27°F
+24°F
 
 Sunny
-Wind 5 mph SE
+Wind 1 mph NW
 Lens Recommendation
 
 LS Blue Chrome (React)
