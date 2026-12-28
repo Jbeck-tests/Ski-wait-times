@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 0"
-27°
+30°
 Menu
 Resort Status Update:
 
@@ -129,40 +129,40 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-19°/36°
+20°/36°
 Monday
 
 Partly Sunny
 
-21°/32°
+22°/33°
 Tuesday
 
-Partly Sunny
+Mostly Sunny
 
-26°/32°
+28°/33°
 Wednesday
 
 Light Snow Likely
 
-27°/35°
+28°/35°
 Thursday
 
-Light Snow
+Snow
 
-25°/38°
+28°/37°
 Friday
 
 Chance Light Snow
 
-17°/31°
+20°/32°
 Saturday
 
 Snow
 
-15°/27°
+18°/28°
 Sunday
 
-Chance Light Snow then Partly Sunny
+Slight Chance Light Snow then Partly Sunny
 
 Webcams
 > View all webcams

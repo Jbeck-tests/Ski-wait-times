@@ -1,11 +1,11 @@
 Skip To Main Content
-Join us for Nordic Nights on Saturday, December 26
+Join us for New Year's Eve Torchlight Parade & Fireworks Show on Thursday, December 31
 Close
 Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 1 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,7 +13,7 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-31
+33
 °F
 °C
 
@@ -21,7 +21,7 @@ PARTLY CLOUDY
 
 H: 36°F / L: 25°F
 
-Wind Chill: 31°F
+Wind Chill: 33°F
 
 Wind: 0mph N
 
@@ -78,7 +78,7 @@ TODAY
 120"
 SEASON TOTAL
 120"
-65 / 82
+67 / 82
 OPEN TRAILS
 8 / 9
 OPEN LIFTS
@@ -177,7 +177,7 @@ HONEYCOMB RETURN
 OPEN
 
 TRAILS
-65/82 OPEN
+67/82 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -498,7 +498,7 @@ OPEN
 
 BOUNDARY CHUTES
 
-CLOSED
+OPEN
 
 BUCKEYE JUNIOR
 
@@ -526,7 +526,7 @@ CLOSED
 
 NO MAN'S LAND
 
-CLOSED
+OPEN
 
 PRINCE OF WALES
 
