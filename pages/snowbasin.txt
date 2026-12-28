@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-32°F
+33°F
 0
 Search Site
 Book Now
@@ -51,16 +51,16 @@ Season
 Conditions
 Base
 
-25°F
+28°F
 
 Mostly Cloudy
-Wind 12 mph SW
+Wind 11 mph SW
 Mid Mountain
 
-32°F
+33°F
 
 Mostly Cloudy
-Wind 0 mph
+Wind 1 mph NE
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -72,7 +72,7 @@ Extended Forecast (NOAA)
 Today
 High
 
-30°F
+32°F
 
 Low
 
@@ -81,12 +81,12 @@ Low
 Mostly Cloudy
 Wind
 
-12 mph SW
+11 mph SW
 
 Tuesday 29th
 High
 
-32°F
+34°F
 
 Low
 
@@ -95,12 +95,12 @@ Low
 Mostly Cloudy
 Wind
 
-12 mph S
+16 mph SW
 
 Wednesday 30th
 High
 
-36°F
+37°F
 
 Low
 
@@ -109,12 +109,12 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-9 mph SE
+11 mph SE
 
 Thursday 31st
 High
 
-36°F
+37°F
 
 Low
 
@@ -123,7 +123,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-11 mph SE
+12 mph SE
 
 Friday 1st
 High
@@ -137,7 +137,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-8 mph E
+7 mph E
 
 Saturday 2nd
 High
@@ -146,7 +146,7 @@ High
 
 Low
 
-28°F
+30°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
@@ -165,7 +165,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-1 mph S
+1 mph SW
 
 Lifts
 
