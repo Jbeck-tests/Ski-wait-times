@@ -291,8 +291,6 @@ Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
 Trail Open
-Silicone Gate
-Trail Open
 Sister's Ridge Gate
 Trail Open
 Surprise Gate
@@ -306,6 +304,8 @@ Trail Open
 Upper Sister's Gate
 Trail Open
 Needles Ridge Gate
+Trail Closed
+Silicone Gate
 Trail Closed
 Upper Mt Ogden Bowl Gate
 Trail Closed
