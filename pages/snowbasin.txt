@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-34°F
+31°F
 0
 Search Site
 Book Now
@@ -51,19 +51,19 @@ Season
 Conditions
 Base
 
-21°F
+25°F
 
-Partly Cloudy
-Wind 8 mph S
+Mostly Cloudy
+Wind 12 mph SW
 Mid Mountain
 
-34°F
+31°F
 
-Partly Cloudy
-Wind 2 mph E
+Mostly Cloudy
+Wind 0 mph
 Lens Recommendation
 
-AMP LS Red Chrome (Ambit)
+AMP LS Bronze Chrome (Shield)
 
 Forecast 
 Previous Day
@@ -78,10 +78,10 @@ Low
 
 18°F
 
-Partly Cloudy
+Mostly Cloudy
 Wind
 
-8 mph S
+12 mph SW
 
 Tuesday 29th
 High
@@ -169,7 +169,7 @@ Wind
 
 Lifts
 
-13 / 13 Lifts Open
+12 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -239,7 +239,7 @@ Grizzly Carpet
  
 Conveyor Lift
 	
-Lift Open
+Lift Closed
 	9:00 AM – 3:00 PM
 Wildflower Carpet	
  
@@ -276,9 +276,13 @@ Lower Mt Ogden Bowl Gate
 Trail Open
 Lower Sister's Gate
 Trail Open
+Middle Bowl Cirque Gate
+Trail Open
 Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
+Trail Open
+Sister's Ridge Gate
 Trail Open
 Surprise Gate
 Trail Open
@@ -288,17 +292,13 @@ The Wallow
 Trail Open
 Tram Gate
 Trail Open
-Middle Bowl Cirque Gate
-Trail Closed
+Upper Sister's Gate
+Trail Open
 Needles Ridge Gate
 Trail Closed
 Silicone Gate
 Trail Closed
-Sister's Ridge Gate
-Trail Closed
 Upper Mt Ogden Bowl Gate
-Trail Closed
-Upper Sister's Gate
 Trail Closed
 John Paul
 Toggle accordion
