@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 7 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -16,7 +16,7 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-33
+35
 °F
 °C
 
@@ -26,7 +26,7 @@ H: 33°F / L: 24°F
 
 Wind Chill: 33°F
 
-Wind: 0mph N
+Wind: 3mph SSE
 
 27
 IN
@@ -45,7 +45,7 @@ Last 48 Hour: 0"
 Base Forecast
 TUE, DEC 29
 
-H: 28°F / L: 22°F
+H: 28°F / L: 23°F
 
 Wind: 14mph
 
@@ -55,15 +55,15 @@ WED, DEC 30
 
 H: 27°F / L: 26°F
 
-Wind: 19mph
+Wind: 20mph
 
 Skies: Windy. Snow and Wind
 
 THU, DEC 31
 
-H: 29°F / L: 27°F
+H: 28°F / L: 27°F
 
-Wind: 16mph
+Wind: 17mph
 
 Skies: Snow and Wind. Snow
 
@@ -1425,7 +1425,7 @@ OPEN
 
 ROYAL STREET CAFÉ
 
-SCHEDULED
+OPEN
 
 11:30 AM—3:30 PM
 
@@ -1443,7 +1443,7 @@ OPEN
 
 THE STICKY WICKET
 
-SCHEDULED
+OPEN
 
 11:30 AM—6:00 PM
 
@@ -1469,7 +1469,7 @@ OPEN
 
 EDGAR'S APRÈS
 
-SCHEDULED
+OPEN
 
 11:30 AM—5:30 PM
 
