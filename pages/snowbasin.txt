@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-33°F
+36°F
 0
 Search Site
 Book Now
@@ -51,16 +51,16 @@ Season
 Conditions
 Base
 
-28°F
+30°F
 
 Mostly Cloudy
 Wind 11 mph SW
 Mid Mountain
 
-33°F
+36°F
 
 Mostly Cloudy
-Wind 1 mph NE
+Wind 1 mph SW
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -282,6 +282,8 @@ Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
 Trail Open
+Silicone Gate
+Trail Open
 Sister's Ridge Gate
 Trail Open
 Surprise Gate
@@ -295,8 +297,6 @@ Trail Open
 Upper Sister's Gate
 Trail Open
 Needles Ridge Gate
-Trail Closed
-Silicone Gate
 Trail Closed
 Upper Mt Ogden Bowl Gate
 Trail Closed
