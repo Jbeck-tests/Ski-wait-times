@@ -1,6 +1,6 @@
 Skip To Footer Navigation
-1"
-15°
+0"
+21°
 Menu
 Resort Status Update:
 
@@ -73,35 +73,35 @@ Mountain Report
 > View full mountain report
 Overnight (4 pm - 9 am)
 
-1"
+0"
 
 24 Hour
 
-1"
+0"
 
 Base Depth
 
-62"
+61"
 
 Season Total
 
 162"
 
-December 27, 2026 - 06:00 am
+December 28, 2026 - 05:51 am
 
-Resort Update: 
+ Resort Update:  
 
-ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting.   
+ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting.    
 
-Mountain Report: 
+Mountain Report:  
 
-Morning Birders! Yesterday was a great sunny day with some fresh snow and mother nature keeps on clicking the refresh button. We didn't receive any snow overnight, but it is snowing as I am writing this report! We should be receiving somewhere between 25-50 millimeters of snow today, tapering off as the day goes on, and we may even see the sun.  
+Good morning, Birders! Yesterday was an exquisite sunny day with some fresh snow, and after yet another snowy weekend, the mountain will be skiing soft and carveable. Terrain is wide open, turns will be easy and forgiving, making it a great morning to lay down some arcs on the groomed or ungroomed, whatever your heart desires. Just remember: every turn is a sign of fear.
 
-The Bird giveth, the wind distributeth.  It's been quite breezy this past week, and the wind has been distributing snow onto protected slopes and left other places a little sporty. The mid to lower mountain will predominantly ski the best, but there are pockets of sublime wind buff high and low that have been riding great. I've been primarily skiing in Peruvian Gulch searching for that elusive wind buff, but once that sun comes out, I'll be going to Mineral Basin. It is pretty hard to beat skiing and riding back there when it's sunny.  
+There may be a few sporty patches up high, but the sheltered aspects where the wind has been distributing snow will ski great and hold plenty of soft stuff. The aspects where the wind has deposited snow have been skiing so smooth and creamy, and I expect that again today. The sun will be out early before clouds move in by the afternoon, so make the most of the bright morning. I'll be soaking it up in Mineral while the sun's out.  
 
-We're anticipating having a bit of company this weekend, so be sure to carpool or hop on the ski bus for the smoothest LCC travel experience. Check the Snowbird app for carpool rewards and prizes.  
+Start planning ahead for Snowbird's New Year's celebrations and check out our events here!  
 
-GMTB 
+GMTB
 
 > View full mountain report
 
@@ -129,40 +129,40 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-16°/30°
-Sunday
-
-Sunny
-
-20°/36°
+19°/36°
 Monday
 
 Partly Sunny
 
-21°/30°
+21°/32°
 Tuesday
 
 Partly Sunny
 
-28°/32°
+26°/32°
 Wednesday
 
 Light Snow Likely
 
-28°/37°
+27°/35°
 Thursday
 
-Light Snow Likely
+Light Snow
 
-25°/37°
+25°/38°
 Friday
 
 Chance Light Snow
 
-17°/30°
+17°/31°
 Saturday
 
 Snow
+
+15°/27°
+Sunday
+
+Chance Light Snow then Partly Sunny
 
 Webcams
 > View all webcams
