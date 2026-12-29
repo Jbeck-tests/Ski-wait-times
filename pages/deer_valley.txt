@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 8 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -24,9 +24,9 @@ SUNNY
 
 H: 28°F / L: 23°F
 
-Wind Chill: 14°F
+Wind Chill: 16°F
 
-Wind: 18mph S
+Wind: 12mph SSE
 
 26
 IN
@@ -47,15 +47,15 @@ WED, DEC 30
 
 H: 28°F / L: 27°F
 
-Wind: 22mph
+Wind: 23mph
 
 Skies: Windy. Snow and Wind
 
 THU, DEC 31
 
-H: 27°F / L: 25°F
+H: 27°F / L: 26°F
 
-Wind: 16mph
+Wind: 17mph
 
 Skies: Snow and Wind. Snow
 

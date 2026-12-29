@@ -281,6 +281,8 @@ Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
 Trail Open
+Sister's Ridge Gate
+Trail Open
 Surprise Gate
 Trail Open
 The Burn Gate
@@ -292,8 +294,6 @@ Trail Open
 Needles Ridge Gate
 Trail Closed
 Silicone Gate
-Trail Closed
-Sister's Ridge Gate
 Trail Closed
 The Wallow
 Trail Closed
