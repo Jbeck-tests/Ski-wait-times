@@ -57,22 +57,20 @@ Base Depth
 45"
 LIFT STATUS
 
-Last updated: Tuesday 02:53 PM
+Last updated: Tuesday 04:00 PM
 
 Lifts Open
-8
+6
 
 of 8
 
 Lifts Closed
 
-0 of 8
+2 of 8
 
 Show legend
 
 Caterpillar
-
-9:00 AM - 4:00 PM
 
 Crest 6
 
@@ -84,11 +82,9 @@ Explorer
 
 Great Western Express
 
-9:00 AM - 4:00 PM
-
 Majestic
 
-9:00 AM - 5:00 PM
+9:00 AM - 9:00 PM
 
 Milly Express
 
