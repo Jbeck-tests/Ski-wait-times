@@ -274,8 +274,6 @@ Trail Name
 Status
 Flank Gate
 Trail Open
-Lone Tree Gate
-Trail Open
 Lower Demoisy Gate
 Trail Open
 Lower Mt Ogden Bowl Gate
@@ -289,6 +287,8 @@ Trail Open
 Tram Gate
 Trail Open
 Easter Bowl Gate
+Trail Closed
+Lone Tree Gate
 Trail Closed
 Lower Sister's Gate
 Trail Closed
