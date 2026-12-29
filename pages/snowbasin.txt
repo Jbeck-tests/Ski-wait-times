@@ -50,19 +50,19 @@ Season
 Conditions
 Base
 
-30°F
+28°F
 
-Partly Cloudy
+Mostly Sunny
 Wind 14 mph SW
 Mid Mountain
 
 32°F
 
-Partly Cloudy
-Wind 5 mph E
+Mostly Sunny
+Wind 0 mph
 Lens Recommendation
 
-AMP LS Red Chrome (Ambit)
+AMP Black Chrome (Ambit)
 
 Forecast 
 Previous Day
@@ -71,13 +71,13 @@ Extended Forecast (NOAA)
 Today
 High
 
-37°F
+34°F
 
 Low
 
 21°F
 
-Partly Cloudy
+Mostly Sunny
 Wind
 
 14 mph SW
@@ -85,16 +85,16 @@ Wind
 Wednesday 30th
 High
 
-39°F
+41°F
 
 Low
 
-27°F
+28°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-14 mph SW
+17 mph SW
 
 Thursday 31st
 High
@@ -108,44 +108,44 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-11 mph SE
+11 mph S
 
 Friday 1st
+High
+
+37°F
+
+Low
+
+34°F
+
+Cloudy with Moderate/Heavy Snowfall
+Wind
+
+8 mph E
+
+Saturday 2nd
+High
+
+37°F
+
+Low
+
+34°F
+
+Cloudy with Moderate/Heavy Snowfall
+Wind
+
+7 mph E
+
+Sunday 3rd
 High
 
 36°F
 
 Low
 
-34°F
-
-Cloudy with Moderate/Heavy Snowfall
-Wind
-
-9 mph E
-
-Saturday 2nd
-High
-
-34°F
-
-Low
-
-30°F
-
-Cloudy with Moderate/Heavy Snowfall
-Wind
-
-6 mph E
-
-Sunday 3rd
-High
-
-30°F
-
-Low
-
-23°F
+27°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
@@ -155,16 +155,16 @@ Wind
 Monday 4th
 High
 
-28°F
+30°F
 
 Low
 
-23°F
+27°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-2 mph E
+4 mph E
 
 Lifts
 
