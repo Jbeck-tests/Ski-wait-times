@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 0"
-29°
+24°
 Menu
 Resort Status Update:
 
@@ -87,21 +87,19 @@ Season Total
 
 162"
 
-December 28, 2026 - 05:51 am
-
- Resort Update:  
-
-ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting.    
+December 29, 2026 - 06:00 am
 
 Mountain Report:  
 
-Good morning, Birders! Yesterday was an exquisite sunny day with some fresh snow, and after yet another snowy weekend, the mountain will be skiing soft and carveable. Terrain is wide open, turns will be easy and forgiving, making it a great morning to lay down some arcs on the groomed or ungroomed, whatever your heart desires. Just remember: every turn is a sign of fear.
+Beautiful day, Birders! If you're skiing or riding today, expect a wide-open day with (sort of) wide-open skies. Weather today is partly cloudy, with light winds from the south. In other words, the perfect weekday conditions to scope out buttery lines on groomers and off-piste alike. The Bird inches closer to 100% open as ropes drop on certain runs and sections, and we are ever grateful for that 94% of terrain. 
 
-There may be a few sporty patches up high, but the sheltered aspects where the wind has been distributing snow will ski great and hold plenty of soft stuff. The aspects where the wind has deposited snow have been skiing so smooth and creamy, and I expect that again today. The sun will be out early before clouds move in by the afternoon, so make the most of the bright morning. I'll be soaking it up in Mineral while the sun's out.  
+If it seems like we are always extolling the virtues of wind buff here, it's because there's nothing like it! Softened drifts and chalky hits are conditions I'll always say yes to, and you can certainly find them out there today. Expect clouds to move in during the afternoon, as we are on the front end of our next snow delivery, but no significant snowfall to speak of today. Certainly, there are deep days ahead. 
 
-Start planning ahead for Snowbird's New Year's celebrations and check out our events here!  
+If you've been feeling stuck in the Christmas to New Year's limbo, I'd suggest bringing the family up and impressing your in-laws by skiing the notorious Bird with effortless aplomb. The Bird brings people together!  
 
-GMTB
+Start planning ahead for Snowbird's New Year's celebrations and check out our events here.  
+
+GMTB 
 
 > View full mountain report
 
@@ -111,7 +109,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-1
+0
 /14
 Open Lifts
 
@@ -129,27 +127,22 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-20°/36°
-Monday
-
-Partly Sunny
-
-22°/33°
+23°/33°
 Tuesday
 
 Mostly Sunny
 
-28°/33°
+29°/33°
 Wednesday
 
 Light Snow Likely
 
-28°/35°
+27°/33°
 Thursday
 
 Snow
 
-28°/37°
+28°/36°
 Friday
 
 Chance Light Snow
@@ -163,6 +156,11 @@ Snow
 Sunday
 
 Slight Chance Light Snow then Partly Sunny
+
+19°/31°
+Monday
+
+Chance Light Snow
 
 Webcams
 > View all webcams
@@ -183,7 +181,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-1
+0
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -220,7 +218,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-1 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	

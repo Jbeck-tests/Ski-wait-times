@@ -54,23 +54,25 @@ Snow Season Total
 
 Base Depth
 
-46"
+45"
 LIFT STATUS
 
-Last updated: Monday 04:00 PM
+Last updated: Tuesday 01:00 AM
 
 Lifts Open
-6
+0
 
 of 8
 
 Lifts Closed
 
-2 of 8
+8 of 8
 
 Show legend
 
 Caterpillar
+
+9:00 AM - 4:00 PM
 
 Crest 6
 
@@ -81,6 +83,8 @@ Explorer
 9:00 AM - 9:00 PM
 
 Great Western Express
+
+9:00 AM - 4:00 PM
 
 Majestic
 
@@ -100,7 +104,7 @@ Snake Creek
 
 TRAIL STATUS
 
-Last updated: Monday 01:22 PM
+Last updated: Monday 05:05 PM
 
 Trails Open
 70
@@ -299,7 +303,7 @@ Bone Zone
 ROAD CONDITIONS
 SR-190 (Cardiff Fork to Brighton) (EB)
 
-Last updated: Monday 03:38 PM
+Last updated: Tuesday 05:43 AM
 
 Conditions
 Dry
@@ -327,7 +331,7 @@ Bottom of Milly Lift
 
 UPHILL TRAVEL
 
-Last updated: Monday 01:22 PM
+Last updated: Monday 05:05 PM
 
 Uphill Travel Status
 

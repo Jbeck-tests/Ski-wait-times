@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,19 +13,19 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-28
+20
 °F
 °C
 
 MOSTLY CLOUDY
 
-H: 36°F / L: 25°F
+H: 29°F / L: 24°F
 
-Wind Chill: 28°F
+Wind Chill: 20°F
 
 Wind: 0mph N
 
-40
+39
 IN
 CM
 
@@ -35,45 +35,45 @@ Conditions: Variable Conditions
 
 Season Total: 120"
 
-Last 24 Hour: 1"
+Last 24 Hour: 0"
 
 Last 48 Hour: 1"
 
 Mid-Mountain Forecast
-TUE, DEC 29
-
-H: 30°F / L: 23°F
-
-Wind: 13mph
-
-Skies: Partly Cloudy. Windy
-
 WED, DEC 30
 
 H: 29°F / L: 28°F
 
-Wind: 19mph
+Wind: 20mph
 
-Skies: Windy. Snow and Wind
+Skies: Snow and Wind. Snow and Wind
 
 THU, DEC 31
 
-H: 29°F / L: 27°F
+H: 27°F / L: 26°F
+
+Wind: 12mph
+
+Skies: Snow and Wind. Snow
+
+FRI, JAN 1
+
+H: 32°F / L: 29°F
 
 Wind: 15mph
 
-Skies: Snow and Wind. Snow
+Skies: Windy. Windy
 
 --" - --"
 NEW SNOW
 
 Mid-Mountain
 
-1"
+0"
 TODAY
 1"
 2-DAY
-5"
+1"
 3-DAY
 120"
 SEASON TOTAL
@@ -86,7 +86,7 @@ OPEN LIFTS
 GROOMED RUNS
 DAILY MESSAGE
 
-December 28, 2026 at 5:10 a.m. — Happy Monday! We picked up another inch of new snow yesterday, bringing our 7-day total to 21 inches. It’s shaping up to be a wonderful holiday week with another storm in the forecast for midweek. We are expecting mostly sunny skies and temperatures in the low to mid-30s today. Show off your best skiing and riding — and your ugliest sweater! Hit the slopes in your most hideous holiday attire today for 12 Days of Holiday Cheer. The snow is gripping well, but expect some hardpack in high-traffic areas like Summit Access West and lower Dynamite. New Year’s Eve is just around the corner, and we are gearing up to party. Head to the events calendar to see the full schedule of festivities! Have a great day on the mountain.
+December 29, 2026 at 5:30 a.m. — Today will be the calm before the storm. Expect mild temperatures in the upper 20s and low 30s with light winds. Regular refreshes of new snow have kept the mountain skiing and riding smooth and soft. The new year is expected to usher in heaps of fresh snow and good tidings. Mother Nature is ready to celebrate with over 20 inches of plush powder in the forecast over the next seven days. The snow remains grippy and edgeable, but expect some packed snow in high-traffic areas like Summit Access West and lower Dynamite. Honeycomb Canyon remains open through the Black Bess and Buckeye Junior gates. Expert skiing and riding skills are required in Honeycomb Canyon — Woodlawn is ungroomed, and early-season conditions exist. Show off your holiday decorating skills with a gingerbread house contest at St. Bernard’s today from noon to 4:00 p.m.
 
 MORE RESOURCES
 Buy Lift Tickets
