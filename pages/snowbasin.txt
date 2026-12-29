@@ -50,7 +50,7 @@ Season
 Conditions
 Base
 
-28°F
+30°F
 
 Mostly Sunny
 Wind 14 mph SW
@@ -59,7 +59,7 @@ Mid Mountain
 32°F
 
 Mostly Sunny
-Wind 0 mph
+Wind 6 mph SE
 Lens Recommendation
 
 AMP Black Chrome (Ambit)
@@ -178,7 +178,7 @@ Allen Peak Tram
  
 Tram
 	
-Lift Delayed
+Lift Closed
 	9:00 AM – 3:30 PM
 Needles Gondola	
  
@@ -254,7 +254,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-108 / 115 Trails Open
+107 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -471,8 +471,6 @@ Trail Open
 Sweet Revenge
 Trail Open
 Groomed
-The Wallow
-Trail Open
 Two Bit Street
 Trail Open
 Upper 119
@@ -493,6 +491,8 @@ Trail Open
 Becker Face
 Trail Closed
 Stein's
+Trail Closed
+The Wallow
 Trail Closed
 Porcupine
 Toggle accordion
