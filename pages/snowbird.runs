@@ -3,14 +3,14 @@ group	Gad Valley
 run	Alice Avenue	open	green	
 run	Bananas	open	blue	1
 run	Barry Barry Steep	open	black-2	
-run	Bass Benches	closed	black	
+run	Bass Benches	open	black	
 run	Bass Highway	open	green	1
 run	Bicarbonate Gully	open	blue	
 run	Binx's Bumper	open	black-2	
 run	Black Forest	open	black	
 run	Blue Angel	open	black	
 run	Bluebell	open	blue	
-run	Bonar's Pass	closed	black	
+run	Bonar's Pass	open	black	
 run	Boundary Bowl	closed	black-2	
 run	Bryce's Run	open	blue	1
 run	Carbonate	open	black	
@@ -34,9 +34,9 @@ run	Goblin Gully	open	black
 run	Harper's Ferry	open	black	
 run	Harper's Ferry East	open	black	
 run	High Saddle	open	black-2	
-run	Hoop's	closed	black	
+run	Hoop's	open	black	
 run	Jones Avenue	open	black-2	
-run	Knucklehead Traverse	closed	black	
+run	Knucklehead Traverse	open	black	
 run	Lazy Susan	open	blue	
 run	Low Saddle	open	black	
 run	Lower Bassackwards	open	blue	1
@@ -57,7 +57,7 @@ run	Old Ladies	open	black
 run	Old Same Place	open	black	
 run	Organ Grinder	open	black-2	
 run	Pucker Brush	open	black	
-run	Rasta Chutes	closed	black-2	
+run	Rasta Chutes	open	black-2	
 run	Red Lens Line	open	black	
 run	Regulator Gully	open	blue	
 run	Regulator Johnson	open	black	1
@@ -68,7 +68,7 @@ run	S.T.H.	open	black
 run	Shireen	open	black	
 run	Sneaky Pete	open	black	
 run	Ted's Bowl	open	black	
-run	Temptation Chutes	open	black-2	
+run	Temptation Chutes	closed	black-2	
 run	The Fin	open	black-2	
 run	Thunder Alley	open	black	
 run	Thunder Bowl	open	black-2	

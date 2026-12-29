@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-30°F
+32°F
 0
 Search Site
 Book Now
@@ -50,16 +50,16 @@ Season
 Conditions
 Base
 
-23°F
+25°F
 
 Mostly Cloudy
 Wind 14 mph SW
 Mid Mountain
 
-30°F
+32°F
 
 Mostly Cloudy
-Wind 5 mph E
+Wind 6 mph SE
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -254,7 +254,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-109 / 115 Trails Open
+108 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -325,8 +325,6 @@ Janis'
 Trail Open
 John Paul Face
 Trail Open
-Lower Pyramid
-Trail Open
 Mt. Ogden Bowl
 Trail Open
 Mt. Ogden Bowl Road
@@ -352,6 +350,8 @@ Wildflower Finish
 Trail Open
 Wildflower Start
 Trail Open
+Lower Pyramid
+Trail Closed
 Needles
 Toggle accordion
 Trail Name
@@ -505,7 +505,6 @@ Trail Open
 Groomed
 Porky Face
 Trail Open
-Groomed
 Powderhound Bowl
 Trail Open
 Rainer's Run
