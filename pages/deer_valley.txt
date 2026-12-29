@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 7 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -20,13 +20,13 @@ SUMMIT
 °F
 °C
 
-PARTLY CLOUDY
+CLEAR
 
 H: 28°F / L: 23°F
 
-Wind Chill: 18°F
+Wind Chill: 16°F
 
-Wind: 8mph ESE
+Wind: 10mph SSE
 
 26
 IN
@@ -47,7 +47,7 @@ WED, DEC 30
 
 H: 28°F / L: 27°F
 
-Wind: 21mph
+Wind: 22mph
 
 Skies: Windy. Snow and Wind
 
@@ -1562,7 +1562,7 @@ SCHEDULED
 
 EAST VILLAGE RENTAL SHOP
 
-SCHEDULED
+OPEN
 
 7:30 AM—5:00 PM
 
@@ -1578,7 +1578,7 @@ SILVER LAKE
 
 SILVER LAKE RENTAL SHOP
 
-SCHEDULED
+OPEN
 
 7:30 AM—5:00 PM
 
@@ -1610,7 +1610,7 @@ SCHEDULED
 
 SNOW PARK RENTAL SHOP
 
-SCHEDULED
+OPEN
 
 7:30 AM—6:00 PM
 
