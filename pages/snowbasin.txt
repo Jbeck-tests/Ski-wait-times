@@ -50,19 +50,19 @@ Season
 Conditions
 Base
 
-27°F
+30°F
 
-Mostly Cloudy
+Partly Cloudy
 Wind 14 mph SW
 Mid Mountain
 
 32°F
 
-Mostly Cloudy
-Wind 2 mph SE
+Partly Cloudy
+Wind 5 mph E
 Lens Recommendation
 
-AMP LS Bronze Chrome (Shield)
+AMP LS Red Chrome (Ambit)
 
 Forecast 
 Previous Day
@@ -77,7 +77,7 @@ Low
 
 21°F
 
-Mostly Cloudy
+Partly Cloudy
 Wind
 
 14 mph SW
