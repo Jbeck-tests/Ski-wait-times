@@ -65,13 +65,13 @@ Base
 34°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 14 mph SW
+Wind 16 mph SW
 Mid Mountain
 
 30°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 7 mph SE
+Wind 10 mph S
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -92,7 +92,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-14 mph SW
+16 mph SW
 
 Thursday 31st
 High
@@ -180,7 +180,7 @@ Wind
 
 Lifts
 
-11 / 13 Lifts Open
+8 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -190,19 +190,19 @@ Allen Peak Tram
  
 Tram
 	
-Lift Closed
+Lift On Hold
 	9:00 AM – 3:30 PM
 Needles Gondola	
  
 Gondola
 	
-Lift Open
+Lift On Hold
 	9:00 AM – 4:00 PM
 Strawberry Gondola	
  
 Gondola
 	
-Lift Open
+Lift On Hold
 	9:00 AM – 3:30 PM
 DeMoisy Express	
  
@@ -214,7 +214,7 @@ John Paul Express
  
 Detachable Chairlift
 	
-Lift Open
+Lift On Hold
 	9:00 AM – 4:00 PM
 Littlecat Express	
  
