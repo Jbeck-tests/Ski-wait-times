@@ -197,7 +197,7 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 .
 
 Is Mineral Open?
-Open
+On Hold
 Cirque Traverse
 Open
 
@@ -267,15 +267,15 @@ Open
 Gad 2 Boundary
 Closed
 High Baldy
-Open
+Closed
 Mineral Basin
-Open
+On Hold
 Road to Provo
-Open
+Closed
 Peruvian Gulch
 Open
 Snowbird/Alta Connection
-Open
+On Hold
 More About Us
 Accessibility
 About Snowbird

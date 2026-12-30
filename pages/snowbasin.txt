@@ -180,7 +180,7 @@ Wind
 
 Lifts
 
-8 / 13 Lifts Open
+6 / 13 Lifts Open
 
 Lift Key
 Lifts
@@ -208,7 +208,7 @@ DeMoisy Express
  
 Detachable Chairlift
 	
-Lift Open
+Lift Delayed
 	9:00 AM – 3:30 PM
 John Paul Express	
  
@@ -226,7 +226,7 @@ Middle Bowl Express
  
 Detachable Chairlift
 	
-Lift Open
+Lift Delayed
 	9:00 AM – 4:00 PM
 Wildcat Express	
  
@@ -244,13 +244,13 @@ Porcupine
  
 Chair
 	
-Lift Open
+Lift Delayed
 	9:00 AM – 3:30 PM
 Grizzly Carpet	
  
 Conveyor Lift
 	
-Lift Closed
+Lift Open
 	9:00 AM – 3:00 PM
 Wildflower Carpet	
  
