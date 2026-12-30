@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-32°F
+31°F
 0
 Search Site
 Book Now
@@ -28,7 +28,7 @@ Cinnabar Apres Live Music | December 30 - January 3
 
 Please check the lift & trail key below for the most up-to-date status.  
 
-Last Updated Dec 30, 2:46 PM MT
+Last Updated Dec 30, 3:01 PM MT
 
 Last Updated: Dec 30 5:29 AM MT
 
@@ -62,10 +62,10 @@ Mostly Cloudy
 Wind 16 mph SW
 Mid Mountain
 
-32°F
+31°F
 
 Mostly Cloudy
-Wind 4 mph SE
+Wind 6 mph E
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -630,7 +630,7 @@ Uphill Status
 
 When indicated as open, the Morning Route is open from 4am to 8am and the Daytime Route is open from 9am to 3pm.
 
-Morning Route	OPEN
+Morning Route	CLOSED
 Daytime Route	CLOSED
 Access Gates Safety Information
 Toggle accordion
