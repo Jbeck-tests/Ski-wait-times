@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 5 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -21,17 +21,17 @@ The East Village Gondola, Keetley Express and Jordanelle Gondola are currently o
 BASE
 MID-MOUNTAIN
 SUMMIT
-28
+29
 °F
 °C
 
-CLOUDY
+MOSTLY CLOUDY
 
 H: 28°F / L: 26°F
 
-Wind Chill: 13°F
+Wind Chill: 15°F
 
-Wind: 27mph S
+Wind: 22mph S
 
 26
 IN
@@ -72,9 +72,9 @@ Wind: 16mph
 
 Skies: Snow and Wind. Snow
 
-117 / 209
+118 / 209
 OPEN TRAILS
-61 / 209
+62 / 209
 GROOMED RUNS
 27 / 32
 OPEN LIFTS
@@ -324,7 +324,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-117/209 OPEN
+118/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -535,7 +535,7 @@ LOWER OPEN
 
 SULTAN CONNECTION
 
-CLOSED
+OPEN
 
 SUNSET
 
