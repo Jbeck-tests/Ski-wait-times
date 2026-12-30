@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-31°F
+30°F
 0
 Search Site
 Book Now
@@ -68,10 +68,10 @@ Cloudy with Moderate/Heavy Snowfall
 Wind 16 mph SW
 Mid Mountain
 
-31°F
+30°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 6 mph E
+Wind 9 mph SE
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -275,8 +275,6 @@ Trail Name
 Status
 Trail Name
 Status
-Flank Gate
-Trail Open
 Lower Demoisy Gate
 Trail Open
 Lower Mt Ogden Bowl Gate
@@ -288,6 +286,8 @@ Trail Open
 Tram Gate
 Trail Open
 Easter Bowl Gate
+Trail Closed
+Flank Gate
 Trail Closed
 Lone Tree Gate
 Trail Closed
@@ -522,9 +522,9 @@ Trail Open
 Rainer's Run
 Trail Open
 Groomed
-The Flank
-Trail Open
 Surprise
+Trail Closed
+The Flank
 Trail Closed
 Strawberry
 Toggle accordion
