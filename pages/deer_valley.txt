@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 6 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -19,7 +19,7 @@ Mountain Operations Update: Strong winds are impacting the resort today. For re
 BASE
 MID-MOUNTAIN
 SUMMIT
-28
+29
 °F
 °C
 
@@ -27,9 +27,9 @@ CLOUDY
 
 H: 28°F / L: 27°F
 
-Wind Chill: 16°F
+Wind Chill: 19°F
 
-Wind: 16mph SSE
+Wind: 13mph SSW
 
 26
 IN
@@ -141,7 +141,7 @@ GALENA EXPRESS
 
 8:00 AM—4:00 PM
 
-OPEN
+WIND HOLD
 
 HOODOO EXPRESS
 
