@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-30°F
+31°F
 0
 Search Site
 Book Now
@@ -68,10 +68,10 @@ Cloudy with Moderate/Heavy Snowfall
 Wind 16 mph SW
 Mid Mountain
 
-30°F
+31°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 8 mph SW
+Wind 6 mph E
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -266,7 +266,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-107 / 115 Trails Open
+105 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -285,8 +285,6 @@ Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
 Trail Open
-Surprise Gate
-Trail Open
 Tram Gate
 Trail Open
 Easter Bowl Gate
@@ -302,6 +300,8 @@ Trail Closed
 Silicone Gate
 Trail Closed
 Sister's Ridge Gate
+Trail Closed
+Surprise Gate
 Trail Closed
 The Burn Gate
 Trail Closed
@@ -522,10 +522,10 @@ Trail Open
 Rainer's Run
 Trail Open
 Groomed
-Surprise
-Trail Open
 The Flank
 Trail Open
+Surprise
+Trail Closed
 Strawberry
 Toggle accordion
 Trail Name
