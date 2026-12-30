@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -19,17 +19,17 @@ Mountain Operations Update: Strong winds are impacting the resort today. For re
 BASE
 MID-MOUNTAIN
 SUMMIT
-27
+29
 °F
 °C
 
-CLEAR
+MOSTLY CLOUDY
 
-H: 28°F / L: 26°F
+H: 28°F / L: 27°F
 
-Wind Chill: 11°F
+Wind Chill: 16°F
 
-Wind: 29mph SSE
+Wind: 20mph SSW
 
 26
 IN
@@ -48,7 +48,7 @@ Last 48 Hour: 0"
 Base Forecast
 THU, DEC 31
 
-H: 28°F / L: 26°F
+H: 28°F / L: 27°F
 
 Wind: 19mph
 
@@ -56,9 +56,9 @@ Skies: Snow and Wind. Snow and Wind
 
 FRI, JAN 1
 
-H: 29°F / L: 28°F
+H: 30°F / L: 28°F
 
-Wind: 14mph
+Wind: 15mph
 
 Skies: Snow and Wind. Windy
 
@@ -1391,7 +1391,7 @@ OPEN
 
 EMPIRE CANYON GRILL
 
-OPEN
+SCHEDULED
 
 10:30 AM—2:30 PM
 
@@ -1405,7 +1405,7 @@ SILVER LAKE
 
 DALY LIFT
 
-OPEN
+SCHEDULED
 
 8:30 AM—2:30 PM
 

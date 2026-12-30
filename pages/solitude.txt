@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 7 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -42,7 +42,7 @@ Last 48 Hour: 0"
 Mid-Mountain Forecast
 THU, DEC 31
 
-H: 29°F / L: 26°F
+H: 29°F / L: 27°F
 
 Wind: 16mph
 
@@ -50,9 +50,9 @@ Skies: Snow and Wind. Snow and Wind
 
 FRI, JAN 1
 
-H: 30°F / L: 29°F
+H: 31°F / L: 29°F
 
-Wind: 13mph
+Wind: 14mph
 
 Skies: Snow. Windy
 
@@ -60,7 +60,7 @@ SAT, JAN 2
 
 H: 28°F / L: 17°F
 
-Wind: 12mph
+Wind: 11mph
 
 Skies: Snow and Wind. Snow
 
