@@ -1,12 +1,12 @@
 Skip To Main Content
-Strong winds are impacting the resort today. For real-time lift and trail updates, please check our Mountain Report.
+Deer Valley’s single-day lift tickets and Ikon Pass reservations are sold out for December 30, 2026. Multi-day lift tickets are still available for purchase at this time. Visit our FAQ page for more information.
 Close
 Menu
 0
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 4 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -27,9 +27,9 @@ CLOUDY
 
 H: 28°F / L: 27°F
 
-Wind Chill: 19°F
+Wind Chill: 17°F
 
-Wind: 16mph S
+Wind: 20mph SSW
 
 26
 IN
@@ -135,7 +135,7 @@ AURORA
 
 8:00 AM—4:15 PM
 
-OPEN
+SCHEDULED
 
 GALENA EXPRESS
 
@@ -205,7 +205,7 @@ VIKING
 
 8:00 AM—4:15 PM
 
-OPEN
+SCHEDULED
 
 PARK PEAK
 
@@ -273,7 +273,7 @@ MOUNTAINEER EXPRESS
 
 8:00 AM—4:15 PM
 
-OPEN
+SCHEDULED
 
 BALD EAGLE MOUNTAIN
 
@@ -281,13 +281,13 @@ BURNS EXPRESS
 
 8:00 AM—4:15 PM
 
-OPEN
+SCHEDULED
 
 CARPENTER EXPRESS
 
 8:00 AM—4:15 PM
 
-OPEN
+SCHEDULED
 
 CROWN POINT
 
@@ -299,7 +299,7 @@ HOMESTAKE EXPRESS
 
 8:00 AM—4:15 PM
 
-OPEN
+SCHEDULED
 
 SILVER LAKE EXPRESS
 
