@@ -6,16 +6,13 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 4 minutes ago
+Updated 9 minutes ago
 
 WEATHER
 LIFTS & TRAILS
 ACTIVITIES
 TRAIL MAPS
 WEATHER
-
-Mountain Operations Update: Strong winds are impacting the resort today. For real-time lift and trail updates, please check our Mountain Report below.
-
 BASE
 MID-MOUNTAIN
 SUMMIT
@@ -27,9 +24,9 @@ CLOUDY
 
 H: 28°F / L: 27°F
 
-Wind Chill: 17°F
+Wind Chill: 16°F
 
-Wind: 20mph SSW
+Wind: 24mph SSE
 
 26
 IN
@@ -305,7 +302,7 @@ SILVER LAKE EXPRESS
 
 8:00 AM—4:30 PM
 
-OPEN
+SCHEDULED
 
 SNOWFLAKE
 
@@ -1371,7 +1368,7 @@ EAST VILLAGE
 
 EAST VILLAGE RESTAURANT
 
-OPEN
+SCHEDULED
 
 8:00 AM—4:30 PM
 
@@ -1544,7 +1541,7 @@ OPEN
 
 STEIN ERIKSEN LODGE DEER VALLEY SALES LOCATION
 
-OPEN
+SCHEDULED
 
 7:45 AM—4:30 PM
 
@@ -1606,7 +1603,7 @@ SCHEDULED
 
 SKI SCHOOL OFFICE
 
-OPEN
+SCHEDULED
 
 8:30 AM—4:30 PM
 
@@ -1618,7 +1615,7 @@ OPEN
 
 SNOW PARK TICKET OFFICE
 
-OPEN
+SCHEDULED
 
 8:00 AM—4:30 PM
 
