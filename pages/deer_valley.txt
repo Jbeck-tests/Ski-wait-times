@@ -1,22 +1,27 @@
 Skip To Main Content
-Deer Valley’s single-day lift tickets and Ikon Pass reservations are sold out for December 30, 2026. Multi-day lift tickets are still available for purchase at this time. Visit our FAQ page for more information.
+East Village Gondola, Keetley Express and Jordanelle Gondola are on wind hold. Guests are encouraged to park at Richardson Flat and utilize shuttle service. Visit our Mountain Report for the latest updates.
 Close
 Menu
 0
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 9 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
 ACTIVITIES
 TRAIL MAPS
 WEATHER
+
+Mountain Operations Update
+
+The East Village Gondola, Keetley Express and Jordanelle Gondola are currently on wind hold, with high winds forecast throughout the day. With Snow Park parking expected to reach capacity, we encourage guests to park at Richardson Flat and utilize complimentary bus service.
+
 BASE
 MID-MOUNTAIN
 SUMMIT
-27
+28
 °F
 °C
 
@@ -26,7 +31,7 @@ H: 28°F / L: 26°F
 
 Wind Chill: 13°F
 
-Wind: 23mph SSE
+Wind: 27mph S
 
 26
 IN
@@ -55,7 +60,7 @@ FRI, JAN 1
 
 H: 30°F / L: 28°F
 
-Wind: 14mph
+Wind: 15mph
 
 Skies: Snow and Wind. Windy
 
@@ -67,9 +72,9 @@ Wind: 16mph
 
 Skies: Snow and Wind. Snow
 
-115 / 209
+117 / 209
 OPEN TRAILS
-60 / 209
+61 / 209
 GROOMED RUNS
 27 / 32
 OPEN LIFTS
@@ -228,13 +233,13 @@ REVELATOR EXPRESS
 
 8:00 AM—3:45 PM
 
-WIND HOLD
+OPEN
 
 VULCAN EXPRESS
 
 8:00 AM—3:45 PM
 
-WIND HOLD
+OPEN
 
 PIOCHE POINT
 
@@ -319,7 +324,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-115/209 OPEN
+117/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -470,11 +475,11 @@ OPEN
 
 NORTHERN LIGHT (LOWER)
 
-CLOSED
+OPEN
 
 NORTHERN LIGHT (UPPER)
 
-CLOSED
+OPEN
 
 ORIENT EXPRESS
 
@@ -1359,7 +1364,7 @@ OPEN
 
 MOUNTAIN HOST TOURS
 
-OPEN
+SCHEDULED
 
 9:30 AM—10:00 AM
 
@@ -1481,7 +1486,7 @@ EMPIRE CANYON
 
 DEER VALLEY MERCANTILE AT EMPIRE
 
-SCHEDULED
+OPEN
 
 10:00 AM—3:00 PM
 
@@ -1515,7 +1520,7 @@ OPEN
 
 SIGNATURES ON MAIN STREET
 
-SCHEDULED
+OPEN
 
 10:00 AM—8:00 PM
 
