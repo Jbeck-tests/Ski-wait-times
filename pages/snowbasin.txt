@@ -63,13 +63,13 @@ Base
 34°F
 
 Mostly Cloudy
-Wind 19 mph SW
+Wind 16 mph SW
 Mid Mountain
 
 31°F
 
 Mostly Cloudy
-Wind 13 mph S
+Wind 6 mph E
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -137,7 +137,7 @@ Wind
 Sunday 3rd
 High
 
-32°F
+30°F
 
 Low
 
@@ -146,12 +146,12 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-4 mph SE
+1 mph SE
 
 Monday 4th
 High
 
-30°F
+28°F
 
 Low
 
@@ -160,7 +160,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-4 mph S
+1 mph S
 
 Tuesday 5th
 High
@@ -169,12 +169,21 @@ High
 
 Low
 
-21°F
+23°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-4 mph SE
+1 mph SE
+
+Wednesday 6th
+High
+
+25°F
+
+Low
+
+25°F
 
 Lifts
 

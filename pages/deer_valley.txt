@@ -6,7 +6,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 7 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -23,13 +23,13 @@ SUMMIT
 °F
 °C
 
-CLOUDY
+MOSTLY CLOUDY
 
 H: 28°F / L: 26°F
 
-Wind Chill: 10°F
+Wind Chill: 9°F
 
-Wind: 27mph S
+Wind: 34mph S
 
 26
 IN
@@ -70,9 +70,9 @@ Wind: 15mph
 
 Skies: Snow and Wind. Snow
 
-118 / 209
+119 / 209
 OPEN TRAILS
-62 / 209
+63 / 209
 GROOMED RUNS
 21 / 32
 OPEN LIFTS
@@ -322,7 +322,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-118/209 OPEN
+119/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -441,7 +441,7 @@ CLOSED
 
 MCHENRY (LOWER)
 
-CLOSED
+OPEN
 
 MCHENRY (MID)
 
