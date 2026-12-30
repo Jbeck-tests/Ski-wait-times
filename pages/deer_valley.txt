@@ -16,17 +16,17 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-32
+28
 °F
 °C
 
-SUNNY
+CLOUDY
 
-H: 28°F / L: 23°F
+H: 28°F / L: 27°F
 
-Wind Chill: 25°F
+Wind Chill: 12°F
 
-Wind: 8mph SW
+Wind: 33mph SSE
 
 26
 IN
@@ -43,31 +43,31 @@ Last 24 Hour: 0"
 Last 48 Hour: 0"
 
 Base Forecast
-WED, DEC 30
+THU, DEC 31
 
 H: 28°F / L: 27°F
 
-Wind: 23mph
+Wind: 20mph
 
-Skies: Windy. Snow and Wind
-
-THU, DEC 31
-
-H: 27°F / L: 26°F
-
-Wind: 18mph
-
-Skies: Snow and Wind. Snow
+Skies: Snow and Wind. Snow and Wind
 
 FRI, JAN 1
 
-H: 31°F / L: 28°F
+H: 30°F / L: 28°F
 
-Wind: 17mph
+Wind: 15mph
 
 Skies: Snow and Wind. Windy
 
-114 / 209
+SAT, JAN 2
+
+H: 27°F / L: 17°F
+
+Wind: 15mph
+
+Skies: Snow and Wind. Snow
+
+118 / 209
 OPEN TRAILS
 60 / 209
 GROOMED RUNS
@@ -75,8 +75,7 @@ GROOMED RUNS
 OPEN LIFTS
 DAILY MESSAGE
 
-Partly cloudy skies with warming temperatures. Winds will be out of the southesat,10-15 mph.
-Chairlifts open early at 8 a.m. from December 27 through January 2, giving you more time to enjoy the mountain and make the most of your holiday ski days.
+Join us for an unforgettable night at Deer Valley as our Annual Torchlight Parade lights up the slopes. The parade will be held at approximately 6 p.m. (dusk) on the Big Stick ski run on Bald Eagle Mountain behind Snow Park Lodge. Complimentary hot chocolate, cider and cookies will be served on the Snow Park Plaza from 5:30 to 7:30 p.m.
 
 MORE RESOURCES
 Chairlift Wait Times
@@ -320,7 +319,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-114/209 OPEN
+118/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -593,7 +592,7 @@ OPEN
 
 LONE TREE
 
-OPEN
+GROOMER'S CHOICE
 
 LUCKY FIND
 
@@ -713,7 +712,7 @@ OPEN
 
 HAWKEYE
 
-CLOSED
+OPEN
 
 HIDDEN TREASURE
 
@@ -911,7 +910,7 @@ CLOSED
 
 PAY ROCK
 
-GROOMER'S CHOICE
+OPEN
 
 PERSISTANCE
 
@@ -1127,11 +1126,11 @@ CLOSED
 
 MATCHLESS
 
-OPEN
+GROOMER'S CHOICE
 
 MOUNTAIN MONARCH
 
-CLOSED
+OPEN
 
 PINAFORE
 
@@ -1155,7 +1154,7 @@ LOWER OPEN
 
 TO THE MAX
 
-CLOSED
+OPEN
 
 TORPEDO
 
@@ -1193,7 +1192,7 @@ CLOSED
 
 DEW DROP
 
-CLOSED
+OPEN
 
 KIMBERLY
 
@@ -1348,13 +1347,13 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
 CHILDREN'S CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1377,7 +1376,7 @@ EMPIRE CANYON
 
 CHUTE ELEVEN
 
-OPEN
+SCHEDULED
 
 11:00 AM—6:00 PM
 
@@ -1397,7 +1396,7 @@ FIRESIDE DINING
 
 SCHEDULED
 
-Closed—Closed
+5:30 PM—10:00 PM
 
 SILVER LAKE
 
@@ -1427,7 +1426,7 @@ SCHEDULED
 
 THE STICKY WICKET
 
-OPEN
+SCHEDULED
 
 11:30 AM—6:00 PM
 
@@ -1435,7 +1434,7 @@ SNOW PARK
 
 CARPENTER CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1453,13 +1452,13 @@ SCHEDULED
 
 EDGAR'S APRÈS
 
-OPEN
+SCHEDULED
 
 11:30 AM—5:30 PM
 
 SNOW PARK RESTAURANT
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:30 PM
 
@@ -1474,7 +1473,7 @@ EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1490,7 +1489,7 @@ SILVER LAKE
 
 SIGNATURES AT SILVER LAKE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
@@ -1498,25 +1497,25 @@ SNOW PARK
 
 DEER VALLEY CHALET
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 DEER VALLEY NEXTGEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
 DEER VALLEY STORE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—8:00 PM
 
@@ -1536,7 +1535,7 @@ SCHEDULED
 
 SKIER SERVICES CONTACT CENTER
 
-OPEN
+SCHEDULED
 
 7:45 AM—5:00 PM
 
@@ -1556,13 +1555,13 @@ EAST VILLAGE
 
 DEER VALLEY EAST VILLAGE SKIER SERVICES
 
-OPEN
+SCHEDULED
 
 7:45 AM—5:00 PM
 
 EAST VILLAGE RENTAL SHOP
 
-OPEN
+SCHEDULED
 
 7:30 AM—5:00 PM
 
@@ -1578,7 +1577,7 @@ SILVER LAKE
 
 SILVER LAKE RENTAL SHOP
 
-OPEN
+SCHEDULED
 
 7:30 AM—5:00 PM
 
@@ -1592,7 +1591,7 @@ SNOW PARK
 
 CHAMPION TUNE & REPAIR
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1610,7 +1609,7 @@ SCHEDULED
 
 SNOW PARK RENTAL SHOP
 
-OPEN
+SCHEDULED
 
 7:30 AM—6:00 PM
 

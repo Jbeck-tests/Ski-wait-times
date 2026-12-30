@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 0"
-24°
+23°
 Menu
 Resort Status Update:
 
@@ -87,19 +87,19 @@ Season Total
 
 162"
 
-December 29, 2026 - 06:00 am
+December 30, 2026 - 05:30 am
 
 Mountain Report:  
 
-Beautiful day, Birders! If you're skiing or riding today, expect a wide-open day with (sort of) wide-open skies. Weather today is partly cloudy, with light winds from the south. In other words, the perfect weekday conditions to scope out buttery lines on groomers and off-piste alike. The Bird inches closer to 100% open as ropes drop on certain runs and sections, and we are ever grateful for that 94% of terrain. 
+Good morning, Birders! Yesterday's conditions epitomized the calm before the storm. Today, strong southwest squalls will introduce us to this New Year's snow. It won't be the biggest day for snowfall, but will mostly consist of scattered flurries and blustery temps. 
 
-If it seems like we are always extolling the virtues of wind buff here, it's because there's nothing like it! Softened drifts and chalky hits are conditions I'll always say yes to, and you can certainly find them out there today. Expect clouds to move in during the afternoon, as we are on the front end of our next snow delivery, but no significant snowfall to speak of today. Certainly, there are deep days ahead. 
+Groomers should be skiing well today, if you're looking to behold the corduroy canvas before it becomes concealed. Personally, I think I'll be tuning up the legs on fast groomers and soft bumps to be ready for every inch of pow this storm has to offer. Looking forward, we're seeing a massive system headed this direction, and it is primed for powder proliferation in a big way.  
 
-If you've been feeling stuck in the Christmas to New Year's limbo, I'd suggest bringing the family up and impressing your in-laws by skiing the notorious Bird with effortless aplomb. The Bird brings people together!  
+This week's beneficiary of Play Forever Wednesdays is the Great Salt Lake Alliance, a nonprofit geared towards action to protect the environment. 
 
-Start planning ahead for Snowbird's New Year's celebrations and check out our events here.  
+Join us this evening for the Kids Torchlight Parade! See the complete New Year's event calendar here. 
 
-GMTB 
+Give me the Bird. 
 
 > View full mountain report
 
@@ -109,7 +109,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-1
+0
 /14
 Open Lifts
 
@@ -127,40 +127,40 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-25°/34°
-Tuesday
-
-Sunny
-
-29°/35°
+29°/36°
 Wednesday
 
 Chance Light Snow
 
-27°/33°
+27°/34°
 Thursday
 
-Snow
+Heavy Snow
 
-26°/36°
+27°/36°
 Friday
 
 Chance Light Snow
 
-20°/32°
+19°/32°
 Saturday
 
 Snow
 
-16°/28°
+19°/30°
 Sunday
 
-Chance Light Snow then Partly Sunny
+Slight Chance Light Snow
 
 15°/28°
 Monday
 
 Light Snow Likely
+
+16°/28°
+Tuesday
+
+Slight Chance Light Snow then Partly Sunny
 
 Webcams
 > View all webcams
@@ -181,7 +181,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-1
+0
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -218,7 +218,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-1 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	

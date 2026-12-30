@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 8 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,19 +13,19 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-23
+24
 °F
 °C
 
-CLEAR
+MOSTLY CLOUDY
 
-H: 29°F / L: 24°F
+H: 29°F / L: 27°F
 
-Wind Chill: 23°F
+Wind Chill: 24°F
 
 Wind: 0mph N
 
-39
+38
 IN
 CM
 
@@ -37,32 +37,32 @@ Season Total: 120"
 
 Last 24 Hour: 0"
 
-Last 48 Hour: 1"
+Last 48 Hour: 0"
 
 Mid-Mountain Forecast
-WED, DEC 30
-
-H: 29°F / L: 28°F
-
-Wind: 20mph
-
-Skies: Snow and Wind. Snow and Wind
-
 THU, DEC 31
 
 H: 29°F / L: 27°F
 
-Wind: 15mph
+Wind: 16mph
 
 Skies: Snow and Wind. Snow
 
 FRI, JAN 1
 
-H: 32°F / L: 29°F
+H: 31°F / L: 28°F
 
-Wind: 15mph
+Wind: 14mph
 
 Skies: Snow and Wind. Windy
+
+SAT, JAN 2
+
+H: 28°F / L: 17°F
+
+Wind: 11mph
+
+Skies: Snow and Wind. Snow
 
 --" - --"
 NEW SNOW
@@ -71,7 +71,7 @@ Mid-Mountain
 
 0"
 TODAY
-1"
+0"
 2-DAY
 1"
 3-DAY
@@ -86,7 +86,7 @@ OPEN LIFTS
 GROOMED RUNS
 DAILY MESSAGE
 
-December 29, 2026 at 5:30 a.m. — Today will be the calm before the storm. Expect mild temperatures in the upper 20s and low 30s with light winds. Regular refreshes of new snow have kept the mountain skiing and riding smooth and soft. The new year is expected to usher in heaps of fresh snow and good tidings. Mother Nature is ready to celebrate with over 20 inches of plush powder in the forecast over the next seven days. The snow remains grippy and edgeable, but expect some packed snow in high-traffic areas like Summit Access West and lower Dynamite. Honeycomb Canyon remains open through the Black Bess and Buckeye Junior gates. Expert skiing and riding skills are required in Honeycomb Canyon — Woodlawn is ungroomed, and early-season conditions exist. Show off your holiday decorating skills with a gingerbread house contest at St. Bernard’s today from noon to 4:00 p.m.
+December 30, 2026 at 5:20 a.m. — Whoosh! Hear that? That’s the sound of an atmospheric river making its way into Big Cottonwood Canyon today. A significant storm system is forecast to hammer the Wasatch Front, with 3+ feet of snow projected before Tuesday. The good times and heavy snowfall will flow into this weekend with plenty of playful powder on the way. Expect a high of 28 degrees today under snowy skies. Main Street has been living up to its name this week, stealing the show with buttery, soft turns. Even more holiday fun is in store: join us for our annual New Year’s Eve Torchlight Parade & Fireworks Show tomorrow, where Solitude staff members ski down the mountain as a synchronized, torchlit team. As the parade reaches the lower mountain, the festivities culminate in a spectacular fireworks display. Parking reservations are required through January 3 - reserve now.
 
 MORE RESOURCES
 Buy Lift Tickets
