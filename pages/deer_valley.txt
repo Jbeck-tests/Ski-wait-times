@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 8 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -18,13 +18,13 @@ SUMMIT
 °F
 °C
 
-FOG
+SNOW
 
 H: 28°F / L: 27°F
 
-Wind Chill: 19°F
+Wind Chill: 21°F
 
-Wind: 13mph SSE
+Wind: 9mph S
 
 30
 IN
@@ -45,7 +45,7 @@ FRI, JAN 1
 
 H: 30°F / L: 28°F
 
-Wind: 19mph
+Wind: 18mph
 
 Skies: Snow and Wind. Windy
 
@@ -53,13 +53,13 @@ SAT, JAN 2
 
 H: 28°F / L: 15°F
 
-Wind: 16mph
+Wind: 17mph
 
 Skies: Snow and Wind. Snow
 
 SUN, JAN 3
 
-H: 23°F / L: 19°F
+H: 23°F / L: 18°F
 
 Wind: 9mph
 
@@ -79,7 +79,7 @@ TODAY
 70"
 SEASON TOTAL
 70"
-126 / 209
+127 / 209
 OPEN TRAILS
 63 / 209
 GROOMED RUNS
@@ -331,7 +331,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-126/209 OPEN
+127/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -636,7 +636,7 @@ CLOSED
 
 YAUP
 
-CLOSED
+OPEN
 
 LADY MORGAN
 
