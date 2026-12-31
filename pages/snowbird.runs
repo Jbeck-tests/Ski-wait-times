@@ -91,7 +91,7 @@ group	Mineral Basin
 run	49er Gully	open	black	
 run	Alimony Chutes	closed	black-2	
 run	Altar Bowl	closed	black-2	
-run	Bassanova	closed	blue	
+run	Bassanova	open	blue	
 run	Bird's Nest	open	blue	
 run	Blue By You	closed	black	
 run	Bookends Bowl	closed	black-2	
@@ -103,7 +103,7 @@ run	Claim Jumper	open	blue	1
 run	Double Down	open	black	
 run	Fossil Chutes	open	black-2	
 run	Gheen Gully	open	black-2	
-run	High Stakes	closed	black	
+run	High Stakes	open	black	
 run	Junior's Powder Paradise	closed	blue	
 run	Limber Pines	open	black-2	
 run	Lone Star	open	black	

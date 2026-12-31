@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 10 minutes ago
+Updated 3 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -22,9 +22,9 @@ FOG
 
 H: 28°F / L: 27°F
 
-Wind Chill: 17°F
+Wind Chill: 19°F
 
-Wind: 17mph S
+Wind: 13mph SSE
 
 30
 IN
@@ -1388,7 +1388,7 @@ EMPIRE CANYON
 
 CHUTE ELEVEN
 
-SCHEDULED
+OPEN
 
 11:00 AM—6:00 PM
 
