@@ -26,11 +26,11 @@ Open
 Trail & Grooming Status
 SUPREME
 
-Closes daily
-@ 03:30 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 SUGARLOAF
 
@@ -136,7 +136,7 @@ EAST CASTLE
 via Supreme
 	
 
-Open
+Closed
 	
 SUMMER ROAD
 via Sunnyside
@@ -148,19 +148,19 @@ These four gates allows you to access Snowbird's 2,500 skiable acres.
 
 Status	Gate
 
-Open
+Closed
 	
 SUGARLOAF PASS
 via Sugarloaf
 
 
-Open
+Closed
 	
 KEYHOLE
 via Wildcat
 
 
-Open
+Closed
 	
 WHITE CLIFFS
 via Wildcat
