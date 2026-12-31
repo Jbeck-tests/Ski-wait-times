@@ -1,6 +1,6 @@
 Skip To Footer Navigation
 0"
-26°
+27°
 Menu
 Resort Status Update:
 
@@ -81,25 +81,31 @@ Overnight (4 pm - 9 am)
 
 Base Depth
 
-61"
+64"
 
 Season Total
 
 162"
 
-December 30, 2026 - 05:30 am
+December 31, 2026 - 05:30 am
+
+The UDOT traction law is currently in effect; all vehicles entering the canyon must have either 4WD or AWD or chains.​
+
+Resort Update:  
+
+ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting.
 
 Mountain Report:  
 
-Good morning, Birders! Yesterday's conditions epitomized the calm before the storm. Today, strong southwest squalls will introduce us to this New Year's snow. It won't be the biggest day for snowfall, but will mostly consist of scattered flurries and blustery temps. 
+Happy Thursday Bird enthusiasts! It's the final day of 2026 and we're closing out the year strong. After a few cloudy days of anticipation, the snow really starts to ramp up. Snowfall will start slowly in the morning but will increase into the afternoon with the potential for up to 8 inches of accumulation today and more on the way overnight. Oh yeah. I can't think of a better way to welcome 2027 than to be knee-deep in Mother Nature's most genius creation. 
 
-Groomers should be skiing well today, if you're looking to behold the corduroy canvas before it becomes concealed. Personally, I think I'll be tuning up the legs on fast groomers and soft bumps to be ready for every inch of pow this storm has to offer. Looking forward, we're seeing a massive system headed this direction, and it is primed for powder proliferation in a big way.  
+This weather is blowing in on some blustery southwestern winds and starting with a slightly warmer window today. The great news is, every day is getting a little cooler and by our biggest projected snowfall on Saturday, flakes will be coming down light and fluffy to top off the storm totals. The snowpack will be stacked upright and feeling extra deep! 
 
-This week's beneficiary of Play Forever Wednesdays is the Great Salt Lake Alliance, a nonprofit geared towards action to protect the environment. 
-
-Join us this evening for the Kids Torchlight Parade! See the complete New Year's event calendar here. 
+We invite you to ring in the New Year with us, whether you didn't have any plans before or if you need to cancel your previous engagements to come hang out. We're putting on a show at 6 p.m. with the Torchlight Parade and fireworks, gather around the plaza deck for bonfires and hot cocoa! See the complete New Year's event calendar here. 
 
 Give me the Bird. 
+
+ 
 
 > View full mountain report
 
@@ -109,7 +115,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-1
+0
 /14
 Open Lifts
 
@@ -127,40 +133,40 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-30°/35°
-Wednesday
-
-Cloudy
-
-28°/34°
+29°/34°
 Thursday
 
 Snow
 
-28°/36°
+29°/37°
 Friday
 
-Light Snow Likely
+Snow Likely
 
-18°/32°
+17°/32°
 Saturday
 
 Snow
 
-18°/28°
+19°/28°
 Sunday
 
-Chance Light Snow
+Partly Sunny then Chance Light Snow
 
 15°/28°
 Monday
 
 Light Snow Likely
 
-18°/30°
+22°/32°
 Tuesday
 
 Partly Sunny
+
+27°/38°
+Wednesday
+
+Partly Sunny then Slight Chance Light Snow
 
 Webcams
 > View all webcams
@@ -181,7 +187,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-1
+0
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -218,7 +224,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-1 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	

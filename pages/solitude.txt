@@ -1,11 +1,11 @@
 Skip To Main Content
-Parking reservations required through January 3
+Parking reservations are required through January 3. Celebrate New Year's Eve at Solitude with our Torchlight Parade & Fireworks Show.
 Close
 Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 1 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -40,29 +40,29 @@ Last 24 Hour: 0"
 Last 48 Hour: 0"
 
 Mid-Mountain Forecast
-THU, DEC 31
-
-H: 29°F / L: 27°F
-
-Wind: 16mph
-
-Skies: Snow and Wind. Snow and Wind
-
 FRI, JAN 1
 
 H: 31°F / L: 29°F
 
-Wind: 14mph
+Wind: 17mph
 
-Skies: Snow. Windy
+Skies: Snow and Wind. Windy
 
 SAT, JAN 2
 
-H: 28°F / L: 17°F
+H: 29°F / L: 13°F
 
-Wind: 11mph
+Wind: 12mph
 
 Skies: Snow and Wind. Snow
+
+SUN, JAN 3
+
+H: 25°F / L: 19°F
+
+Wind: 7mph
+
+Skies: Partly Cloudy. Snow
 
 --" - --"
 NEW SNOW
@@ -78,16 +78,15 @@ TODAY
 120"
 SEASON TOTAL
 120"
-36 / 82
+69 / 82
 OPEN TRAILS
-6 / 9
+8 / 9
 OPEN LIFTS
-7 / 82
+11 / 82
 GROOMED RUNS
 DAILY MESSAGE
-
-December 30, 2026 at 5:20 a.m. — Whoosh! Hear that? That’s the sound of an atmospheric river making its way into Big Cottonwood Canyon today. A significant storm system is forecast to hammer the Wasatch Front, with 3+ feet of snow projected before Tuesday. The good times and heavy snowfall will flow into this weekend with plenty of playful powder on the way. Expect a high of 28 degrees today under snowy skies. Main Street has been living up to its name this week, stealing the show with buttery, soft turns. Even more holiday fun is in store: join us for our annual New Year’s Eve Torchlight Parade & Fireworks Show tomorrow, where Solitude staff members ski down the mountain as a synchronized, torchlit team. As the parade reaches the lower mountain, the festivities culminate in a spectacular fireworks display. Parking reservations are required through January 3 - reserve now.
-
+December 31, 2026 at 5:30 a.m. — Close out 2026 with fresh powder and fantastic New Year’s Eve events at Solitude! The atmospheric river is slowly starting to arrive, with 7 to 11 inches of fresh snow expected during the day followed by another 8 to 12 inches tonight. The moderately dense snow should rapidly soften trails and deliver surfy turns, making for a fun day of storm riding. Weather-related holds and early closures are possible for some lifts and terrain today due to stormy conditions. Join us this evening for a full slate of New Year’s Eve events, including the Soli Parks Steel Showdown rail jam at 4:00 p.m., a magic show and lasagna dinner at 5:30 p.m., and our signature Torchlight Parade and Fireworks Show at 6:30 p.m. See the Solitude events calendar for complete schedule and details. Traction law will be in effect today. To reduce traffic over the snowy holiday, please consider carpooling or riding the UTA Ski Bus. The bus is free for all Solitude season pass and Ikon Pass holders.
+read more
 MORE RESOURCES
 Buy Lift Tickets
 First Time Visitor Guide
@@ -106,7 +105,7 @@ HIGHWAY TO HEAVEN
 FANTASY RIDGE
 NORDIC
 LIFTS
-6/9 OPEN
+8/9 OPEN
 SHOW CLOSED
 MOONBEAM AREA
 
@@ -166,7 +165,7 @@ SUMMIT EXPRESS
 
 9:00 AM—3:30 PM
 
-CLOSED (OPENS TOMORROW)
+SCHEDULED
 
 HONEYCOMB CANYON
 
@@ -174,10 +173,10 @@ HONEYCOMB RETURN
 
 9:00 AM—3:30 PM
 
-CLOSED (OPENS TOMORROW)
+SCHEDULED
 
 TRAILS
-36/82 OPEN
+69/82 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -384,39 +383,39 @@ SOLITUDE CANYON
 
 ALTA BIRD
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 BACK DOOR
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 BROADWAY
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 CATHEDRAL CIRQUE
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 CORNER CHUTE
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 DYNAMITE
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 FRONT DOOR
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 HEADWALL FOREST
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 LIBERTY
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 MIDDLE SLOPE
 
@@ -428,19 +427,19 @@ CLOSED
 
 MINE
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 NORTH STAR
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 PARACHUTE
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 POLARIS
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 POWDERHORN CIRQUE
 
@@ -448,7 +447,7 @@ CLOSED
 
 ROLLER COASTER
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 SCREE SLOPE
 
@@ -456,35 +455,35 @@ CLOSED
 
 SENSATION
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 SHAFT
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 SOLBRIGHT
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 SOUTH STAR
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 SUMMIT ACCESS EAST
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 SUMMIT ACCESS WEST
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 TIMBERLINE
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 ZIP-A-DEE
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 HONEYCOMB CANYON
 
@@ -494,19 +493,19 @@ CLOSED
 
 BLACK FOREST
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 BOUNDARY CHUTES
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 BUCKEYE JUNIOR
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 CRYSTAL POINT
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 HERE BE DRAGONS
 
@@ -514,11 +513,11 @@ CLOSED
 
 HONEYCOMB RETURN
 
-CLOSED FOR SEASON
+OPEN
 
 MEMORIAL CHUTES
 
-CLOSED FOR SEASON
+OPEN
 
 NAVARONE
 
@@ -526,11 +525,11 @@ CLOSED
 
 NO MAN'S LAND
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 PRINCE OF WALES
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 QUEEN BESS
 
@@ -538,11 +537,11 @@ CLOSED
 
 VOLTAIRE
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 WOODLAWN
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 EVERGREEN PEAK
 
@@ -566,7 +565,7 @@ HIGHWAY TO HEAVEN
 
 HIGHWAY TO HEAVEN
 
-CLOSED (OPENS TOMORROW)
+OPEN
 
 FANTASY RIDGE
 

@@ -10,7 +10,7 @@ Things To Do
 Plan & Discover
 Host An Event
 Open conditions trails menu
-1"
+4"
 Snow
 Home
 Conditions
@@ -32,17 +32,17 @@ WINTER PARKING & RESERVATIONS
 
 SNOW CONDITIONS
 Brighton
-1"
+4"
 
 Snow 24 Hrs.
 
 Snow Overnight
 
-1"
+3"
 
 Snow 12 Hrs.
 
-1"
+3"
 
 Snow 7 Days
 
@@ -50,27 +50,29 @@ Snow 7 Days
 
 Snow Season Total
 
-158"
+161"
 
 Base Depth
 
-44"
+45"
 LIFT STATUS
 
-Last updated: Wednesday 04:32 PM
+Last updated: Thursday 05:32 AM
 
 Lifts Open
-6
+0
 
 of 8
 
 Lifts Closed
 
-2 of 8
+8 of 8
 
 Show legend
 
 Caterpillar
+
+9:00 AM - 4:00 PM
 
 Crest 6
 
@@ -81,6 +83,8 @@ Explorer
 9:00 AM - 9:00 PM
 
 Great Western Express
+
+9:00 AM - 4:00 PM
 
 Majestic
 
@@ -100,7 +104,7 @@ Snake Creek
 
 TRAIL STATUS
 
-Last updated: Wednesday 04:32 PM
+Last updated: Thursday 05:32 AM
 
 Trails Open
 72
@@ -299,14 +303,14 @@ Bone Zone
 ROAD CONDITIONS
 SR-190 (Cardiff Fork to Brighton) (EB)
 
-Last updated: Wednesday 02:00 PM
+Last updated: Thursday 06:03 AM
 
 Conditions
-Wet
+Snow Covered
 Weather
-Fair
+Snow
 Restriction
-None
+Traction devices required for vehicles
 Quick Links
 Travel Information & Cams
 Ride the Ski Bus
@@ -327,7 +331,7 @@ Bottom of Milly Lift
 
 UPHILL TRAVEL
 
-Last updated: Wednesday 04:32 PM
+Last updated: Thursday 05:32 AM
 
 Uphill Travel Status
 
