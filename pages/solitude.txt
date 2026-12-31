@@ -5,7 +5,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 9 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -13,15 +13,15 @@ AREAS & PARKS
 MAPS
 WEATHER
 MID-MOUNTAIN
-25
+26
 °F
 °C
 
 MOSTLY CLOUDY
 
-H: 29°F / L: 27°F
+H: 30°F / L: 27°F
 
-Wind Chill: 25°F
+Wind Chill: 26°F
 
 Wind: 0mph N
 
@@ -42,7 +42,7 @@ Last 48 Hour: 0"
 Mid-Mountain Forecast
 FRI, JAN 1
 
-H: 31°F / L: 29°F
+H: 32°F / L: 29°F
 
 Wind: 17mph
 
@@ -50,7 +50,7 @@ Skies: Snow and Wind. Windy
 
 SAT, JAN 2
 
-H: 29°F / L: 13°F
+H: 29°F / L: 14°F
 
 Wind: 12mph
 
