@@ -78,11 +78,11 @@ TODAY
 120"
 SEASON TOTAL
 120"
-56 / 82
+48 / 82
 OPEN TRAILS
 6 / 9
 OPEN LIFTS
-11 / 82
+9 / 82
 GROOMED RUNS
 DAILY MESSAGE
 December 31, 2026 at 5:30 a.m. — Close out 2026 with fresh powder and fantastic New Year’s Eve events at Solitude! The atmospheric river is slowly starting to arrive, with 7 to 11 inches of fresh snow expected during the day followed by another 8 to 12 inches tonight. The moderately dense snow should rapidly soften trails and deliver surfy turns, making for a fun day of storm riding. Weather-related holds and early closures are possible for some lifts and terrain today due to stormy conditions. Join us this evening for a full slate of New Year’s Eve events, including the Soli Parks Steel Showdown rail jam at 4:00 p.m., a magic show and lasagna dinner at 5:30 p.m., and our signature Torchlight Parade and Fireworks Show at 6:30 p.m. See the Solitude events calendar for complete schedule and details. Traction law will be in effect today. To reduce traffic over the snowy holiday, please consider carpooling or riding the UTA Ski Bus. The bus is free for all Solitude season pass and Ikon Pass holders.
@@ -176,7 +176,7 @@ HONEYCOMB RETURN
 CLOSED
 
 TRAILS
-56/82 OPEN
+48/82 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -387,35 +387,35 @@ OPEN
 
 BACK DOOR
 
-OPEN
+CLOSED
 
 BROADWAY
 
-OPEN
+CLOSED
 
 CATHEDRAL CIRQUE
 
-OPEN
+CLOSED
 
 CORNER CHUTE
 
-OPEN
+CLOSED
 
 DYNAMITE
 
-OPEN
+CLOSED
 
 FRONT DOOR
 
-OPEN
+CLOSED
 
 HEADWALL FOREST
 
-OPEN
+CLOSED
 
 LIBERTY
 
-OPEN
+CLOSED
 
 MIDDLE SLOPE
 
@@ -652,7 +652,7 @@ AREAS & PARKS
 TERRAIN AREAS
 TERRAIN PARKS
 AREAS & PARKS
-6/9 OPEN
+5/9 OPEN
 TERRAIN AREAS
 
 EAGLE RIDGE
@@ -681,7 +681,7 @@ CLOSED
 
 HONEYCOMB CANYON
 
-OPEN
+CLOSED
 
 9:00 AM—3:00 PM
 
