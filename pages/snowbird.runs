@@ -1,7 +1,7 @@
 group	All Lifts
 group	Gad Valley
-run	Alice Avenue	open	green	
-run	Bananas	open	blue	
+run	Alice Avenue	open	green	1
+run	Bananas	open	blue	1
 run	Barry Barry Steep	open	black-2	
 run	Bass Benches	closed	black	
 run	Bass Highway	open	green	1
@@ -30,7 +30,7 @@ run	Gad Chutes	open	black-2
 run	Gad Gully	open	black	
 run	Gadzooks	open	black	
 run	Get Serious Chutes	open	black-2	
-run	Goblin Gully	closed	black	
+run	Goblin Gully	closed	black	1
 run	Harper's Ferry	open	black	
 run	Harper's Ferry East	open	black	
 run	High Saddle	open	black-2	
@@ -84,27 +84,27 @@ run	W. 2nd Short	open	green
 run	West 2nd South	open	green	1
 run	White Rabbit	open	black-2	
 run	Wilbere Bowl	open	black-2	
-run	Wilbere Cutoff	open	blue	
+run	Wilbere Cutoff	open	blue	1
 run	Wilbere Ridge	open	blue	1
 run	Wilma's	open	black-2	
 group	Mineral Basin
 run	49er Gully	closed	black	
 run	Alimony Chutes	closed	black-2	
 run	Altar Bowl	closed	black-2	
-run	Bassanova	closed	blue	1
-run	Bird's Nest	closed	blue	1
+run	Bassanova	closed	blue	
+run	Bird's Nest	closed	blue	
 run	Blue By You	closed	black	
 run	Bookends Bowl	closed	black-2	
 run	Bookends Traverse	closed	black	
 run	Bookmark Gully	closed	black-2	
 run	Chamonix Bowl	closed	black	
 run	Chamonix Chutes	closed	black-2	
-run	Claim Jumper	closed	blue	
+run	Claim Jumper	closed	blue	1
 run	Double Down	closed	black	
 run	Fossil Chutes	closed	black-2	
 run	Gheen Gully	closed	black-2	
 run	High Stakes	closed	black	
-run	Junior's Powder Paradise	closed	blue	1
+run	Junior's Powder Paradise	closed	blue	
 run	Limber Pines	closed	black-2	
 run	Lone Star	closed	black	
 run	Lower White Diamonds	closed	blue	
@@ -113,7 +113,7 @@ run	Lupine Loop	closed	blue	1
 run	Nash Flora Lode	closed	black	
 run	Niagra	closed	black-2	
 run	Not Quite Corn	closed	black	
-run	Path to Paradise	closed	blue	1
+run	Path to Paradise	closed	blue	
 run	Richie's Run	closed	black-2	
 run	Silver Dipper	closed	black	
 run	Ski Patrol Gully	closed	black	
@@ -134,7 +134,7 @@ run	Chip's Face	open	black	1
 run	Chip's Run/Phone 3 Road	open	blue	1
 run	Cirque Traverse	open	black	
 run	Cliff Access	open	blue	
-run	Condo Bypass	open	blue	
+run	Condo Bypass	open	blue	1
 run	Dalton's Draw	open	black-2	
 run	Fields of Glory	closed	black-2	
 run	Glen's	open	black	
@@ -166,7 +166,7 @@ run	Route 4 Gully	open	black
 run	Thanks for the Memories	closed	black-2	
 run	The Keyhole	closed	black-2	
 run	Tower 3	open	black-2	
-run	Upper Chip's Run	open	blue	
+run	Upper Chip's Run	open	blue	1
 run	Upper Cirque	open	black-2	
 run	Upper Mach Schnell	open	black-2	
 run	Upper Primrose Path	open	black	
