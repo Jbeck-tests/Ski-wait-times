@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 4 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -22,9 +22,9 @@ FOG
 
 H: 28°F / L: 27°F
 
-Wind Chill: 19°F
+Wind Chill: 15°F
 
-Wind: 10mph S
+Wind: 19mph S
 
 30
 IN
@@ -36,9 +36,9 @@ Conditions: Powder
 
 Season Total: 70"
 
-Last 24 Hour: 4"
+Last 24 Hour: 6"
 
-Last 48 Hour: 4"
+Last 48 Hour: 6"
 
 Base Forecast
 FRI, JAN 1
@@ -65,21 +65,21 @@ Wind: 9mph
 
 Skies: Partly Cloudy. Snow
 
-4" - 4"
+6" - 4"
 NEW SNOW
 
 Mid-Mountain
 
-4"
+6"
 TODAY
-4"
+6"
 2-DAY
-4"
+6"
 3-DAY
 70"
 SEASON TOTAL
 70"
-122 / 209
+125 / 209
 OPEN TRAILS
 63 / 209
 GROOMED RUNS
@@ -136,7 +136,7 @@ WASATCH EXPRESS
 
 8:00 AM—3:45 PM
 
-MECHANICAL HOLD
+OPEN
 
 KEETLEY POINT
 
@@ -331,7 +331,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-122/209 OPEN
+125/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -1110,7 +1110,7 @@ BIG DUTCH PEAK
 
 CALEDONIA
 
-CLOSED
+OPEN
 
 EVENING STAR
 
@@ -1130,7 +1130,7 @@ CLOSED
 
 KLONDYKE
 
-CLOSED
+OPEN
 
 MAGNOLIA
 
@@ -1146,7 +1146,7 @@ OPEN
 
 PINAFORE
 
-CLOSED
+OPEN
 
 PRIMROSE
 

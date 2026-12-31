@@ -65,7 +65,7 @@ Mid Mountain
 31°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 6 mph S
+Wind 5 mph E
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -269,10 +269,6 @@ Trail Name
 Status
 Trail Name
 Status
-Lower Demoisy Gate
-Trail Open
-Lower Mt Ogden Bowl Gate
-Trail Open
 Mt Ogden Road Gate
 Trail Open
 No Name Peak Gate
@@ -284,6 +280,10 @@ Trail Closed
 Flank Gate
 Trail Closed
 Lone Tree Gate
+Trail Closed
+Lower Demoisy Gate
+Trail Closed
+Lower Mt Ogden Bowl Gate
 Trail Closed
 Lower Sister's Gate
 Trail Closed
