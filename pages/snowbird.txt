@@ -1,6 +1,6 @@
 Skip To Footer Navigation
-8"
-27°
+15"
+26°
 Menu
 Traction Law
 
@@ -73,37 +73,39 @@ Mountain Report
 > View full mountain report
 Overnight (4 pm - 9 am)
 
-1"
+8"
 
 24 Hour
 
-8"
+15"
 
 Base Depth
 
-72"
+75"
 
 Season Total
 
-170"
+177"
 
-December 31, 2026 - 03:55 pm
+January 1, 2027 - 06:00 am
 
 The UDOT traction law is currently in effect; all vehicles entering the canyon must have either 4WD or AWD or chains.​
+
+Mountain Report:  
+
+HAPPY NEW YEAR! Hopefully all you Birders got out last night, shook out your ski legs, and then got straight in bed because you'll want to be up here bright and early. Maybe you missed out on your new year's kiss, but the mountain hit it home and received 7 more inches overnight, stacking on top of our 7 from yesterday. If your New Year's resolution is to ski more powder, I would recommend getting up here ASAP and starting out 2027 in the best way possible. If your New Year's resolution is to find love, what greater love is there than surfy turns at the Bird? Who knows; while you're out there, you may even meet the second half to your powder 8s. 
+
+The chance of precipitation today is 50%, but the chance of good skiing at Snowbird today is 100%. By the end of yesterday we had a solid 7 inches of fresh mid-density snow coating the slopes and making for buttery turns. The extra snow from overnight came down lighter and is going to make for some truly legendary skiing today. I'm expecting great runs mountainwide, fresh tracks everywhere, and contagious stoke radiating from each and every one of you. 
+
+On this snowy holiday weekend, we are expecting a lively crowd and super fun engaging driving conditions! Give yourselves extra time to make it to the mountain, make sure your vehicles are winter-ready, carpool with your crew, or better yet; skip worrying about your winter tires and parking all together and take the ski bus. Check for carpool rewards and prizes in the Snowbird app 
+
+Here's to another deep year! 
+
+GMTB
 
 Resort Update:  
 
 ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting.
-
-Mountain Report:  
-
-Happy Thursday Bird enthusiasts! It's the final day of 2026 and we're closing out the year strong. After a few cloudy days of anticipation, the snow really starts to ramp up. Snowfall will start slowly in the morning but will increase into the afternoon with the potential for up to 8 inches of accumulation today and more on the way overnight. Oh yeah. I can't think of a better way to welcome 2027 than to be knee-deep in Mother Nature's most genius creation. 
-
-This weather is blowing in on some blustery southwestern winds and starting with a slightly warmer window today. The great news is, every day is getting a little cooler and by our biggest projected snowfall on Saturday, flakes will be coming down light and fluffy to top off the storm totals. The snowpack will be stacked upright and feeling extra deep! 
-
-We invite you to ring in the New Year with us, whether you didn't have any plans before or if you need to cancel your previous engagements to come hang out. We're putting on a show at 6 p.m. with the Torchlight Parade and fireworks, gather around the plaza deck for bonfires and hot cocoa! See the complete New Year's event calendar here. 
-
-Give me the Bird. 
 
  
 
@@ -115,7 +117,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-2
+0
 /14
 Open Lifts
 
@@ -133,40 +135,40 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-29°/34°
-Thursday
-
-Snow
-
-29°/37°
+29°/35°
 Friday
 
-Light Snow Likely
+Chance Light Snow then Mostly Cloudy
 
 15°/34°
 Saturday
 
 Heavy Snow
 
-20°/28°
+19°/29°
 Sunday
 
-Light Snow
+Partly Sunny then Light Snow
 
-18°/31°
+18°/29°
 Monday
 
 Chance Light Snow
 
-25°/34°
+25°/35°
 Tuesday
+
+Slight Chance Light Snow
+
+28°/41°
+Wednesday
 
 Chance Light Snow
 
-29°/41°
-Wednesday
+24°/39°
+Thursday
 
-Partly Sunny
+Light Snow Likely
 
 Webcams
 > View all webcams
@@ -187,7 +189,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-2
+0
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -224,7 +226,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-2 of 14
+0 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
@@ -303,4 +305,4 @@ POWDR'S Adventure Lifestyle Brands
 info@snowbird.com
 801-933-2222
 
-© 2026 Snowbird
+© 2027 Snowbird

@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 3 minutes ago
+Updated 2 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -14,19 +14,19 @@ WEATHER
 BASE
 MID-MOUNTAIN
 SUMMIT
-28
+29
 °F
 °C
 
 CLOUDY
 
-H: 28°F / L: 27°F
+H: 31°F / L: 28°F
 
-Wind Chill: 19°F
+Wind Chill: 16°F
 
-Wind: 9mph SSE
+Wind: 19mph SSE
 
-30
+48
 IN
 CM
 
@@ -36,58 +36,58 @@ Conditions: Powder
 
 Season Total: 70"
 
-Last 24 Hour: 6"
+Last 24 Hour: 18"
 
-Last 48 Hour: 6"
+Last 48 Hour: 20"
 
 Base Forecast
-FRI, JAN 1
-
-H: 30°F / L: 28°F
-
-Wind: 19mph
-
-Skies: Snow and Wind. Windy
-
 SAT, JAN 2
 
-H: 28°F / L: 15°F
+H: 27°F / L: 13°F
 
-Wind: 17mph
+Wind: 18mph
 
 Skies: Snow and Wind. Snow
 
 SUN, JAN 3
 
-H: 23°F / L: 18°F
+H: 23°F / L: 19°F
 
 Wind: 9mph
 
 Skies: Partly Cloudy. Snow
 
-6" - 4"
+MON, JAN 4
+
+H: 23°F / L: 21°F
+
+Wind: 9mph
+
+Skies: Snow. Partly Cloudy
+
+18" - 18"
 NEW SNOW
 
 Mid-Mountain
 
-6"
+18"
 TODAY
-6"
+20"
 2-DAY
-6"
+20"
 3-DAY
 70"
 SEASON TOTAL
 70"
-127 / 209
+128 / 209
 OPEN TRAILS
-63 / 209
+68 / 209
 GROOMED RUNS
-26 / 32
+24 / 32
 OPEN LIFTS
 DAILY MESSAGE
 
-Deer Valley has received 6” of snow in the last 24 hours. For real-time updates including terrain and chairlift openings, we encourage guests to download the Ikon Pass App or explore the Mountain Report on our website.
+Deer Valley has received 18” of snow in the last 24 hours. For real-time updates including terrain and chairlift openings, we encourage guests to download the Ikon Pass App or explore the Mountain Report on our website.
 
 MORE RESOURCES
 Chairlift Wait Times
@@ -110,7 +110,7 @@ BIG DUTCH PEAK
 BALD EAGLE MOUNTAIN
 HAIL PEAK
 LIFTS
-26/32 OPEN
+24/32 OPEN
 SHOW CLOSED
 BALD MOUNTAIN
 
@@ -222,7 +222,7 @@ EAST VILLAGE GONDOLA
 
 8:00 AM—4:15 PM
 
-SCHEDULED
+DELAYED
 
 EAST VILLAGE GONDOLA MID STATION
 
@@ -234,7 +234,7 @@ PINYON EXPRESS
 
 8:00 AM—3:45 PM
 
-SCHEDULED
+DELAYED
 
 REVELATOR EXPRESS
 
@@ -331,7 +331,7 @@ HAIL PEAK EXPRESS
 CLOSED
 
 TRAILS
-127/209 OPEN
+128/209 OPEN
 SHOW CLOSED
 LEGEND
 Sort
@@ -550,7 +550,7 @@ OPEN
 
 SUNSET GLADE
 
-CLOSED
+OPEN
 
 THUNDERER
 
@@ -562,7 +562,7 @@ OPEN
 
 TRIANGLE TREES
 
-CLOSED
+OPEN
 
 TYCOON
 
@@ -604,7 +604,7 @@ OPEN
 
 LONE TREE
 
-OPEN
+GROOMER'S CHOICE
 
 LUCKY FIND
 
@@ -704,7 +704,7 @@ CLOSED
 
 DT'S TREES
 
-CLOSED
+OPEN
 
 FOUR PLY
 
@@ -716,7 +716,7 @@ OPEN
 
 GUARDSMAN GLADE
 
-CLOSED
+OPEN
 
 GUMBY GLADE
 
@@ -728,7 +728,7 @@ OPEN
 
 HIDDEN TREASURE
 
-LOWER OPEN
+OPEN
 
 LILY (LOWER)
 
@@ -764,7 +764,7 @@ OPEN
 
 ONTARIO BOWL
 
-CLOSED
+OPEN
 
 PEELER
 
@@ -822,7 +822,7 @@ CLOSED
 
 CARBENITE (LOWER)
 
-GROOMER'S CHOICE
+OPEN
 
 CARBENITE (UPPER)
 
@@ -882,15 +882,15 @@ OPEN
 
 GREEN MONSTER (LOWER)
 
-GROOMER'S CHOICE
+OPEN
 
 GREEN MONSTER (MID)
 
-GROOMER'S CHOICE
+OPEN
 
 GREEN MONSTER (UPPER)
 
-GROOMER'S CHOICE
+OPEN
 
 HELLCAT
 
@@ -1058,7 +1058,7 @@ CLOSED
 
 ZEBRA TREES
 
-CLOSED
+OPEN
 
 LITTLE BALDY PEAK
 
@@ -1138,7 +1138,7 @@ CLOSED
 
 MATCHLESS
 
-OPEN
+GROOMER'S CHOICE
 
 MOUNTAIN MONARCH
 
@@ -1359,13 +1359,13 @@ SNOW PARK
 
 ALL SEASONS ADVENTURES
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
 CHILDREN'S CENTER
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1388,7 +1388,7 @@ EMPIRE CANYON
 
 CHUTE ELEVEN
 
-OPEN
+SCHEDULED
 
 11:00 AM—6:00 PM
 
@@ -1438,7 +1438,7 @@ SCHEDULED
 
 THE STICKY WICKET
 
-OPEN
+SCHEDULED
 
 11:30 AM—6:00 PM
 
@@ -1446,7 +1446,7 @@ SNOW PARK
 
 CARPENTER CAFÉ
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
@@ -1464,13 +1464,13 @@ SCHEDULED
 
 EDGAR'S APRÈS
 
-OPEN
+SCHEDULED
 
 11:30 AM—5:30 PM
 
 SNOW PARK RESTAURANT
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:30 PM
 
@@ -1485,7 +1485,7 @@ EAST VILLAGE
 
 DEER VALLEY | HELLY HANSEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1501,7 +1501,7 @@ SILVER LAKE
 
 SIGNATURES AT SILVER LAKE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
@@ -1509,25 +1509,25 @@ SNOW PARK
 
 DEER VALLEY CHALET
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 DEER VALLEY NEXTGEN
 
-OPEN
+SCHEDULED
 
 8:00 AM—5:00 PM
 
 DEER VALLEY STORE
 
-OPEN
+SCHEDULED
 
 8:30 AM—5:00 PM
 
 SIGNATURES ON MAIN STREET
 
-OPEN
+SCHEDULED
 
 10:00 AM—8:00 PM
 
@@ -1547,7 +1547,7 @@ SCHEDULED
 
 SKIER SERVICES CONTACT CENTER
 
-OPEN
+SCHEDULED
 
 7:45 AM—5:00 PM
 
@@ -1567,13 +1567,13 @@ EAST VILLAGE
 
 DEER VALLEY EAST VILLAGE SKIER SERVICES
 
-OPEN
+SCHEDULED
 
 7:45 AM—5:00 PM
 
 EAST VILLAGE RENTAL SHOP
 
-OPEN
+SCHEDULED
 
 7:30 AM—5:00 PM
 
@@ -1589,7 +1589,7 @@ SILVER LAKE
 
 SILVER LAKE RENTAL SHOP
 
-OPEN
+SCHEDULED
 
 7:30 AM—5:00 PM
 
@@ -1603,7 +1603,7 @@ SNOW PARK
 
 CHAMPION TUNE & REPAIR
 
-OPEN
+SCHEDULED
 
 8:00 AM—6:00 PM
 
@@ -1621,7 +1621,7 @@ SCHEDULED
 
 SNOW PARK RENTAL SHOP
 
-OPEN
+SCHEDULED
 
 7:30 AM—6:00 PM
 
@@ -1679,7 +1679,7 @@ P.O. Box 1525
 
 Park City, UT 84060
 
-©2026 Deer Valley Resort
+©2027 Deer Valley Resort
 Alterra Mountain Company
 Privacy Policy	Terms of Service	Photo Upload Terms of Use	Accessibility	
 Your Privacy Choices
