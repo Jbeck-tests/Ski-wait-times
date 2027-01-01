@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-31°F
+30°F
 0
 Search Site
 Book Now
@@ -64,10 +64,10 @@ Cloudy with Moderate/Heavy Snowfall
 Wind 15 mph SW
 Mid Mountain
 
-31°F
+30°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 2 mph SE
+Wind 5 mph SE
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -614,7 +614,7 @@ Availability
 
 Parking inventory is updated on weekends and holidays during the winter only. During the summer period, parking is abundant and is not expected to reach capacity.
 
-15% Full
+50% Full
 
 Empty
 Filling Up
