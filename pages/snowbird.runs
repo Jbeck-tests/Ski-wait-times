@@ -1,13 +1,13 @@
 group	All Lifts
 group	Gad Valley
-run	Alice Avenue	open	green	1
-run	Bananas	open	blue	1
+run	Alice Avenue	closed	green	1
+run	Bananas	closed	blue	1
 run	Barry Barry Steep	open	black-2	
 run	Bass Benches	closed	black	
 run	Bass Highway	open	green	1
 run	Bicarbonate Gully	open	blue	
 run	Binx's Bumper	open	black-2	
-run	Black Forest	open	black	
+run	Black Forest	closed	black	
 run	Blue Angel	open	black	
 run	Bluebell	open	blue	
 run	Bonar's Pass	closed	black	
@@ -20,8 +20,8 @@ run	Creek Road	open	green	1
 run	Defiance Ledge	closed	black-2	
 run	Easy Street	open	green	
 run	Elbow Proper	open	blue	1
-run	Election	open	blue	1
-run	Exit Gully	open	black-2	
+run	Election	closed	blue	1
+run	Exit Gully	closed	black-2	
 run	Fields Cutoff	open	blue	1
 run	Figure 8 Bowl	closed	black-2	
 run	Fluffy Bunny	open	black	1
@@ -31,17 +31,17 @@ run	Gad Gully	open	black
 run	Gadzooks	open	black	
 run	Get Serious Chutes	open	black-2	
 run	Goblin Gully	closed	black	1
-run	Harper's Ferry	open	black	
+run	Harper's Ferry	open	black	1
 run	Harper's Ferry East	open	black	
 run	High Saddle	closed	black-2	
 run	Hoop's	closed	black	
 run	Jones Avenue	open	black-2	
 run	Knucklehead Traverse	closed	black	
-run	Lazy Susan	open	blue	
-run	Low Saddle	open	black	
+run	Lazy Susan	closed	blue	
+run	Low Saddle	closed	black	
 run	Lower Bassackwards	open	blue	1
 run	Lower Emma	open	green	1
-run	Lower Tiger Tail	open	black	
+run	Lower Tiger Tail	closed	black	
 run	Lowest Bassackwards	open	blue	1
 run	Madam Annie's	open	blue	1
 run	Mark Malu Fork	closed	black	
@@ -50,7 +50,7 @@ run	Middle Emma	open	green	1
 run	Middle Tiger Tail	closed	black	
 run	Miner's Road	open	green	1
 run	Mini Miners' Camp	open	green	
-run	Mozzarella Bowl	open	black	
+run	Mozzarella Bowl	closed	black	
 run	Mushroom Land	closed	black-2	
 run	Old Hollywood	open	black-2	
 run	Old Ladies	closed	black	
@@ -67,9 +67,9 @@ run	Roger's Run	open	blue	1
 run	S.T.H.	open	black	
 run	Shireen	closed	black	
 run	Sneaky Pete	open	black	
-run	Ted's Bowl	open	black	
+run	Ted's Bowl	closed	black	
 run	Temptation Chutes	closed	black-2	
-run	The Fin	open	black-2	
+run	The Fin	closed	black-2	
 run	Thunder Alley	open	black	
 run	Thunder Bowl	closed	black-2	
 run	Thunder Junction	open	green	
@@ -77,7 +77,7 @@ run	Tiny Tiger	open	blue
 run	Tricep	open	black	
 run	Upper Bassackwards	closed	blue	
 run	Upper Big Emma	open	blue	1
-run	Upper Tiger Tail	open	black	
+run	Upper Tiger Tail	closed	black	
 run	W. 2nd Long	open	green	1
 run	W. 2nd S. On-Ramp	open	blue	1
 run	W. 2nd Short	open	green	
@@ -124,7 +124,7 @@ run	Upper White Diamonds	closed	black
 group	Peruvian Gulch
 run	Adager	open	black	
 run	Blackjack Gully	closed	black	
-run	Blackjack Traverse	closed	black	
+run	Blackjack Traverse	open	black	
 run	Center of Gravity	open	black-2	
 run	Chickadee	open	green	1
 run	Chickadee Chutes	open	green	1

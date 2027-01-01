@@ -58,7 +58,7 @@ Season
 Conditions
 Base
 
-36°F
+34°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind 15 mph SW
@@ -67,7 +67,7 @@ Mid Mountain
 30°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 5 mph SE
+Wind 3 mph SE
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -424,7 +424,6 @@ Trail Open
 Groomed
 Lo Fro Zone
 Trail Open
-Groomed
 Lower Moose Mound
 Trail Open
 Moose Mound
@@ -517,7 +516,6 @@ Powderhound Bowl
 Trail Open
 Rainer's Run
 Trail Open
-Groomed
 Surprise
 Trail Closed
 The Flank
@@ -614,7 +612,7 @@ Availability
 
 Parking inventory is updated on weekends and holidays during the winter only. During the summer period, parking is abundant and is not expected to reach capacity.
 
-50% Full
+60% Full
 
 Empty
 Filling Up

@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 7 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -22,9 +22,9 @@ SUNNY
 
 H: 31°F / L: 28°F
 
-Wind Chill: 14°F
+Wind Chill: 17°F
 
-Wind: 21mph SSE
+Wind: 13mph SSE
 
 48
 IN
@@ -59,11 +59,11 @@ Skies: Partly Cloudy. Snow
 
 MON, JAN 4
 
-H: 23°F / L: 21°F
+H: 23°F / L: 22°F
 
 Wind: 9mph
 
-Skies: Snow. Partly Cloudy
+Skies: Snow. Mostly Cloudy
 
 18" - 18"
 NEW SNOW
@@ -83,7 +83,7 @@ SEASON TOTAL
 OPEN TRAILS
 67 / 209
 GROOMED RUNS
-26 / 32
+27 / 32
 OPEN LIFTS
 DAILY MESSAGE
 
@@ -110,7 +110,7 @@ BIG DUTCH PEAK
 BALD EAGLE MOUNTAIN
 HAIL PEAK
 LIFTS
-26/32 OPEN
+27/32 OPEN
 SHOW CLOSED
 BALD MOUNTAIN
 
@@ -130,7 +130,7 @@ SULTAN EXPRESS
 
 8:00 AM—3:45 PM
 
-DELAYED
+OPEN
 
 WASATCH EXPRESS
 
