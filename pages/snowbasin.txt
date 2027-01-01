@@ -58,16 +58,16 @@ Season
 Conditions
 Base
 
-34°F
+36°F
 
 Mostly Cloudy
-Wind 12 mph S
+Wind 14 mph SW
 Mid Mountain
 
 30°F
 
 Mostly Cloudy
-Wind 2 mph SW
+Wind 8 mph SE
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -88,26 +88,26 @@ Low
 Mostly Cloudy
 Wind
 
-12 mph S
+14 mph SW
 
 Saturday 2nd
 High
 
-39°F
+37°F
 
 Low
 
-32°F
+28°F
 
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-19 mph SW
+15 mph S
 
 Sunday 3rd
 High
 
-32°F
+30°F
 
 Low
 
@@ -121,7 +121,7 @@ Wind
 Monday 4th
 High
 
-32°F
+30°F
 
 Low
 
@@ -135,13 +135,13 @@ Wind
 Tuesday 5th
 High
 
-36°F
+34°F
 
 Low
 
-25°F
+23°F
 
-Mostly Cloudy
+Cloudy with Moderate/Heavy Snowfall
 Wind
 
 4 mph E
@@ -158,7 +158,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-1 mph SE
+1 mph E
 
 Thursday 7th
 High
@@ -172,7 +172,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-1 mph E
+2 mph E
 
 Lifts
 

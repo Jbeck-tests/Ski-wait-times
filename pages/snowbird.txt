@@ -1,5 +1,5 @@
 Skip To Footer Navigation
-14"
+11"
 25°
 Menu
 Traction Law
@@ -77,7 +77,7 @@ Overnight (4 pm - 9 am)
 
 24 Hour
 
-14"
+11"
 
 Base Depth
 
@@ -137,40 +137,40 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 
 Forecast
 > View full weather forecast
-29°/35°
+28°/37°
 Friday
 
-Mostly Cloudy
+Partly Sunny
 
-15°/34°
+13°/34°
 Saturday
 
 Heavy Snow
 
-19°/29°
+19°/27°
 Sunday
 
-Partly Sunny then Light Snow
+Mostly Sunny then Light Snow
 
-18°/29°
+17°/28°
 Monday
 
 Chance Light Snow
 
-25°/35°
+25°/34°
 Tuesday
 
-Slight Chance Light Snow
+Chance Light Snow
 
-28°/41°
+28°/40°
 Wednesday
 
 Chance Light Snow
 
-24°/39°
+23°/39°
 Thursday
 
-Light Snow Likely
+Light Snow
 
 Webcams
 > View all webcams
