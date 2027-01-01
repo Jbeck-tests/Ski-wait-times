@@ -67,7 +67,7 @@ Mid Mountain
 30°F
 
 Mostly Cloudy
-Wind 2 mph E
+Wind 6 mph S
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -262,7 +262,7 @@ Lift Open
 	9:00 AM – 4:00 PM
 Trails
 
-106 / 115 Trails Open
+105 / 115 Trails Open
 
 Trail Key
 Access Gates
@@ -603,10 +603,10 @@ Trail Name
 Status
 Blue Grouse
 Trail Open
-Littlecat Terrain Park
-Trail Open
 Orson's
 Trail Open
+Littlecat Terrain Park
+Trail Closed
 Parking
 Availability
 
