@@ -1,7 +1,7 @@
 Skip to Cookie banner
 Toggle Main Menu
 Menu
-30°F
+31°F
 0
 Search Site
 Book Now
@@ -61,13 +61,13 @@ Base
 34°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 12 mph SW
+Wind 15 mph SW
 Mid Mountain
 
-30°F
+31°F
 
 Cloudy with Moderate/Heavy Snowfall
-Wind 8 mph E
+Wind 4 mph E
 Lens Recommendation
 
 AMP Aurora Green Chrome (Ambit)
@@ -88,7 +88,7 @@ Low
 Cloudy with Moderate/Heavy Snowfall
 Wind
 
-12 mph SW
+15 mph SW
 
 Saturday 2nd
 High

@@ -54,10 +54,10 @@ Snow Season Total
 
 Base Depth
 
-45"
+64"
 LIFT STATUS
 
-Last updated: Friday 04:57 AM
+Last updated: Friday 07:47 AM
 
 Lifts Open
 0
@@ -104,7 +104,7 @@ Snake Creek
 
 TRAIL STATUS
 
-Last updated: Friday 04:57 AM
+Last updated: Friday 07:47 AM
 
 Trails Open
 72
@@ -331,7 +331,7 @@ Bottom of Milly Lift
 
 UPHILL TRAVEL
 
-Last updated: Friday 04:57 AM
+Last updated: Friday 07:47 AM
 
 Uphill Travel Status
 
