@@ -4,7 +4,7 @@ Menu
 BOOK NOW
 MOUNTAIN REPORT
 
-Updated 2 minutes ago
+Updated 7 minutes ago
 
 WEATHER
 LIFTS & TRAILS
@@ -24,7 +24,7 @@ H: 31°F / L: 28°F
 
 Wind Chill: 14°F
 
-Wind: 22mph S
+Wind: 21mph S
 
 48
 IN
@@ -51,7 +51,7 @@ Skies: Snow and Wind. Snow and Wind
 
 SUN, JAN 3
 
-H: 23°F / L: 19°F
+H: 23°F / L: 20°F
 
 Wind: 9mph
 
@@ -81,7 +81,7 @@ SEASON TOTAL
 70"
 126 / 209
 OPEN TRAILS
-67 / 209
+66 / 209
 GROOMED RUNS
 25 / 32
 OPEN LIFTS
@@ -600,7 +600,7 @@ CLOSED
 
 LITTLE GIANT
 
-CLOSED
+OPEN
 
 LONE TREE
 
@@ -764,7 +764,7 @@ OPEN
 
 ONTARIO BOWL
 
-CLOSED
+OPEN
 
 PEELER
 
@@ -866,7 +866,7 @@ OPEN
 
 EXCHANGE
 
-OPEN
+CLOSED
 
 FALLON
 

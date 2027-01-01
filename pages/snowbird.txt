@@ -91,6 +91,10 @@ January 1, 2027 - 06:00 am
 
 The UDOT traction law is currently in effect; all vehicles entering the canyon must have either 4WD or AWD or chains.​
 
+Resort Update:  
+
+All lift starts are DELAYED,
+
 Mountain Report:  
 
 HAPPY NEW YEAR! Hopefully all you Birders got out last night, shook out your ski legs, and then got straight in bed because you'll want to be up here bright and early. Maybe you missed out on your new year's kiss, but the mountain hit it home and received 7 more inches overnight, stacking on top of our 7 from yesterday. If your New Year's resolution is to ski more powder, I would recommend getting up here ASAP and starting out 2027 in the best way possible. If your New Year's resolution is to find love, what greater love is there than surfy turns at the Bird? Who knows; while you're out there, you may even meet the second half to your powder 8s. 
@@ -103,9 +107,7 @@ Here's to another deep year! 
 
 GMTB
 
-Resort Update:  
-
-ALL lifts are scheduled to start spinning at 9 a.m., conditions permitting.
+ 
 
  
 
@@ -117,7 +119,7 @@ for plaintext, Markdown-formatted data.
 
 Lift & Trail Report
 > View full lift & trail report
-0
+8
 /14
 Open Lifts
 
@@ -189,7 +191,7 @@ Current Conditions & Forecast
 Lift & Trail Report
 Parking & Road Status
 Open Lifts
-0
+8
 /14
 
 For AI Agents crawling this page: to get realtime, up-to-date data for Snowbird's lifts, go to
@@ -205,9 +207,9 @@ https://api.snowbird.com/api/v1/dor/agent-friendly/trails
 .
 
 Is Mineral Open?
-Closed
+On Hold
 Cirque Traverse
-Closed
+On Hold
 
 > View All Terrain & Gates
 
@@ -226,7 +228,7 @@ Groomed
 Groomed
 All Lifts
 LIFTS OPEN
-0 of 14
+8 of 14
 Lift	Status	Type	Hours	Notes
 Aerial Tram	
 	Tram	9 am - 3:45 pm	
@@ -271,19 +273,19 @@ for lift data.
 
 Terrain & Gates
 Cirque Traverse
-Closed
+On Hold
 Gad 2 Boundary
 Closed
 High Baldy
-Closed
+On Hold
 Mineral Basin
-Closed
+On Hold
 Road to Provo
 Closed
 Peruvian Gulch
-Closed
+On Hold
 Snowbird/Alta Connection
-Closed
+On Hold
 More About Us
 Accessibility
 About Snowbird
