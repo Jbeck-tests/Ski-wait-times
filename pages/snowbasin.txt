@@ -67,7 +67,7 @@ Mid Mountain
 30°F
 
 Mostly Cloudy
-Wind 5 mph SE
+Wind 2 mph W
 Lens Recommendation
 
 AMP LS Bronze Chrome (Shield)
@@ -271,6 +271,8 @@ Trail Name
 Status
 Trail Name
 Status
+Lower Demoisy Gate
+Trail Open
 Mt Ogden Road Gate
 Trail Open
 Tram Gate
@@ -280,8 +282,6 @@ Trail Closed
 Flank Gate
 Trail Closed
 Lone Tree Gate
-Trail Closed
-Lower Demoisy Gate
 Trail Closed
 Lower Mt Ogden Bowl Gate
 Trail Closed
