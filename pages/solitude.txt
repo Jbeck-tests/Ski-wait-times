@@ -16,7 +16,7 @@ WEATHER
 6 inches of new snow since lifts closed
 
 MID-MOUNTAIN
-25
+24
 °F
 °C
 
@@ -24,7 +24,7 @@ PARTLY CLOUDY
 
 H: 32°F / L: 28°F
 
-Wind Chill: 25°F
+Wind Chill: 24°F
 
 Wind: 0mph N
 

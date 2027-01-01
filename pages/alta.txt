@@ -18,11 +18,11 @@ Mountain environments change daily. Stay in the know with these latest mountain 
 
 SUNNYSIDE
 
-Closes daily
-@ 04:30 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 SUPREME
 
@@ -34,27 +34,27 @@ Closed
 Trail & Grooming Status
 SUGARLOAF
 
-Closes daily
-@ 04:00 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 COLLINS
 
-Closes daily
-@ 04:30 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 WILDCAT
 
-Closes daily
-@ 04:00 pm
+Opens daily
+@ 09:15 am
 
-Open
-Open
+Closed
+Closed
 Trail & Grooming Status
 TERRAIN
 STATUS
@@ -71,7 +71,7 @@ Scheduled for A.M.
 Scheduled for A.M.
 Status	Area	Comments
 
-Open
+Scheduled for A.M.
 	
 HIGH TRAVERSE
 via Collins
@@ -94,7 +94,7 @@ BACKSIDE
 via Collins
 	
 
-Open
+Scheduled for A.M.
 	
 EBT/EAST BALDY TRAVERSE
 via Sugarloaf
@@ -166,7 +166,7 @@ WHITE CLIFFS
 via Wildcat
 
 
-Open
+Closed
 	
 BLACKJACK TRAVERSE
 via Wildcat
